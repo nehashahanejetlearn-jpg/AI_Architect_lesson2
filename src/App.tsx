@@ -4,7 +4,6 @@ import { AtmosphericFactorsSection } from './components/AtmosphericFactorsSectio
 import { CityComparisonTable } from './components/CityComparisonTable';
 import { CitySelectorGrid } from './components/CitySelectorGrid';
 import { DiurnalTrendChart } from './components/DiurnalTrendChart';
-import { LiveDataSourcesSection } from './components/LiveDataSourcesSection';
 import { NewsBotSection } from './components/NewsBotSection';
 import { PollutantBreakdownGrid } from './components/PollutantBreakdownGrid';
 import { PollutantRadarChart } from './components/PollutantRadarChart';
@@ -126,10 +125,10 @@ export default function App() {
               Atmosphere
             </a>
             <a
-              href="#sources"
+              href="#compare"
               className="hover:text-sky-600 dark:hover:text-sky-400 hover:underline underline-offset-4 whitespace-nowrap shrink-0 transition-colors"
             >
-              Sources
+              Comparison
             </a>
           </nav>
 
@@ -364,28 +363,17 @@ export default function App() {
           </>
         )}
 
-        <LiveDataSourcesSection />
       </main>
 
       <footer className="mt-12 border-t border-slate-200 dark:border-slate-800/80 bg-white dark:bg-[#0F172A]">
         <div className="max-w-[1140px] mx-auto px-4 sm:px-6 lg:px-8 py-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs text-slate-500 dark:text-slate-400">
-          <p>
-            VayuScope India · Live data from Open-Meteo (CAMS &amp; ECMWF) &amp; RSS XML News Bot · NAQI computed via CPCB breakpoints.
-          </p>
-          <div className="flex items-center gap-4 shrink-0">
-            <a
-              href="#sources"
-              className="font-medium text-sky-600 dark:text-sky-400 hover:underline underline-offset-4 whitespace-nowrap shrink-0"
-            >
-              Data sources
-            </a>
-            <a
-              href="#news"
-              className="font-medium text-slate-700 dark:text-slate-300 hover:underline underline-offset-4 whitespace-nowrap shrink-0"
-            >
-              Back to top
-            </a>
-          </div>
+          <p>VayuScope India · Air Quality &amp; Atmospheric Observatory</p>
+          <a
+            href="#news"
+            className="font-medium text-slate-700 dark:text-slate-300 hover:underline underline-offset-4 whitespace-nowrap shrink-0"
+          >
+            Back to top
+          </a>
         </div>
       </footer>
     </div>
