@@ -1,0 +1,38 @@
+name: Fetch RSS News Articles
+
+on:
+  schedule:
+    # Runs every 6 hours
+    - cron: '0 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fetch-rss-news:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Fetch latest RSS articles
+        run: node scripts/fetch-rss.mjs
+
+      - name: Commit updated articles JSON
+        run: |
+          if [ -n "$(git status --porcelain public/data/news-articles.json)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add public/data/news-articles.json
+            git commit -m "chore: update RSS news articles"
+            git push
+          else
+            echo "No changes to public/data/news-articles.json"
+          fi

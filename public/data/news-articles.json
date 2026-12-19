@@ -1,0 +1,70 @@
+{
+  "feedUrl": "https://news.google.com/rss/search?q=(Delhi+OR+Mumbai+OR+Chennai+OR+Kerala)+air+pollution+OR+AQI&hl=en-IN&gl=IN&ceid=IN:en",
+  "feedName": "\"(Delhi OR Mumbai OR Chennai OR Kerala) air pollution OR AQI\" - Google News",
+  "feedWebsiteUrl": "https://news.google.com/search?q=(Delhi+OR+Mumbai+OR+Chennai+OR+Kerala)+air+pollution+OR+AQI&hl=en-IN&gl=IN&ceid=IN:en",
+  "fetchedAtIso": "2026-12-19T08:40:18.344Z",
+  "articleCount": 10,
+  "sourceMode": "static-json",
+  "articles": [
+    {
+      "title": "Delhi's AQI hovers at 231, cold mornings and 'poor' air quality to persist - India Today",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcDdGb1dZQW9ueUxHUjlFTU5sN0pxNWRaQlNmVlgzVHZtV2kyWnZGR0dJSlhxaW1CRmw2dXhNeUxhSjc3bFEwQnNJMnR0UndxZFd0cDhxOVNMeGhnbG85RmVLYTUtN0EtSTFrZHY3UFhteE5ZVllLUzF2b1RjZlRVdzV3bS1HUWtadGNVcGVtQjhnTG9IQWxIR2hfajN2bDBhb0d4RHV2REtxSGcxZ2ZuNXYzck9FLXNjcUdCT1hJUGPSAcYBQVVfeXFMUHd1NEFjQU55aXhZNnpJWk5YN1kzeDZyeWxEQk9qTFltMURfNXhNYVVzZ1VlcDZJYnEwMzRXbVE2VHgybEJMenMzWXVQcTlZS2ozX2FyQTNrTnoxTnY0ZWgwOEJBQU9KcWlURUx0MERpLU1aVlVyZkNndjRVcWtYOTVtMzV2YjNuZ0Z5Y2hTbDdLSGhGSlFhMXJBVGE5djRvcEVXRHFOZ0IzejIwZHJhbEU0a0x1ejBfcW1ZV2FaNy1tcm9qVlJR?oc=5",
+      "pubDate": "Sat, 19 Dec 2026 04:45:26 GMT",
+      "description": "Delhi's AQI hovers at 231, cold mornings and 'poor' air quality to persist India Today"
+    },
+    {
+      "title": "Delhi records 'poor' air quality with AQI at 231; dense fog engulfs parts of North India - ANI News",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQMWMxNGl4Nl9RdExuek92ZUJGSFRuQ3lVZERuVWM2ZTN0aVpLMTVnaVkyOEVLd0VPMHhyakdhS25Pc2ttdkpoMDRPX09qa1pSQnhveF9tdEJCdWZGTVlOTGpxeGtKVkp6RW5UVkVMU1lsbGM2NGV5UERKQ0JtdGttX1hEVDNNT0JyQk1CQXNZc1BEZnJWU1YyU3RVQXR1QndGZzIyRk5pUTI0VUxJS29UdmlpVWVSNWo3V1pzRnB3NzM2MmtUQ1VxN0tZcElXcnNkUE51bG1KazEzLTQwMmhIbWFoeXU?oc=5",
+      "pubDate": "Sat, 19 Dec 2026 03:27:00 GMT",
+      "description": "Delhi records 'poor' air quality with AQI at 231; dense fog engulfs parts of North India ANI News"
+    },
+    {
+      "title": "Once again, a poor pollution report card for Delhi - The Indian Express",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYm5iMlJwekRBM2dJN1c2dW1KSkNkWWIyNUhUc2dZMC1QMGhVbGFiVXNsX2x4LV8yR2F1MTVrVWxuWGdua21waEYySHYzenpJTXc0d2JuaWtnaXoxV1lRM0pRSHlNemo5YVZqQXJrS0xuSTN2RzRMNldldjliNHVZMVViU3lqWnY2YmF2NXZ3WV84ZUpma0FNbGh5YXBic0ZjVU1QUWpLS0Fvc196U2syUEpB0gG4AUFVX3lxTE1IY2hTc29nSjhTT3JlM3FSWHpIWHhmVDZ4b2NSdkx1ODBYdUx0eUdNVTdXdGdMZ0VOQUhrRDNrTHhhcVMtTFptUHRPUm4xQ3B5bTVTVU11dG9pQmozWGZBMUJFNXNGSmY5OGFFN0RiUnM4b0xTbDBPeFRZaDRFcDNPOTFtUnF0dEhEcjd6TEpSZ182Y3NWSUZTTFlFNDhNMjNxSWJPRVNuZUNFZVE5R0dyTUV1VC1SQjA?oc=5",
+      "pubDate": "Sat, 19 Dec 2026 01:10:48 GMT",
+      "description": "Once again, a poor pollution report card for Delhi The Indian Express"
+    },
+    {
+      "title": "India Weather Update: Delhi Wakes Up To Dense Fog, Poor Air Quality; Rain Predicted In South - ETV Bharat",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUEktazhaODI0d0diZVlWMGpvNmY1eXZ0SGxWOTIzN3hSMFhpZWlQaWJRUXQwMDJHNkhSZWRMTjBUNUZVQzV6X3NFU1NyMnI4RjBNMGgzVzJQRV9QM1dNeGg3djBaT0c4NGVKdlpNVlEzeUVVUEpSZjdjQnhYeWFyYWwtaFFfa25OczlrSVAtUkEwYW45dUhPNU1fVml3MlJ1TTJ2ekZ2aUpfbzE0QUUwYjZ1VmlSeVVpcnF6Uk85Y3rSAcYBQVVfeXFMTWdKXzhaUjNLSG90LWFQeW1IdnM1aFh3NlY0SGwzX241NFVfOGRJY1NmbUcyZDEtSVdCTjRsLXhxQnNLMXpNdmwzalVnRzlJemxnQ0hhVnVza1d5SVRtZWJuQjQ1ak02NmtCNkE3R08xOGwyUEhlUFFTMzJlcDFWZkdjTFVDUjlhdXlzdkk5enhRb2tsYUVxNHVvQWVEVlFacjZiTWpLTHl2NnlJdERjblJ5VVhULXE3XzU1QlZMSGdNZld1SDFR?oc=5",
+      "pubDate": "Sat, 19 Dec 2026 05:20:09 GMT",
+      "description": "India Weather Update: Delhi Wakes Up To Dense Fog, Poor Air Quality; Rain Predicted In South ETV Bharat"
+    },
+    {
+      "title": "A Little Relief, A Bigger Worry! Delhi's AQI Improves as Toxic Hotspots Persist - Dynamite News",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVy1pNmNScW9zX2ZqajFUMFFsTDBCRlJ1bFJwcE9YblpwOWxVaDN2ODhDblBoNkJORTh5bTJSOEVhZjZxZ09TRy1QdEFVVGdnR0xPYjRBRWlublVZOHNhNTdOQkpYMVIycTRzNzRpOE9tTWRlUURPUmJlTzhjR0M4OE5qNkhrLVNYTk5pd1d0OTZ6TmF1SWfSAZsBQVVfeXFMTmdDX3BqOUIxSi1mNEtfUzdEak50WEVZdXZ3Q3g3WVhmcmo0dmN5LXlia29qNDJRX0xUOTlycVVENFhIZU5XY3Nzd2ZadXZmUERiOUNnZS05b0JISXU5X19QbGx1WkRUZy1MT2IyVjY4QnBoRVhhSXR5QkpXTElPb0F3bTBXcU1mNVBadUstaWhqcDd0U09TWGhTOW8?oc=5",
+      "pubDate": "Sat, 19 Dec 2026 02:30:30 GMT",
+      "description": "A Little Relief, A Bigger Worry! Delhi's AQI Improves as Toxic Hotspots Persist Dynamite News"
+    },
+    {
+      "title": "Delhi’s winter chill eases, but fog and pollution persist; Capital’s AQI remains in poor category at 222 - The Statesman",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPOG53T0FDTG5UUzNpdTN2bURHeG1QVllESlFzUFQzdEY3NTFHUkFPdVkzU25XZk5oQ3NJT2twQzVOLVVCWEljTFhTVWNPekpTb3BkMjRhYnU1MUgtOXV1QUdNalRYVXpyLVZERGRrTy1UQ1puN1d4VXpUUk4yZUt6VUx5VEZhcGFwb0pVdVNCa2FvWTU1aGtWNmFXem5aNWsxb3BCS1BWRzVGR2p2ODE0eGR2WXVsWDdPaTZGSUQ0ellkRndKRGx1YVhVSlRaa3ZTUVNRUloyNjdwMTJC0gHiAUFVX3lxTE9RT0NETG5nUEwyR3FuVnQ2NlpNZHAyaWZTamZ3bm9PdWx1Zk53TnBIQ0xnaTRDeDR5eTFzUGR1SnlaN3VQUjNCQXVTajJPV1Z6eG1pWkdpRllDT0swU3ZQaHY1MmppLUQ4b3BjNktySzZhR1hqZVhFdEJoUEFsTm5Ed3R4YUduN05VWDZzRE1tQ1lYaU9WQTFpNmMtVUp4TEVQVFFsMjVyakdqblU3aVdoUTBzOUJTVExud2xwZ3V3TkltN2tXNFNsbWdNUzRFMlEyNVdTOHBYcUxZcGZVUVV3RUE?oc=5",
+      "pubDate": "Sat, 19 Dec 2026 03:36:00 GMT",
+      "description": "Delhi’s winter chill eases, but fog and pollution persist; Capital’s AQI remains in poor category at 222 The Statesman"
+    },
+    {
+      "title": "Delhi minimum temperature drops to 6.2 deg C amid poor air - Mathrubhumi English",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQTJTV2JhU1p1ZjdfQW5seVNSSmlwV3cyQ3VDdnJBS3RtUklXWUpKV0ZFQ1E4dXp1NzZ2amRYNXZhdlJkc1M1QUJWeWtQS0xDRTdiQ0pFNzdVTG10RGd3MGV3UU1YX1lObUdTNEtXT0hmb0hCX0Jkd3hsRHBHUFlma3NOaTZtcTNxNHBYT0dUUV9odDlFNXB4X1NLMWxQVDlnUFBoTnpUbnBFamx30gGyAUFVX3lxTE9yX05VS1YxZE5pc291NzRlSnJEUE1TYTA5Ykx0OElYbHEyTDhOUVJ5U2pGSzFYa2U0OWJfaC1XSVdRdEU0UFhZQ05rMDN4ZC1nVkpCbXd2emt4ZE9oSHp3dUhJZTIyT1piRUk2VmYyenhTZjhkR0ViUW1PelA0QmwzY20waTVpQXFJTXctQl9JUTMtcXFDMDh5QUY5SXJ6YXM1SzUxSW0wdktWR1JCTHV0QlE?oc=5",
+      "pubDate": "Sat, 19 Dec 2026 04:44:33 GMT",
+      "description": "Delhi minimum temperature drops to 6.2 deg C amid poor air Mathrubhumi English"
+    },
+    {
+      "title": "Delhi shivers at 6.2°C, AQI stays poor at 231; fog affects north India - Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRVVqSkIzeVNlUC15OTAya2hwNXNhTkIwMUw1OFJjb3dBZTdrUjl3Z1pwcDVPS3h5UkRnNkp0eHFNcUdLQkJHT2pwOEN1aF80SGhiUklvTlo3aV9UZ1ZJWm5NN2FST2hUZmpjbXBibW5iOEw0alZCcnFlek90cU52d01NaC1OenRHZUhhUEM3Z1k4YXJrWUpPdlZwWDd5alFnNWJVenB0QVFVbWtFa3ZLV3FRVHN6ZnRqVzJ2ctIBwgFBVV95cUxNOWVJN1lXLVk5OGFTSXU2QzB1QUdYSkpIeUgxcjBnUWZYdGVsZXVTSU5JUVFaRmRNeHRROW1reXUtNU03ZHRiS2Z1TC1HelUzNFFXV0xlcFVqZFB3TWtFNjBfQ2hRbkVTUEwtb0otX3lwUFNCWlB3MXZTRnRpM2NaY2lBbi1FOHZOZnFObkdvYzZkUW5KN1RlOGpsZWEtOUt2b3dJaE9Ea2NUeGwteHlZUlp6TndNeUlidG45b2x3UTlndw?oc=5",
+      "pubDate": "Sat, 19 Dec 2026 04:53:22 GMT",
+      "description": "Delhi shivers at 6.2°C, AQI stays poor at 231; fog affects north India Business Standard"
+    },
+    {
+      "title": "Delhi’s Children Can Breathe ‘Clean Air’, Says Environment Minister, as Pollution Levels Remain High - TheWire.in",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQRFdqRUhFc3lDaHZRbzRKVWxTc09Vb2tfeWpmakJFVTNBWDhRRUJTdGpfQk9nejZxNVpzajY2SFF6U2VjZnJvZTd1VHJhc2tSOVJVd2ctY3V5VmNIdXFLcVBpZUdmbGxkZ25yR3kyWktRQmNFMnBVZ0VXaGRlZ19ZY2JxODZkQWFjaWZBVHpIQnlSbGlPaS1EV2ltYXRFZlEwemUzVDlYam5zZlNQMGsyTXBqWDctcWdkbFZIU3NJWWhkdzhzcTNmUk5YQlRwa0tuUUHSAdcBQVVfeXFMTmlkdk5ZQTlhdFJzUlRUTmdvR19oZlg5dllRVkotSExseU9SNjJmcnczNzdENmYzZTNuYldqUURyVnZZT25qc3ltb0M1LXAtWW1uNHJfMDQ4RUR5Ri05ZXhvTmxEYW1KWDlXSnBobUIxMlFsUTRCN1dhVGFBdlhWOUtrUl9RSXJQN2dTbVl0UTdoc185c1pqd2VFSnExaVVNdnltbFhhZFJDNGVfRnZ4M3ZLbTdaYmphb3EtQTcxOUx0YWd3ajZVdzlZOWdZeDNEMzY2ZnJnX3M?oc=5",
+      "pubDate": "Thu, 03 Dec 2026 08:00:00 GMT",
+      "description": "Delhi’s Children Can Breathe ‘Clean Air’, Says Environment Minister, as Pollution Levels Remain High TheWire.in"
+    },
+    {
+      "title": "Sulphate pollution from coal plants can travel hundreds of kilometres, study finds - Mongabay India",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOWczczFNaW5BTWZxMjBZZ0FOVUZ1cmxNYTNlUUZRMU93YVhHUGc2cmFiYjd4MklWTHJhWi00bGpPYWFqRy1mTE9ZdjBPdDJ4TVRjZjZ2LUduZ0U2YjhyNjBza251bkVFUEhWY25GRG5sVFZycjIwQ1JNQ2dzUlhTZ0MyTTZIUjFBcnlQdWJPNi13TFI4dVVSRmUxcE85a1BQNXlXbER4d2YwQjhhT2hSRFJRa283UXRJ?oc=5",
+      "pubDate": "Fri, 18 Dec 2026 09:20:32 GMT",
+      "description": "Sulphate pollution from coal plants can travel hundreds of kilometres, study finds Mongabay India"
+    }
+  ]
+}
