@@ -2,15 +2,15 @@
   "feedUrl": "https://news.google.com/rss/search?q=(Delhi+OR+Mumbai+OR+Chennai+OR+Kerala)+air+pollution+OR+AQI&hl=en-IN&gl=IN&ceid=IN:en",
   "feedName": "\"(Delhi OR Mumbai OR Chennai OR Kerala) air pollution OR AQI\" - Google News",
   "feedWebsiteUrl": "https://news.google.com/search?q=(Delhi+OR+Mumbai+OR+Chennai+OR+Kerala)+air+pollution+OR+AQI&hl=en-IN&gl=IN&ceid=IN:en",
-  "fetchedAtIso": "2026-12-22T00:05:44.842Z",
+  "fetchedAtIso": "2026-12-22T13:33:24.901Z",
   "articleCount": 10,
   "sourceMode": "static-json",
   "articles": [
     {
-      "title": "Delhi's air quality 'very poor' with 359 AQI, likely to turn 'severe' by Wednesday - The Hindu",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZ2xPSjgyeFl0X2oxNjFZRjRhbzlob1poc0lsWDlWeUtGRHV1NWVveEJiemJaLVEzeDhtTTg0bUF5bkR4WXlFU0RmWU1QVmd2S0V1OGF2OUlic290VXRoX2NTb0VieWZJMmsydEllZHliYkdVSElzakpuZ3ZhZmlpaUltWG8wRUIyQ0poYllHSnZmUDBIY2FmWE1rRklmX2dMdk5uNndfR1BvU1pvM19BX2ZTUktaRkZscEpCSEZ2QVRRNER5aEhDYjBNOHNZUG5qOHJ6d1Vn0gHcAUFVX3lxTFAyREc3WklBazRPcFFQSHB5aFF4dEJMbjB0cXhIUDZJU3BBc1VpSVhnRFJFMTRTNUxhcGpCcTc2eno3WUE4ZUI5Yk5BZ2YxSGdkdlFyNE05NHc2YVM0U2dYeTFKNVRnUDFnX2E2dGp2a21zaW1zTW95TU1QWUtXTnpvUzJNZ3JhUFNJb3Fxc05LRWFTR2pPOG5IcS1DU2NxaHJjcTZ4ZkVFNnhlWUFTTzU1VjA3blZnQzNkcGYtZU9NUUp5cUVPUWpmdjVTeENKWXY3U0UwUE00WWV3Nlo?oc=5",
-      "pubDate": "Mon, 21 Dec 2026 13:26:04 GMT",
-      "description": "Delhi's air quality 'very poor' with 359 AQI, likely to turn 'severe' by Wednesday The Hindu"
+      "title": "Delhi’s air remains ‘very poor’ as AQI hits 331; fog forecasted - The Hindu",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVGlEQm5LYVF2SndSSG5pSzVPbHFrS1FuanFScnJsU1BJLWdqb2NKMVRoYmE0OUtxNjR5MTRfSHVYcTRjMWVMdkJfUm4tR1dZZ0tBYmZXbU1EUmxJRWFLSDFxY3Vicm9BZUxiVXNKajFlSDZuU0JRWTQ4R3lORWpMWFc0Qy1HczBIWkxnMmhXeDU0OUs5VF81RGstTkVac0xIUXBiQk1sUXRIVjNjVG1EWGVSRzRxQU50WGtXOVpLb9IBxgFBVV95cUxPRmJwZGlfck45a1JnMFpuZUhvMklHZ2N2YVRjcmZWekVOSFNiVndOWmE4NjB4SWdHQkZ2bTdjRHM3ZmY3SjNLWENucm95QlJQZFFmTEsxXzU5QVNOVGg1eEZ2UHZqN1Q0MUdlNTlrVGI1ZF93RzdrLWptXzJ5bzRXUUE3QlBMd01haUVyMm9wbF9YdjM3VzdfZ2wyRnlvTDc0NkhmeEJxRVk2MHROZ2ZBOXB6Sk1FckdpT3VXanRtZ2h2UVRjTFE?oc=5",
+      "pubDate": "Tue, 22 Dec 2026 07:41:41 GMT",
+      "description": "Delhi’s air remains ‘very poor’ as AQI hits 331; fog forecasted The Hindu"
     },
     {
       "title": "Not enough BMC hands to monitor AQI - Mumbai Mirror",
@@ -19,52 +19,52 @@
       "description": "Not enough BMC hands to monitor AQI Mumbai Mirror"
     },
     {
-      "title": "Why Delhi-NCR may face another spell of poor air quality in coming days - Business Standard",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNOW0zeVFCVUVKWEdMWDlQSGlnNXVudzUxaEpCLVl3MjI3ekUyR0M2ZVptc1dmeW14WXhEQmNjb00zVzRDaG9UTWE2RTladlE0bEZXU3N6T2p6akl6TFd2b0Q5UG1LQTFuVVVQQVJLelhKNHFZNHg2cnVMdkVQc2k5cE5wWG1zY292RjdFaDRZWXBFTlV6Y0lmOTdXRDlxWHMyQjVnNUdiT1RTMXlZWEpmVldtRDlCSVhndFhfb2ZmLTNGa2FTX0ZDRUVjSdIB0AFBVV95cUxQRDJ2NmxrWkdxOUZZRmVxd3c3MlNaSnJfSEhKV1VhWms3aUxUVGJsQmlIaXJWaHBETU5TMVhLRXZCZlhWVlJzamE3OUJfLWlZOUFZYUxCdVlYVzF5YkpyVVBjZHBjV05Jb09BRzhtbEN4bHJkWmdlUU5fS1NTNGJybWJjNUxmMzBEcDhXemZER3ZEZVZHRkViLXZVMWttZjNjZlpmV3JsUGd6cGtCeVl3Xy1HMUIzcTE1Ni1tdzUyeG45RnVBSER0eHNvSUc4ekd6?oc=5",
-      "pubDate": "Mon, 21 Dec 2026 10:33:39 GMT",
-      "description": "Why Delhi-NCR may face another spell of poor air quality in coming days Business Standard"
+      "title": "Delhi pollution refuses to ease: AQI at 337, transport tops local sources - Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOU0xaejhBN2VjTndzUFp3QmRKOXQ0TFFZRmZvNURUQ2RZalRVVEtBWG5JTWg2RDZJVFRZeGRFdGU3UU9MT0Z4Q2t1bHpKdTMxY0d4czk4NGJlYVZ6T0pnaXlDbnhSVDByWWZsOFhMb3NhWTJtUTdXZDNqdllKVVdnY2dBZ1YwOG9fQW5zZXU2RnFpUEdrR1Z0MXhQZndJaWxOWXBPUEVqOUh0Mm1zUWNIazNfZ3AtZnIySkVLVUpNYXh0NnJRbktoSFY5TUJVdTlYOFHSAdcBQVVfeXFMTzhEM09MVjdoQzhZaGZUN0dPRmZEZ21fZXFZaGpOYjRIbVRwVGFMVWpMWFpqcnp4MUZWTkkxM1ptNElMOVpNNFlMRHdBZGcxa3VUZHpudjBaRG5MOE1JVlpzSkVpVnV4czluZUtmY3VRZ29wVzdDUFd4Sks3SEZWZTJwdzR3cmlQc3pDQXRQSm1maFp6WTR2TFVoNjd0ZVF0Vk9YWHRBYnpnMUZkY2xjZVBqdTExS1FHY0RfOU1fQ0VhY3NabjFSeUlJdGg1VE5MMjd3V2twQlU?oc=5",
+      "pubDate": "Tue, 22 Dec 2026 02:52:02 GMT",
+      "description": "Delhi pollution refuses to ease: AQI at 337, transport tops local sources Business Standard"
     },
     {
-      "title": "Delhi-NCR air pollution records long-term decline - www.newsage.in",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1OR1RGaDNhcWp1QXF4Z3A1WktJb2lGcW5lWVBfUGJRaHBZeXBVaEdJeDRiOTJHUmlGV0FTNjNrVkRQd25lUVNZMW55RmVEZ1R6NWNGWnlyTWdreW1BaTJXR3NwX1hBNTJJLUJzemNIWnd5aHM?oc=5",
-      "pubDate": "Mon, 21 Dec 2026 20:38:56 GMT",
-      "description": "Delhi-NCR air pollution records long-term decline www.newsage.in"
+      "title": "Delhi weather: AQI nears 360 as pollution and winter fog grip the capital - Open Magazine",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUUdVQnBDeEVTMFA1OWhkcDY2SUx4MFY3LTAweWFVZVkzMkIzUGpDNjhQVUF1Z3FxeWZpTzQwU083VlRIZHl2SzRyWkJnNkoxZVJHd3V2dzdiUDZJb3ZmQXZkbEdzNmlMR0VQaDllMXRSbWItWEE3QTRKdDFGNHUyTmNFVkZ4cDRVaDVPYV9CWklmNVFRR2p6OFRJMTVQcDMwcDFNM2QtdFBBUQ?oc=5",
+      "pubDate": "Tue, 22 Dec 2026 03:33:45 GMT",
+      "description": "Delhi weather: AQI nears 360 as pollution and winter fog grip the capital Open Magazine"
     },
     {
-      "title": "Another Delhi winter, another round of parties and convenient excuses - Newslaundry",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQnllOElKSkJuaVhkRlo4N1UzM1Q5cFMxRHJTWHpZN2lJQVFZMTk5d3RoV3h6TUcxdXRmMF9LU1pMZ19NZTVTUjdqdURsc0prdUU1TTBrdkotak5VR1BGZmd3YzJPZDBEMWloX0Y5cHVpMElTaUhjMlFxSlJmX1UwSm5VbWVBUjJ3ODEzdFdURWt3bHdJVXBDN3hBWl80aFNjSDlYR2ZweWNhdnPSAcABQVVfeXFMTk95T3VVVzZ5QTRnUUhQR1A0YllKMWw4UzE2VzRQX1V4c2wzaFppa2NTZE9SbUw2QWVGUFlPSWFjdUl3NmpqSUxlNVI0M0gzcG0xM0hTQmRZUktkbWhsUEw3X2l4Wk10UVh2SEk5UXFxNnlEdzJSdkQ4VmNsV1VDYWtYTEJkRWY4ZkFtY25LUF9iQUV1ZWVpSGVjR3pJTTdJRmVGT3FkUGJtdUtaZ0hpMUpDdlRmSFRhOGJlT082RDBY?oc=5",
-      "pubDate": "Mon, 21 Dec 2026 13:08:48 GMT",
-      "description": "Another Delhi winter, another round of parties and convenient excuses Newslaundry"
+      "title": "Delhi AQI at 346: How polluted are Mumbai and Bengaluru? Check city-wise air quality comparison - IBTimes India",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNeVoyYjRoalhPdGFVazBQTzVHZWdNLWJVVWxmUE5jakhxMnotTUxoQWVnN2Ryc0phaklkd3hkR1VqN0tBQW5ZeVlQWHVYdmQwRWZaSkUwYVpiNHk4OFdYMGlod0daSk9qRjliaVdLT2xTT3pVTkxhLXVHZGVRM1dIOHR2U3dJSlZnMmw5ZVRJUGh4TFZwRVBiTEREOEg2Nzg0aFY2OWxoYUtZTk9KQmFmQzdueFZ4SE1WY1Yw?oc=5",
+      "pubDate": "Tue, 22 Dec 2026 11:48:00 GMT",
+      "description": "Delhi AQI at 346: How polluted are Mumbai and Bengaluru? Check city-wise air quality comparison IBTimes India"
     },
     {
-      "title": "Delhi’s air quality remains ‘very poor’ with AQI touching 350; cold, foggy conditions persist - The Statesman",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOQmF1ZHVsbHNicVdWMDBQc2pSdDhyalM2elZMeHVzOWVBNUkxZFlxNHdlT3YwR0l2YVgxWUxBSGw2aG1xRFk4WHNTaHNnXzgwREdTeklSOUpzS0QyQm9JNE5xQ0prMnlWdkNkSXBtNXdjc3c1ZHg2YUlPamFHcG9LcXNWcER3cDQ0TlhEN3NMNktJQkhsN2RFbUhzQjZNaWtLWTBpMjd2NTYwZVdaR3AyYVdSOVYyYnFWOEVEQjJmR2wzMEwwUWd4ZUY2VVd6Nm04OVpsRkFlWXBkXzlhdHVZ0gHkAUFVX3lxTE5SOU1DZ0piVXN3QU1fd0ZJTmd2VlczMmdtTWxVdkFYZ2ZUZlBCSngwaWZnbndzSHhndmF2LXh3b09TSk5VRlF4YVRtcHdtOWxvM2x2MkNCU1RSVWtlMWtlbkJtVWpDdFJFVXVHUFVmQ2x0M0tIM0o0dWZkTDQ2TERONm9VUUNYNVpZTzVsdkZtbTRfaVRfUWRLTWgzWTJmT190Qkhwa0ZrV294MW92NDJkVUo1YXU4ZjJzVzhMVURMR0RPajc1NTlZaWpGRFktMVdZSFhmMWJfTWh5WnEzQ3pQT0RCQQ?oc=5",
-      "pubDate": "Mon, 21 Dec 2026 16:11:00 GMT",
-      "description": "Delhi’s air quality remains ‘very poor’ with AQI touching 350; cold, foggy conditions persist The Statesman"
+      "title": "Delhi AQI remains 'very poor' at 328, weak winter winds keep pollution trapped - India Today",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQS0pvX0k4aEd3SEp0Um8waW8tZGx2aTg1Yy1sNmZpSDU5bG1XNkhYVWdrbTl0LURWTVVQakcxcUoxQ0tWMTVRQWN5LW5SMXZhb29qWmNyZGhxdjVBRTFOUF9IWXREcXBPbnV6dEF5ZndodG0wZnRMQ25ZbGZSNW44ZU5Qbm9aWHM2bEV1WXdPWF8weVdBTGg5WnhQdlp5SXdTZGp3M1BiV3dGNUJ5QTRPVzFuQVhYRUtCbFVrcXZCY9IBxAFBVV95cUxPYVhMNXRTNW1Ybkd4eVFYRG9SRW5YcGtwZnAzUWxEZ19nLVh6US1pT09pMmk2MGF3OXBBMlVyOWYzSTZseGx1T2JjdjJlSXRVNGdaTkxVVThYUUJ1dnNFaHhNX1NjWXpmMWlWYjVrM0tLYVRCeU1JdnBROG1PTGREb2FXM2N2ekE4R1pGODZLYUwtQ3EwTXNWQ1ZXa2VzaklTTE1jRDAwY1FkOERxQll4SjNFMlhxd2xMX3Zvb2cwWTlsQmpt?oc=5",
+      "pubDate": "Tue, 22 Dec 2026 06:11:22 GMT",
+      "description": "Delhi AQI remains 'very poor' at 328, weak winter winds keep pollution trapped India Today"
     },
     {
-      "title": "Delhi Air Turns ‘Very Poor’ at 395: Is Winter Pollution Worsening? - Open Magazine",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVm52NWg5VVA3NDR0UmwtUW1iem8wcFRYYzg0ZlN5U3ZzTVplMTNyWUZUR1BXcTZsOXhyZXgzcEFnTGtJSnlYaW12RXpESTBSSzdyN2Y4RVJVZENNUUhsSDdKOXpYaGFkamdrLWxydjhGTHlmRmtkS2E2aEVJZVhobi11NzU3MXYxN3l6bWhSdnpLVHdDT21qZFRYN1M?oc=5",
-      "pubDate": "Sun, 20 Dec 2026 05:08:04 GMT",
-      "description": "Delhi Air Turns ‘Very Poor’ at 395: Is Winter Pollution Worsening? Open Magazine"
+      "title": "Mercury Drops, AQI Spikes In Delhi: Why This Winter Duo Is Tough On Your Lungs And How To Stay Safe - NDTV",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPdkF2Y2w4ODFHNGFBR3RSeUFTVmFfeE01UkhJWnI0S1QwUjduelFUaDN3UDZJNGh1XzlMektsY1dEZ2Y4cFBRVUZ0MHVZNTdGTU5uajRrOE9WVWtidm5oR3JLTkJSQU9URkhjZWVoU3hCcG1hbjJyM050RnVlWG9TTjJQbFlXdVhnNHFxbjV6M0hUXy10UTAzQkg5d3FZYnpWVXphWW1mVHA1Wm9Hd1Q0NW8xM256NkdScnZBVnFaMG1HVE90MWVFcmhJNmFwMVROVEY4ZlFLNVZGX05UTUV1dWpZZw?oc=5",
+      "pubDate": "Tue, 22 Dec 2026 01:56:00 GMT",
+      "description": "Mercury Drops, AQI Spikes In Delhi: Why This Winter Duo Is Tough On Your Lungs And How To Stay Safe NDTV"
     },
     {
-      "title": "Delhi Recorded Just One 'Good’ Air Day In 2026 So Far, Government Data Shows - NDTV Profit",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTlo0NXRKeUhDU1FGOHMxdTNzYUxBaWdxUzhxNlR4X1FsV2NBWG9VT1VLRWxDbVFMcWZUV3ZNcXlHc05VSFNEaXVuMWNRTktiZkl6OUg0VFpmWnZ0RDU4XzNpYXpFZXdOVVRIQ0paMUlJZzQtR3l3bzJmRHVSclkwZG4tOHQtS2Z4Si1CWGpfa1ByVGRQZUFyZXl3eUxYREZoTG1rUkp2TEowY3kyVnlMSzZkdDNaQQ?oc=5",
-      "pubDate": "Mon, 21 Dec 2026 09:17:55 GMT",
-      "description": "Delhi Recorded Just One 'Good’ Air Day In 2026 So Far, Government Data Shows NDTV Profit"
+      "title": "The air in our city is now so toxic, we limit our three-year-old's time outside - BBC",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NSzVDV3Jabnd2QkM0RjNwRzk5ZkJrTEZidXVTLTBLZE1relFKWktjSGViSnh0bG9sZUJEM2swdHVNekhjZ19wY3F6VWhBS1FILWF3ZEFxSXN3bkU?oc=5",
+      "pubDate": "Sat, 05 Dec 2026 08:00:00 GMT",
+      "description": "The air in our city is now so toxic, we limit our three-year-old's time outside BBC"
     },
     {
-      "title": "Delhi’s air turns ‘Very Poor’ again: What the next few days have in store - The Indian Express",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZW0taFd1eF9YU3NRRjI5R3Q5OW1Xd3A4Q1VUVVhxVlJlWkw1RzB2MWxTSWVsWVpXNHoxREcteWRib3NrRkMzekdUS1pCRHVyd2U0YlZoVVlQQ0FST1Roa09Kb1ZxN2tmMjA2MFhuZUZvaGs2ZzRZaTVVNk1TQkpZYjNPenBPS3BNeXRZSjliaHkxZHI5a0V5VnVsd1o3RnJ3U3M0dmZ0OXdSTnpZVHVNbFJYSjNSdGFjZ0RQSHB3YmNXR0thcnBoTDRGUHU0R1NKUWV6YVhMY9IB3gFBVV95cUxPWHA2ZzZONmNndWliQkxsYldESk5lelNvM1pZb1BmM1pyOFRKcVRscDMyVTRndXRQUVJzY0lLZW1YR3R0TElTUFV3dm95OGtZTU51d3EtVktwaGJNd1VfamlUTm1Cc0Z1dlVURGNCdTNCaFhzc1VOOXItakR2QzV0NG95WUJTV2Jwc1RtVHJtbVpFMVZKT2NmbUJ3SGRjbjVtajdfT2Y1OTFMYXp5R0hXZTgzVllUX2ZWdDJFNElxLURXZTVlVU1QejR3bV9QOWVCUWg3MndXT0FGN2Rsanc?oc=5",
-      "pubDate": "Mon, 21 Dec 2026 12:39:11 GMT",
-      "description": "Delhi’s air turns ‘Very Poor’ again: What the next few days have in store The Indian Express"
+      "title": "Delhi AQI today: Air quality remains very poor at 339, Sonia Vihar worst-hit - CNBC TV18",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRTF3MmJSUEc1VFhpTC0tVVNiaDlUSFM0OUNCaW5IUlpHcmRnTlZ0MWFGVUtvcHg0bEtTVFp2ZDZZZHZsZVgxUG5sd2RZVkR3N0dIU1hNT1h1Zk85ZHh6TGdyTm9xWkRsdmFtX0stb1A1ZHlmb3ZTbGZnSzhSVGQyUGNTenI0Vm9SeXhSdmhINWx2djNOaElic1Z1YU14SmN0V1l3MkYxSU9tRklfVjhKcjVXRE5oQzRlZW9OU09Qc9IBvwFBVV95cUxNRTF3MmJSUEc1VFhpTC0tVVNiaDlUSFM0OUNCaW5IUlpHcmRnTlZ0MWFGVUtvcHg0bEtTVFp2ZDZZZHZsZVgxUG5sd2RZVkR3N0dIU1hNT1h1Zk85ZHh6TGdyTm9xWkRsdmFtX0stb1A1ZHlmb3ZTbGZnSzhSVGQyUGNTenI0Vm9SeXhSdmhINWx2djNOaElic1Z1YU14SmN0V1l3MkYxSU9tRklfVjhKcjVXRE5oQzRlZW9OU09Qcw?oc=5",
+      "pubDate": "Tue, 22 Dec 2026 02:08:48 GMT",
+      "description": "Delhi AQI today: Air quality remains very poor at 339, Sonia Vihar worst-hit CNBC TV18"
     },
     {
-      "title": "Air quality in Delhi slips into very poor category - Revoi.in",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPaVFvdzEyMzQ1ZjlGajlQZkZRcU4zeTFYSHkwbWtBcTBmOV9JSC1SY19ucnhVVjc2dlhTbW1hUEFJOC0zMjc5VWFLYzdJNXQ3WmFQRmhOUC14elpfbUE4VG9YdVdhbW9KNUcxT1hnbDdyb0dLNWxxRE9aTU80MGhEaXFB?oc=5",
-      "pubDate": "Mon, 21 Dec 2026 06:03:33 GMT",
-      "description": "Air quality in Delhi slips into very poor category Revoi.in"
+      "title": "Delhi weather today: Capital wakes up to chilly morning at 12°C as AQI hits 352 - Livemint",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQenRQMlVWdk15aGpPQXNvLUhYRmhOU2pPcmFwLWxkakh6bWhyNE5SX1VkRmtiM3Y0NUtCZVFHcmg1bzVxMHItc19DSFJxRmNJTnFHdG02b21MeHFCelU1NjF1UFhvZmJ3b3lLTDdFaFhiSmh2bEZFbHpLNGxoUzFLVXg4aFF0aUZYT1poelpnR1NKRnV0TG9OZFRtcUhmMFAtWkctcklVWFRUZlVRTmNsMXliMUlacldRZVVDN25xSDZKNFlkVXdISmpRT1IyQ2vSAdQBQVVfeXFMTWhTdFgyUzlJWE9yV0FOQ2pYZlROWDNHd2k3UmNyNUE0T3R1aVFSTkdpYnBEcHhYSjJiSjY4U1EwRWJBTWtOYWdVRWlYNGF1M0h3cGJrQ2d1MEE5Nmk1aklld1dmbG0wUmlrQ05tOW4xazY3U0FhTVlZNGl6eGlOcXMyaHZVdm9aZUpXLV9uRks5Y2lNNk9VNWxHOG5NeVRuU0Ria1J5dnZEeGYtbldMRnpGSS0zZWZSMFVzZEpFRWhpYW52ckVlVlBQYk05YmdxNllJb0w?oc=5",
+      "pubDate": "Tue, 22 Dec 2026 03:00:46 GMT",
+      "description": "Delhi weather today: Capital wakes up to chilly morning at 12°C as AQI hits 352 Livemint"
     }
   ]
 }
