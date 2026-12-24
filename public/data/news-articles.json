@@ -2,16 +2,10 @@
   "feedUrl": "https://news.google.com/rss/search?q=(Delhi+OR+Mumbai+OR+Chennai+OR+Kerala)+air+pollution+OR+AQI&hl=en-IN&gl=IN&ceid=IN:en",
   "feedName": "\"(Delhi OR Mumbai OR Chennai OR Kerala) air pollution OR AQI\" - Google News",
   "feedWebsiteUrl": "https://news.google.com/search?q=(Delhi+OR+Mumbai+OR+Chennai+OR+Kerala)+air+pollution+OR+AQI&hl=en-IN&gl=IN&ceid=IN:en",
-  "fetchedAtIso": "2026-12-24T13:18:52.554Z",
+  "fetchedAtIso": "2026-12-24T22:31:31.088Z",
   "articleCount": 10,
   "sourceMode": "static-json",
   "articles": [
-    {
-      "title": "Delhi AQI at 370, 23 stations record 'severe' air quality amid dense fog - Business Standard",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOOUozenliNFc3MS1tWkZ0S2dPN2FoWm1URUgxTXFidlF5OV9ZZ00xYmlhTlpkU00ya1djNjlQTTNSWFZwT29mZWdCaklNZndWal9scTVIRTV0R3FMQVY3ZDU3UjduXzQ1bzMzN1hydmhaVzN1OHo2cHlmVnlQYmNIellpNWZlN25ybTl3T0NhbXpPUUl0S3JnU05Kc0N6WlFVUUNpb1BMRy1qVXhuSmNsUXcxa1FVVFRYY3NNeGV5SmtKS3Y5UEFudzFxaDRkQlXSAdQBQVVfeXFMTjUybFJ4T1luNktrQjBNMG5LVjdRWGJRNFRvTnJMWnBTTE55Y1Z3RF9ZOHVuVzNwYUhOZmFRSVlRUVNRY1ZsNDVzeGY0eXh6dTllQS1CblBwalZkZ2dLRHhHOHNpNjRGYk1hSFc5aXpoY29ieWdrbDFKY254SmRJVUVUWG80WHUzR1E2cUtjdzZoUU53ZUVCdzljYjdqSmc3ckktWVhUYWxzbzR5d1JCUVdWazJvRE13ZGFtVmQ5bWxtb0xTWHVnRjBPU0VUcmpabGNoV0U?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 04:07:46 GMT",
-      "description": "Delhi AQI at 370, 23 stations record 'severe' air quality amid dense fog Business Standard"
-    },
     {
       "title": "Delhi AQI jumps to 367 on Christmas Eve, 10 areas in ‘severe’ zone as dense fog triggers airport advisory - Open Magazine",
       "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQR1VPY0dXb0hWUDdwVVZBY2p1SjhsT29SQU9ieUs2dmg2T2tURUozelNWNzdNQkprR19LcGtsQ29SbTUyWHhxSlJUVmR4ZkRSNF84a3lySnd5MEJieUxWNHhQY2U0U0pfcjl5bkhmUWx1Zjh3a1UwTGJjT3ZSSHJEbE8wUFJtekh0NlV2d3g4WTRWMl9SR2drbExPMHp6UE1iYTRYOTIyOGt4UzRteVlDQmFPc21RRXhZT043WUJkaGttQS1xTllZYWJPVUM5TW82R3c?oc=5",
@@ -19,34 +13,34 @@
       "description": "Delhi AQI jumps to 367 on Christmas Eve, 10 areas in ‘severe’ zone as dense fog triggers airport advisory Open Magazine"
     },
     {
-      "title": "Delhi Chokes Under Toxic Smog as AQI Crosses 400 in Multiple Areas - Dynamite News",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNakpBenNnUWRTem9RNmkwTDVTRm1qRUN2RHFIcWxTeWdfNjhUNGdfMUo4eE81MUdKS1o5dkViRE1GQW1XSV9KY1ZCaXNXeFE0aG8wUXI1UlJqUGU0dEs5aEloWjdfNjl0TFNzYk82NlFfNlJpZ2J2MFVvRHFSTW5LONIBhgFBVV95cUxQOHNfNzNYTzJwUGhWLW41bnJmek5tNlg5OElSUWR5dzM1YlNpNVZhdDdQd2dGT1d3SWdiRHB4blFhenRzS284TktZZ3RuN0N3U1hpRVFhbHlEYnAwVmxwTmNnZV9YSXRza3ZUMHkyN1FSWjduRDllLTJiTWN2elJrRHdFOUNyQQ?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 02:42:26 GMT",
-      "description": "Delhi Chokes Under Toxic Smog as AQI Crosses 400 in Multiple Areas Dynamite News"
+      "title": "Video | Air Pollution: Beyond The Lungs - NDTV",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE15aWR1RzlzMXVWRkhaZXU4NE5nWHc1dUJKZzhSYlhtWnpEYkE0NXNCQ2JDcW5tWjhQZVhkSWJtX2xSUlpSTW5KZ2FFeDRuWUFxZnZic2dwSVRnRGJwMHdIcENIQVBHaEgxc3N6NDFBSDRCZlk?oc=5",
+      "pubDate": "Thu, 24 Dec 2026 17:59:27 GMT",
+      "description": "Video | Air Pollution: Beyond The Lungs NDTV"
     },
     {
-      "title": "Delhi's air quality 'very poor' with 359 AQI, likely to turn 'severe' by Wednesday - The Hindu",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZ2xPSjgyeFl0X2oxNjFZRjRhbzlob1poc0lsWDlWeUtGRHV1NWVveEJiemJaLVEzeDhtTTg0bUF5bkR4WXlFU0RmWU1QVmd2S0V1OGF2OUlic290VXRoX2NTb0VieWZJMmsydEllZHliYkdVSElzakpuZ3ZhZmlpaUltWG8wRUIyQ0poYllHSnZmUDBIY2FmWE1rRklmX2dMdk5uNndfR1BvU1pvM19BX2ZTUktaRkZscEpCSEZ2QVRRNER5aEhDYjBNOHNZUG5qOHJ6d1Vn0gHcAUFVX3lxTFAyREc3WklBazRPcFFQSHB5aFF4dEJMbjB0cXhIUDZJU3BBc1VpSVhnRFJFMTRTNUxhcGpCcTc2eno3WUE4ZUI5Yk5BZ2YxSGdkdlFyNE05NHc2YVM0U2dYeTFKNVRnUDFnX2E2dGp2a21zaW1zTW95TU1QWUtXTnpvUzJNZ3JhUFNJb3Fxc05LRWFTR2pPOG5IcS1DU2NxaHJjcTZ4ZkVFNnhlWUFTTzU1VjA3blZnQzNkcGYtZU9NUUp5cUVPUWpmdjVTeENKWXY3U0UwUE00WWV3Nlo?oc=5",
-      "pubDate": "Mon, 21 Dec 2026 13:26:04 GMT",
-      "description": "Delhi's air quality 'very poor' with 359 AQI, likely to turn 'severe' by Wednesday The Hindu"
+      "title": "Delhi AQI at 370, 23 stations record 'severe' air quality amid dense fog - Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOOUozenliNFc3MS1tWkZ0S2dPN2FoWm1URUgxTXFidlF5OV9ZZ00xYmlhTlpkU00ya1djNjlQTTNSWFZwT29mZWdCaklNZndWal9scTVIRTV0R3FMQVY3ZDU3UjduXzQ1bzMzN1hydmhaVzN1OHo2cHlmVnlQYmNIellpNWZlN25ybTl3T0NhbXpPUUl0S3JnU05Kc0N6WlFVUUNpb1BMRy1qVXhuSmNsUXcxa1FVVFRYY3NNeGV5SmtKS3Y5UEFudzFxaDRkQlXSAdQBQVVfeXFMTjUybFJ4T1luNktrQjBNMG5LVjdRWGJRNFRvTnJMWnBTTE55Y1Z3RF9ZOHVuVzNwYUhOZmFRSVlRUVNRY1ZsNDVzeGY0eXh6dTllQS1CblBwalZkZ2dLRHhHOHNpNjRGYk1hSFc5aXpoY29ieWdrbDFKY254SmRJVUVUWG80WHUzR1E2cUtjdzZoUU53ZUVCdzljYjdqSmc3ckktWVhUYWxzbzR5d1JCUVdWazJvRE13ZGFtVmQ5bWxtb0xTWHVnRjBPU0VUcmpabGNoV0U?oc=5",
+      "pubDate": "Thu, 24 Dec 2026 04:07:46 GMT",
+      "description": "Delhi AQI at 370, 23 stations record 'severe' air quality amid dense fog Business Standard"
     },
     {
-      "title": "Dense Fog Disrupts Delhi Flights, Trains; AQI Hits 367 - Deccan Chronicle",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMk81T2E5SENlYnhXU0NzYmZZeVpEaC1mdnRnWXZZZFIwSk42cVBacEl2NmZrSlc0M1pYUjhiU24xdEE3N2tXb3V4OUdtZWw0ekF6R0FwQnlZajltLXlHc2xtalRpZlFWQl9CN3dXbm9SZWdFbTVkYXRBMEpxOGpXc3pWVllUMGlOcFdvQlhJRm5BV1dTLVp1Vno5M2IwNFNpbnVSSDY5c2RQRVQxRkxndEQwWkF1UdIBuwFBVV95cUxOYXh4RVhDaHF6Q3pqRnNscllPM0NfZHBDbGhyb1luR3dyVEtadXN0NERDRkY3UXRxQVUwcDAzeFRKTG5JWVRZQTZ6OVJVV0Fod3JfYm15UWh2LUNqTDRQSXlZUlExUm1LUE5reUdFVG1KUmhzcGpaWk5sNkxfN2FTY01NTDY4SWlibmVxZTRlSDI1LURtN3VLeG0xNlEzaW5MNmFjZUNNYTBVUUdRREg3a3IwcHIyUTVLVG9Z?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 02:57:03 GMT",
-      "description": "Dense Fog Disrupts Delhi Flights, Trains; AQI Hits 367 Deccan Chronicle"
+      "title": "Pollution may force Parliament’s winter sessions out of Delhi: Congress MP Ajay Maken - The Hindu",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOSGJ4N0F3RFZ6empTaFZFSTFudlpydFhzeTZNSThQSTFfVzRIQXdxU2g1STJCaHFoaVEzOGkxQVFINE1qeXp0U3FFTHlHdWxGQTlHQjlNSjJZSnR6UHNaUzJtT2hKWEhJS205Ti11STJsejNwS0l1clJvLUR6bDktZFg4UnJONkh1cjdBUm9xeEtlS0k1b1M1Unk1c0ZDTmtGeWxjZkotMzRrY0VCSnhQWUh6MlJvcHVacG4tZGk3QVU3ZGJ1TFAzSm1kTHRLVXFNSG82cG1KaVk2d9IB4AFBVV95cUxOZUtXb1cyRmsyT3BYd0dLdVRGYlktaXUxeGZ1enM4Uzh4eTFESlVhUC1STlVPRDFoVDZKU29CQUE5YkZ6Nmt2YTZXYkNBVS1YRlRkLVZiRVgtaGFZWDBwNnd0R2xWUGhWU1ZDNzhYd2FnTk9yYkF2TjRLazFZQnpFam1SZ20xOE9PMnNhQXFVTmlSQUp1TVhMX3RUWG96MXFZdE5JMUdSOEgtMDJfYkpuUmYzcmpxY2hvMU1sU3UzSFFmNC1Xc3dsWEJVemFFdm95a0ZLekUwRU16dTBlcXN1Tg?oc=5",
+      "pubDate": "Thu, 24 Dec 2026 16:34:13 GMT",
+      "description": "Pollution may force Parliament’s winter sessions out of Delhi: Congress MP Ajay Maken The Hindu"
     },
     {
-      "title": "Delhi on red alert for dense fog; AQI hits 372 as 25 stations record severe pollution - CNBC TV18",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVkhrRjMzY1JvX2daSUtjVm14a2dEUEV2SFpXQlFkTDV5ZXEyQzUzZGlzLVFJZmVQSUZPa3A0NEpsWDRlNzRJOXZnVzA5dzRxUk9FVnR6MWRzTVBLWEJvTEtfY0lOR0FjcUM4NzFxbmYxbU91RmtMMUpoSWttWlJxQjRPUkpfLW9IN1ZSeW0wVFNLbWRjYXl0ckpDQ0lwSEZsQlR1Q1g3bGVsY1hrR0tCU041eHNVUVhkUmQ2cHc2bVRJYTNvd2t3?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 05:44:50 GMT",
-      "description": "Delhi on red alert for dense fog; AQI hits 372 as 25 stations record severe pollution CNBC TV18"
+      "title": "Ajay Maken sounds alarm over Delhi pollution, warns Parliament may not return for Winter Session in future - India TV News",
+      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPbHd0Yks3SnFnRFlIZUI1amhNcDF0ajl1VHZSRHM4Nm9PZEQtQk94b3JpWWRwQXQycTQ4VENGSlpMSWZnWlRiLTU1d0xod1hqVG0wb2VsT21uNnJUWktYZlZlMllQV1hBQ1lVOUhlT2w2anJJZWY5M0R5SG04WUZwbEswTHloWVFIc2w3d2lWeEs2c2tMRWNaUHZmMVFhMVV1ZTgySjNCM1hReHZvV091UjNIZ0YtVnJQaW9WUFR5UmU3SHNDYnFlTE56UzM5ZE5odEtOcjE1c2V2ZF8zbGtuQ1VBS1BHSERXcUJyMEthWFBRVWlPYUHSAfsBQVVfeXFMTTMtaS1KbUdKWWNYdkNCQ3FoSXg2RDNHd3IxbEphVVdqNE1lVlc1VnFaRnUwcE12YjRrR0habkxPNTMwdUl3ZnNuUkJ5WVlEYkhfZFZpRVJUOHdMNjI1NHJkZ09EVUdCREJZM0dnZjM3dmdYZEtwcmc5RTMtZ1NYYklUeW0zX2NSeVZRdUZLdTJUbDdaWWdWN0Fxai0zMVpBM09qSm9kOVVYTUhJQVpOeV9OV09RMVRnVUN6X09kWmFFYjFMZHRMaUcybUl0VEZUbDdHaWZlVWV1UEF3WmdBVm9JOUsxZkp1LUYxczZEQmExWWZvV1J5SEVabTg?oc=5",
+      "pubDate": "Thu, 24 Dec 2026 15:09:08 GMT",
+      "description": "Ajay Maken sounds alarm over Delhi pollution, warns Parliament may not return for Winter Session in future India TV News"
     },
     {
-      "title": "Dense fog blankets Delhi as air quality remains 'very poor'; IGI airport warns of flight disruptions - The New Indian Express",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxONk40Rzc0NzRkRUZVSzRDb0JaeS1qZkdISXFXdWtmOE9ZMERMOTZSSTJXMUlYQ0MteWNRSjBrbkVPWm9UQ2FaOWt6RFdDMW1VaGhnV2MyX3BzckFJUU4tU3lnVmlVTUExY2JpcEhmdXZOVTRmTmNtMktyR3F6NFF5V0Nha25WRDQ4QUs3Nm45NnVrUHh1MDdJYkxsdjVWMTNJdnYtNzBPTzhlU3V0RVUzVTV5VVhaelRIRkoxczRUdzZicWtaZUpGMURCSTU2ZWN4eXpvaUdza0lZZ3dvODN4dUdwblBEYklubGNn0gH4AUFVX3lxTE9iOFQ5WlR3anh6dEJBekFOZlJ5MW5CMmpGNGpma0FLb0Z0SmVwS21LZ2JKeHFLREo1TzNGQlJnQ2g1aEhEb1QwSURlQUMzVWRtYUdDdEdXbjRPM3JVc2VtODEyMk5wZGlkQjVxdGVMNmJZanJCZmRCOERUbVZXcmFyY1JtNzk2aURvVmNrT0c0U1lQRFNQNXBqLXktSlRHcnFCYTI5T1pTWmdZTFdnTll0a3M2SjU3aGVNWjU1aDNKN28xUDJWTzNlSU13V1NSdHFRX2dhZjFVWHlFLVJnam5WSDlmb0VwaUJwN0FXVlVHN290M1ljM0E0?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 03:57:22 GMT",
-      "description": "Dense fog blankets Delhi as air quality remains 'very poor'; IGI airport warns of flight disruptions The New Indian Express"
+      "title": "Delhi’s Children Can Breathe ‘Clean Air’, Says Environment Minister, as Pollution Levels Remain High - TheWire.in",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQRFdqRUhFc3lDaHZRbzRKVWxTc09Vb2tfeWpmakJFVTNBWDhRRUJTdGpfQk9nejZxNVpzajY2SFF6U2VjZnJvZTd1VHJhc2tSOVJVd2ctY3V5VmNIdXFLcVBpZUdmbGxkZ25yR3kyWktRQmNFMnBVZ0VXaGRlZ19ZY2JxODZkQWFjaWZBVHpIQnlSbGlPaS1EV2ltYXRFZlEwemUzVDlYam5zZlNQMGsyTXBqWDctcWdkbFZIU3NJWWhkdzhzcTNmUk5YQlRwa0tuUUE?oc=5",
+      "pubDate": "Thu, 03 Dec 2026 08:00:00 GMT",
+      "description": "Delhi’s Children Can Breathe ‘Clean Air’, Says Environment Minister, as Pollution Levels Remain High TheWire.in"
     },
     {
       "title": "The air in our city is now so toxic, we limit our three-year-old's time outside - BBC",
@@ -55,16 +49,22 @@
       "description": "The air in our city is now so toxic, we limit our three-year-old's time outside BBC"
     },
     {
-      "title": "Parl panel pulls up Centre over air pollution safeguards, reiterates demand for GST cut on air purifiers | India News - Hindustan Times",
-      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPTVZOUEFBMnh1Tjk2b1lFRW9VX3V4eUJPZFl6LURBa1c0aXV4TzZkalZua3ByLXc1cmVjc0dyLWo1SF9UREl1TjNORTNrbTVvWXo3NkU4Q211ZU90Q3Y0b1RFZ2tQeEJFRXJZTUZ2OGF0bDNGUXpBTXh3YlVGUGtqdXdCWlM4VWQ4UEVjNlRBbUw2b1hmaDRDd2I1Vk9iLVU4RVpaR2RhS0RWeVc5eDVIeFIwMEpZS0w5V0NPbVhQYlZGdW13SGNhZUM4RTlyMlEzak5VNzBWVzNqUmIzMjdVQWV3N3l0cVpURnYyNU9fR1p6dkE4SGZsT0h30gH_AUFVX3lxTE55dU1pRjNBZjZEMjJ2NWplN1BNTXpQUW1qbVVUSGtsX24zUWV1UDRLdDBmWDhNZS0yU1lZM2R1d3lnVFl0R2RsVmdhRjc0dlFXdzlTWEs1dmx5Wl9FOXYtak5UMVVPZXlJZzFkSVZOcy1Jck5NWl9raVVVX2s1ODBOVzJCR0pnbU5hNXF6UUFPX0prYTgyUHdMOG9mU0ZZbU0wQlhBRmIxRU5HMlFyRDN4M0JfTlpMSU8wWmhqRWdLWW12T2NCcEpGejVkM29qZGV2YlByMjRTSGQ0b0dNWG1POXJ5aVh3LXBlMFVUZDVmWHZXdkQzcXRMUTJ2NW4wVQ?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 02:23:10 GMT",
-      "description": "Parl panel pulls up Centre over air pollution safeguards, reiterates demand for GST cut on air purifiers | India News Hindustan Times"
+      "title": "Dense Fog Disrupts Delhi Flights, Trains; AQI Hits 367 - Deccan Chronicle",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMk81T2E5SENlYnhXU0NzYmZZeVpEaC1mdnRnWXZZZFIwSk42cVBacEl2NmZrSlc0M1pYUjhiU24xdEE3N2tXb3V4OUdtZWw0ekF6R0FwQnlZajltLXlHc2xtalRpZlFWQl9CN3dXbm9SZWdFbTVkYXRBMEpxOGpXc3pWVllUMGlOcFdvQlhJRm5BV1dTLVp1Vno5M2IwNFNpbnVSSDY5c2RQRVQxRkxndEQwWkF1UdIBuwFBVV95cUxOYXh4RVhDaHF6Q3pqRnNscllPM0NfZHBDbGhyb1luR3dyVEtadXN0NERDRkY3UXRxQVUwcDAzeFRKTG5JWVRZQTZ6OVJVV0Fod3JfYm15UWh2LUNqTDRQSXlZUlExUm1LUE5reUdFVG1KUmhzcGpaWk5sNkxfN2FTY01NTDY4SWlibmVxZTRlSDI1LURtN3VLeG0xNlEzaW5MNmFjZUNNYTBVUUdRREg3a3IwcHIyUTVLVG9Z?oc=5",
+      "pubDate": "Thu, 24 Dec 2026 02:57:03 GMT",
+      "description": "Dense Fog Disrupts Delhi Flights, Trains; AQI Hits 367 Deccan Chronicle"
     },
     {
-      "title": "CAQM discusses measures to curb air pollution in Delhi-NCR - ThePrint",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOd0JLaWhNVEN0YTJPc1B5VUFzOFpyM0xfZzIzaWZfN2F4eS1hOGdSZkM4R0pWT2xTZ0tzWjhCVnl6dXZPNkp3WWIzNGJ3N09mYnBLVE1VLXBhS3VZRU5GWWZWSEtwaDcydlFYOXgxZ1NGQm5oaFZQenE5X2VqeWE0X2FNUF9iMk5EeEtoLU50SHgtVzRjdGVmLdIBngFBVV95cUxPd1d5ZmRiWHZvWmg3Y01ORFhJZ0p3enJpY25mc2QwMzRjdmY5OVkzaldCNVl6SlVqWklnZUUzZlpfd1JHWWV3MmZjVDBkTWx0VE5NODdfakhyRnQtRkRwVFE0RHVIby1RLUZYMEJPYmtHYTRoQkpnRnJKWUVzRngyTGNpcXhNcG0yTzlnd1ZRWnMtc2Y3Mmt1YkhCN1J2UQ?oc=5",
-      "pubDate": "Tue, 22 Dec 2026 12:47:03 GMT",
-      "description": "CAQM discusses measures to curb air pollution in Delhi-NCR ThePrint"
+      "title": "Delhi AQI remains 'very poor' at 328, weak winter winds keep pollution trapped - India Today",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQS0pvX0k4aEd3SEp0Um8waW8tZGx2aTg1Yy1sNmZpSDU5bG1XNkhYVWdrbTl0LURWTVVQakcxcUoxQ0tWMTVRQWN5LW5SMXZhb29qWmNyZGhxdjVBRTFOUF9IWXREcXBPbnV6dEF5ZndodG0wZnRMQ25ZbGZSNW44ZU5Qbm9aWHM2bEV1WXdPWF8weVdBTGg5WnhQdlp5SXdTZGp3M1BiV3dGNUJ5QTRPVzFuQVhYRUtCbFVrcXZCY9IBxAFBVV95cUxPYVhMNXRTNW1Ybkd4eVFYRG9SRW5YcGtwZnAzUWxEZ19nLVh6US1pT09pMmk2MGF3OXBBMlVyOWYzSTZseGx1T2JjdjJlSXRVNGdaTkxVVThYUUJ1dnNFaHhNX1NjWXpmMWlWYjVrM0tLYVRCeU1JdnBROG1PTGREb2FXM2N2ekE4R1pGODZLYUwtQ3EwTXNWQ1ZXa2VzaklTTE1jRDAwY1FkOERxQll4SjNFMlhxd2xMX3Zvb2cwWTlsQmpt?oc=5",
+      "pubDate": "Tue, 22 Dec 2026 06:11:22 GMT",
+      "description": "Delhi AQI remains 'very poor' at 328, weak winter winds keep pollution trapped India Today"
+    },
+    {
+      "title": "Another Delhi winter, another round of parties and convenient excuses - Newslaundry",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQnllOElKSkJuaVhkRlo4N1UzM1Q5cFMxRHJTWHpZN2lJQVFZMTk5d3RoV3h6TUcxdXRmMF9LU1pMZ19NZTVTUjdqdURsc0prdUU1TTBrdkotak5VR1BGZmd3YzJPZDBEMWloX0Y5cHVpMElTaUhjMlFxSlJmX1UwSm5VbWVBUjJ3ODEzdFdURWt3bHdJVXBDN3hBWl80aFNjSDlYR2ZweWNhdnPSAcABQVVfeXFMTk95T3VVVzZ5QTRnUUhQR1A0YllKMWw4UzE2VzRQX1V4c2wzaFppa2NTZE9SbUw2QWVGUFlPSWFjdUl3NmpqSUxlNVI0M0gzcG0xM0hTQmRZUktkbWhsUEw3X2l4Wk10UVh2SEk5UXFxNnlEdzJSdkQ4VmNsV1VDYWtYTEJkRWY4ZkFtY25LUF9iQUV1ZWVpSGVjR3pJTTdJRmVGT3FkUGJtdUtaZ0hpMUpDdlRmSFRhOGJlT082RDBY?oc=5",
+      "pubDate": "Mon, 21 Dec 2026 13:08:48 GMT",
+      "description": "Another Delhi winter, another round of parties and convenient excuses Newslaundry"
     }
   ]
 }
