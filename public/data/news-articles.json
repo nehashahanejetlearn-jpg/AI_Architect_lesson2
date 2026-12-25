@@ -2,15 +2,27 @@
   "feedUrl": "https://news.google.com/rss/search?q=(Delhi+OR+Mumbai+OR+Chennai+OR+Kerala)+air+pollution+OR+AQI&hl=en-IN&gl=IN&ceid=IN:en",
   "feedName": "\"(Delhi OR Mumbai OR Chennai OR Kerala) air pollution OR AQI\" - Google News",
   "feedWebsiteUrl": "https://news.google.com/search?q=(Delhi+OR+Mumbai+OR+Chennai+OR+Kerala)+air+pollution+OR+AQI&hl=en-IN&gl=IN&ceid=IN:en",
-  "fetchedAtIso": "2026-12-25T04:48:22.200Z",
+  "fetchedAtIso": "2026-12-25T22:30:16.999Z",
   "articleCount": 10,
   "sourceMode": "static-json",
   "articles": [
+    {
+      "title": "Static For Days, Near-Zero, Logically Impossible: Researcher Flags Anomalies in Delhi Air Pollution Data - TheWire.in",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNHFMdVFUME03dHRxZnFPNW9yblBpUnZFVEc2a25rZkZLSGJZRHllR3FrbDRqcEVVZlkySVN4WGY1b09JM1BFQUxaSW5pZ25KTVdoblhqZHh6VXEtb0NKUzU4V0M4bXppMDVnY09FYjNqWk1hbUFWTmtrTnZ4eVhpRnF4R1otMkJva0xZeW1tWU5xMV9XcHgzbWxTd0PSAaIBQVVfeXFMT194SHFsY2JsSlBfUlhCUkJHQWZsMHZlaDhPRmlpZnFMbGI4T1pwWHFDbjZyeWY3WUQ2blB2MjVUcmtIXzV1YkJDWnd2a0stVW9wUF8zOXJjMFlaRDh3X2NoQTNvLXlfZnB6OUN4dlZ4cHcyX0lZRlVyV1JUTDV2VndJWG5Ha0ZGSnl4dEJXWUlLWl92ZGx4c2ZqM1dDVEg1U1N3?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 16:46:14 GMT",
+      "description": "Static For Days, Near-Zero, Logically Impossible: Researcher Flags Anomalies in Delhi Air Pollution Data TheWire.in"
+    },
     {
       "title": "Delhi air remains 'very poor' at 358; 17 stations record severe AQI - Business Standard",
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPYUVlVkRmX1hEX2tzNEhXdFBqNmlGUVl5WF9aQWNhY2lLekpjNmxaaEpYNXRBU2M4M0xIUDZfYWxGcTlWeWprLXZqZFlzd1A4Q0lvMHZLVVpfdklKWVFfZGxjdXowWjZ1TERoVUVPNUlqVi1xWGNjR0ZDVllYLUtxY1A1SDRnOFpqd3E0NjhOalZSclpPV0pXZzdkMWdpSDl6emNEeWNmWUNsYjhMZG53SFNYbHpNTjNrck53Y3hYbDltSXJ0WmtNR9IBzgFBVV95cUxPSDh6Q2tkeXhFbU5mdlQxQjdtbUo0cDhwYjVNZzZxUkRyekU4YVhOYTdock1pWHJ1Y2o0NTdTRnUwUkQtRWt0ZEt4Q002ZlZEQ1lhOWdlcjhrS3pkTnR0bktybkVxMm1Ed1VjOFplb1dJWjRWZkg1Qy1nM1ByZVBVRzY4dF9XV2hmZTJ0NlhiUVZRRU9sZG90NzhpWXAycGVaWjl4UlVIZGREWEY4T04xTHc1TWJVMkRXeV9jWldYa0xadWhYdEhidlhiYmRhQQ?oc=5",
       "pubDate": "Fri, 25 Dec 2026 03:19:21 GMT",
       "description": "Delhi air remains 'very poor' at 358; 17 stations record severe AQI Business Standard"
+    },
+    {
+      "title": "Delhi wakes up to foggy Christmas morning, air quality 'very poor' - The Hindu",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQenhHZHhURmxWS0ZrWV8yYjFtNW52UWYtaUphVkR0MzItcE1KSUc2LUFjUzdYWXJVcG94WUNXNkMtdmpBZTlmV2ppV1IxbGJQWG53VktOd0JxdHpYUUpHM2FYUlN2OXpINEc3NGZUdmpwZ19oU3pFUU5oZFQyNzA0SHhycExLNVVQZVk5ekZBbE45WXltMmt3YUd6bEhaNnRBLUZrcHNpUXU2Ynh4aE1uZXhING83SXgteXdtQVk5dTE0NnBx0gHLAUFVX3lxTFB0aHhqSzZfRDhock5DUkd3eUtjdnMwNlN4N3drR2hNUGtfLWNpdkJfdzY5cGlKb3U0RmhpXzZ1Y0ZjRmFPUTFnOHU3eWpueDRZWlh0TWo2UGxua3luODR0OFRzb0JnYmVoUWZlNFFXTFFZR2pOY0RqaTJEWjhfWkRxbXAyb1VNZFhERXRRaThOV09Ubmp1NjZtWDhIM0w4cHJvMHdBUl9NNmVpQ3BuSl9QSlYteUVUYXlqMFZsbjRGVHprZHpoUFM1enAw?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 06:31:44 GMT",
+      "description": "Delhi wakes up to foggy Christmas morning, air quality 'very poor' The Hindu"
     },
     {
       "title": "Delhi wakes up to toxic air on Christmas; AQI at 357, IMD issues yellow alert for fog - The Statesman",
@@ -19,28 +31,10 @@
       "description": "Delhi wakes up to toxic air on Christmas; AQI at 357, IMD issues yellow alert for fog The Statesman"
     },
     {
-      "title": "Video | Air Pollution: Beyond The Lungs - NDTV",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE15aWR1RzlzMXVWRkhaZXU4NE5nWHc1dUJKZzhSYlhtWnpEYkE0NXNCQ2JDcW5tWjhQZVhkSWJtX2xSUlpSTW5KZ2FFeDRuWUFxZnZic2dwSVRnRGJwMHdIcENIQVBHaEgxc3N6NDFBSDRCZlk?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 17:59:27 GMT",
-      "description": "Video | Air Pollution: Beyond The Lungs NDTV"
-    },
-    {
       "title": "Delhi AQI jumps to 367 on Christmas Eve, 10 areas in ‘severe’ zone as dense fog triggers airport advisory - Open Magazine",
       "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQR1VPY0dXb0hWUDdwVVZBY2p1SjhsT29SQU9ieUs2dmg2T2tURUozelNWNzdNQkprR19LcGtsQ29SbTUyWHhxSlJUVmR4ZkRSNF84a3lySnd5MEJieUxWNHhQY2U0U0pfcjl5bkhmUWx1Zjh3a1UwTGJjT3ZSSHJEbE8wUFJtekh0NlV2d3g4WTRWMl9SR2drbExPMHp6UE1iYTRYOTIyOGt4UzRteVlDQmFPc21RRXhZT043WUJkaGttQS1xTllZYWJPVUM5TW82R3c?oc=5",
       "pubDate": "Thu, 24 Dec 2026 02:35:01 GMT",
       "description": "Delhi AQI jumps to 367 on Christmas Eve, 10 areas in ‘severe’ zone as dense fog triggers airport advisory Open Magazine"
-    },
-    {
-      "title": "Delhi’s air remains ‘very poor’ as AQI hits 331; fog forecasted - The Hindu",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVGlEQm5LYVF2SndSSG5pSzVPbHFrS1FuanFScnJsU1BJLWdqb2NKMVRoYmE0OUtxNjR5MTRfSHVYcTRjMWVMdkJfUm4tR1dZZ0tBYmZXbU1EUmxJRWFLSDFxY3Vicm9BZUxiVXNKajFlSDZuU0JRWTQ4R3lORWpMWFc0Qy1HczBIWkxnMmhXeDU0OUs5VF81RGstTkVac0xIUXBiQk1sUXRIVjNjVG1EWGVSRzRxQU50WGtXOVpLb9IBxgFBVV95cUxPRmJwZGlfck45a1JnMFpuZUhvMklHZ2N2YVRjcmZWekVOSFNiVndOWmE4NjB4SWdHQkZ2bTdjRHM3ZmY3SjNLWENucm95QlJQZFFmTEsxXzU5QVNOVGg1eEZ2UHZqN1Q0MUdlNTlrVGI1ZF93RzdrLWptXzJ5bzRXUUE3QlBMd01haUVyMm9wbF9YdjM3VzdfZ2wyRnlvTDc0NkhmeEJxRVk2MHROZ2ZBOXB6Sk1FckdpT3VXanRtZ2h2UVRjTFE?oc=5",
-      "pubDate": "Tue, 22 Dec 2026 07:41:41 GMT",
-      "description": "Delhi’s air remains ‘very poor’ as AQI hits 331; fog forecasted The Hindu"
-    },
-    {
-      "title": "AQI slips to 373: Delhi sees worst pollution since Diwali | Latest News Delhi - Hindustan Times",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMzJjOXJERk9waWo3eVMtaThkVFRQSGtYYzVrZmdFSTlWNGVvQVpCVGtpd0ltWHRVcU5iNFJua0Z6WTlibTBrS0p2MWQ4WVdTdF9OUEVBcllaMmJjQUhfYW4ySmxveFk1WkZZekdjZDBTbG9RbjhzeUNXN0xleHpwWm1SV0tLNjhHVmgtUGVQMDZJMmRGcjJkNEJiVWUtLVNHR0VxU2JnbUJHYWxpZm9JMVp1MVNfbHZXdnE4RDNKRWF4c2Q30gHKAUFVX3lxTE0wZExGTTFOSmpDOUgxNmc1RC1fam9SUUpxY29IUFpGc3J1WGxwd0U2YWFIQnl6MHJvdnRhZ0hHdjg4M0Mzam1rNWdCZThoZTlhTlZMLWp5Q25yM3JEOUYyZWdVbzNfWUxUT0lZWnE2VGxTWnJyOXRvX0ZjVVdtX3M0ZG9UaHFGUHlnaVptd29RWkMtMzl6SG95MkRXOXdndy1qYkNvaDhibFBqb19iSEdHYjE0a3pMVUhJTHFCazcwZFFvVnZwbEFhU1E?oc=5",
-      "pubDate": "Fri, 25 Dec 2026 01:14:05 GMT",
-      "description": "AQI slips to 373: Delhi sees worst pollution since Diwali | Latest News Delhi Hindustan Times"
     },
     {
       "title": "The air in our city is now so toxic, we limit our three-year-old's time outside - BBC",
@@ -49,10 +43,10 @@
       "description": "The air in our city is now so toxic, we limit our three-year-old's time outside BBC"
     },
     {
-      "title": "Delhi’s Children Can Breathe ‘Clean Air’, Says Environment Minister, as Pollution Levels Remain High - TheWire.in",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQRFdqRUhFc3lDaHZRbzRKVWxTc09Vb2tfeWpmakJFVTNBWDhRRUJTdGpfQk9nejZxNVpzajY2SFF6U2VjZnJvZTd1VHJhc2tSOVJVd2ctY3V5VmNIdXFLcVBpZUdmbGxkZ25yR3kyWktRQmNFMnBVZ0VXaGRlZ19ZY2JxODZkQWFjaWZBVHpIQnlSbGlPaS1EV2ltYXRFZlEwemUzVDlYam5zZlNQMGsyTXBqWDctcWdkbFZIU3NJWWhkdzhzcTNmUk5YQlRwa0tuUUE?oc=5",
-      "pubDate": "Thu, 03 Dec 2026 08:00:00 GMT",
-      "description": "Delhi’s Children Can Breathe ‘Clean Air’, Says Environment Minister, as Pollution Levels Remain High TheWire.in"
+      "title": "Rain likely over weekend, Delhi to get brief relief from ‘Very Poor’ air - The Indian Express",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOOTExV2dhUU52X2dqeVRIV1VEQmV4UjRYbWVjNEFuQnVsal9sTlZoS0puTGlOMHFQNXhqTzA4aW4wajFTSDhiQTFqSlhIUkVkX1BXTjc1bW5ZRkdRTlprR1J3UmFCU1BXSkJUYWdwTVFXdFZobWVHTE0xdWVMMVA0QmZJRzZiZFh6SEFvaG9pdzNXTllQWmxQR3Y3aDlyTGg0b1RxdlhjM09JMnNCbnZYVFdJdUdNNktZVkZ1RDhXaW9HaE5n0gHLAUFVX3lxTE1qOURZcXBkcFF0NDY5R0JxWEg4WGdIVVpaTW8wUUppc3ZDNTNCYUhoc0hia1BTTGdQeEMzbTBfTDFSR0p0eUtNTXltUU5sb0VIXzRqdUtKMWRIdUUwZTc3VE4ydURoY2l6bUhES2o1M1FPWGRmb1NyNjdnaVh6V1RKc0ZkTGFxVjJRVjd3Y2F2MDNkM0J5NkxLTDdndjNaVDhoV2NReng4M1lycFF0MmFYV01Ybi1Qc1AwaFhSVDN6Z0xSQmZpRXB1Nm5n?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 16:02:06 GMT",
+      "description": "Rain likely over weekend, Delhi to get brief relief from ‘Very Poor’ air The Indian Express"
     },
     {
       "title": "Delhi AQI Today: Is Delhi Running Out of Clean Air? AQI Remains in Very Poor Category - Dynamite News",
@@ -65,6 +59,12 @@
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOd0JLaWhNVEN0YTJPc1B5VUFzOFpyM0xfZzIzaWZfN2F4eS1hOGdSZkM4R0pWT2xTZ0tzWjhCVnl6dXZPNkp3WWIzNGJ3N09mYnBLVE1VLXBhS3VZRU5GWWZWSEtwaDcydlFYOXgxZ1NGQm5oaFZQenE5X2VqeWE0X2FNUF9iMk5EeEtoLU50SHgtVzRjdGVmLdIBngFBVV95cUxPd1d5ZmRiWHZvWmg3Y01ORFhJZ0p3enJpY25mc2QwMzRjdmY5OVkzaldCNVl6SlVqWklnZUUzZlpfd1JHWWV3MmZjVDBkTWx0VE5NODdfakhyRnQtRkRwVFE0RHVIby1RLUZYMEJPYmtHYTRoQkpnRnJKWUVzRngyTGNpcXhNcG0yTzlnd1ZRWnMtc2Y3Mmt1YkhCN1J2UQ?oc=5",
       "pubDate": "Tue, 22 Dec 2026 12:47:03 GMT",
       "description": "CAQM discusses measures to curb air pollution in Delhi-NCR ThePrint"
+    },
+    {
+      "title": "The illusion of pollution control: Why Delhi’s clean air strategy needs a reset - Livemint",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVnN4OG8wNVVMNUpWTThRYXNMU0R5ekFyY3RPYkhUSTMxVld2c0RBcXprZWZtZDRpdEp0YkhVa1lVM0dVWmgtSmZHZEJXTzVYQVU0aUYtNVlScVhTZU53NFduS2hTMXZpZ0pKdFVzYV9FMVFCNDdFWmNjWC1Wd3RwZ0JONGkzejBGcHJpREtpMjZPY0FscVQxNkNFVF9rUWk0YmRHRmVJNGVtLW9CT1hKRjlFVDFSb2Vm0gG-AUFVX3lxTFBwOWNsa2M0VmpaT3lkSXdtb0ZwVUV4VU9Zdm9aUnU0d3g5a0VsTVBTNnBNaU1OWTJhaUlLaVhzWnFKa0ZSa05GbG1CSGZsWkVfeDd6ME4xYXBFX0czMjZoYkZSc2hObEZVMUxkZ2NIa3ZjbV9yc3BtaEUxb2VaT3A1bEkyUGNfTGs2Y05rWWtDTmlsc0lqbkRlM0hfUV9UaHI1bVJxUXNmZ0VEZmZTWnNxQmh2NkFkY202ZVBzaWc?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 06:47:07 GMT",
+      "description": "The illusion of pollution control: Why Delhi’s clean air strategy needs a reset Livemint"
     }
   ]
 }
