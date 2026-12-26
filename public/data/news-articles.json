@@ -2,10 +2,16 @@
   "feedUrl": "https://news.google.com/rss/search?q=(Delhi+OR+Mumbai+OR+Chennai+OR+Kerala)+air+pollution+OR+AQI&hl=en-IN&gl=IN&ceid=IN:en",
   "feedName": "\"(Delhi OR Mumbai OR Chennai OR Kerala) air pollution OR AQI\" - Google News",
   "feedWebsiteUrl": "https://news.google.com/search?q=(Delhi+OR+Mumbai+OR+Chennai+OR+Kerala)+air+pollution+OR+AQI&hl=en-IN&gl=IN&ceid=IN:en",
-  "fetchedAtIso": "2026-12-26T04:44:40.633Z",
+  "fetchedAtIso": "2026-12-26T12:30:45.131Z",
   "articleCount": 10,
   "sourceMode": "static-json",
   "articles": [
+    {
+      "title": "Environment Minister reviews measures to mitigate air pollution in Delhi-NCR - News On AIR",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZ1IyY0FqQWdmYkZyNlMxTTdQNVhfa1NuMGdpenc5QV9OazgwMk9NYnZyRUwtdGlRT0tZQ1gtSktXN1I0RUkxNGtPdndMeFNiUnd2WGhzR0F5WXZsVFlXMEFiYlp3aHdQZnJKVjlsdHRGZFd2T0R0RC03aTZUa09oMDByUUdQMWNLbzJDZlBBY19nR3BPeVpTNE9WbTA5TXp6TUJtSTd3?oc=5",
+      "pubDate": "Sat, 26 Dec 2026 10:38:42 GMT",
+      "description": "Environment Minister reviews measures to mitigate air pollution in Delhi-NCR News On AIR"
+    },
     {
       "title": "Not enough BMC hands to monitor AQI - Mumbai Mirror",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNelZlb0llYjg5TDJBSmFmZU1WYmFxSzBobDlJejk1NXNJWjM1QXJDaXhwUkpHOU8yRGV1aWhzVzEtdFVsZjhTRlFMdW1lZ1NfOHNybm5EVVJUZG84cFNXQTBadFZPd1lQbWdwU1RWU2VaOEFybTRkUVY1SXE4b3R0c2FSdU8?oc=5",
@@ -21,8 +27,14 @@
     {
       "title": "Static For Days, Near-Zero, Logically Impossible: Researcher Flags Anomalies in Delhi Air Pollution Data - TheWire.in",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNHFMdVFUME03dHRxZnFPNW9yblBpUnZFVEc2a25rZkZLSGJZRHllR3FrbDRqcEVVZlkySVN4WGY1b09JM1BFQUxaSW5pZ25KTVdoblhqZHh6VXEtb0NKUzU4V0M4bXppMDVnY09FYjNqWk1hbUFWTmtrTnZ4eVhpRnF4R1otMkJva0xZeW1tWU5xMV9XcHgzbWxTd0PSAaIBQVVfeXFMT194SHFsY2JsSlBfUlhCUkJHQWZsMHZlaDhPRmlpZnFMbGI4T1pwWHFDbjZyeWY3WUQ2blB2MjVUcmtIXzV1YkJDWnd2a0stVW9wUF8zOXJjMFlaRDh3X2NoQTNvLXlfZnB6OUN4dlZ4cHcyX0lZRlVyV1JUTDV2VndJWG5Ha0ZGSnl4dEJXWUlLWl92ZGx4c2ZqM1dDVEg1U1N3?oc=5",
-      "pubDate": "Fri, 25 Dec 2026 16:46:14 GMT",
+      "pubDate": "Fri, 25 Dec 2026 16:36:36 GMT",
       "description": "Static For Days, Near-Zero, Logically Impossible: Researcher Flags Anomalies in Delhi Air Pollution Data TheWire.in"
+    },
+    {
+      "title": "Delhi recorded 2.43 lakh cases of acute respiratory illness in last three years: J P Nadda - Deccan Herald",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQRzdRN0w5U1c0MURTU2wzMXhBZXhpZ2I4N1FkOG9IelhXbzBlaXktSmYzZFFoTFBDY0xrcUNmcFk0NnVpaG4wdTR6YTgxc3Z2YUxKX0UzZ0htTjBNOGpjSzgydElnUklWclRRaE1NNDJMaTc0T2pVQm1DbllhVGh0Zk1RWmFlUFR0NVk0NzBqRzM0M1JFYzFETnJwUWJuSkRaS3VJajNRQTk2Vlk4ck9CQkV3dENZSHk5R01STEtZbm90SUlEbkpfWUZmcTdSU2ZPdU1FNnRKLTBFN1E?oc=5",
+      "pubDate": "Sat, 26 Dec 2026 06:19:37 GMT",
+      "description": "Delhi recorded 2.43 lakh cases of acute respiratory illness in last three years: J P Nadda Deccan Herald"
     },
     {
       "title": "Mumbai air pollution: BMC issues 800 notices, but AQI remains above 100 - Mid-Day",
@@ -43,28 +55,16 @@
       "description": "Civic apathy under lens as Illegal units thrive in Delhi The New Indian Express"
     },
     {
+      "title": "Delhi’s air quality improves to 344 but remains very poor - Goa Chronicle",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUzB4eDZ4dkhGN1lOU0NsM2hXdDhiS3pyY2xodXZ0X3FkWWlwNzNrX2xLQ2dpeFU2eG1qVkM4Rk5xd1lDQ0p1MkQtZ0VPUGs5TFlqQ0JLeWxQNWkzRHVZbVoxLV9sUU43V0laMk11MEE0ZlBkckVsM1RaY3p2aGpiVVNLTnc2Z3Bacnc?oc=5",
+      "pubDate": "Sat, 26 Dec 2026 04:47:49 GMT",
+      "description": "Delhi’s air quality improves to 344 but remains very poor Goa Chronicle"
+    },
+    {
       "title": "Delhi AQI jumps to 367 on Christmas Eve, 10 areas in ‘severe’ zone as dense fog triggers airport advisory - Open Magazine",
       "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQR1VPY0dXb0hWUDdwVVZBY2p1SjhsT29SQU9ieUs2dmg2T2tURUozelNWNzdNQkprR19LcGtsQ29SbTUyWHhxSlJUVmR4ZkRSNF84a3lySnd5MEJieUxWNHhQY2U0U0pfcjl5bkhmUWx1Zjh3a1UwTGJjT3ZSSHJEbE8wUFJtekh0NlV2d3g4WTRWMl9SR2drbExPMHp6UE1iYTRYOTIyOGt4UzRteVlDQmFPc21RRXhZT043WUJkaGttQS1xTllZYWJPVUM5TW82R3c?oc=5",
       "pubDate": "Thu, 24 Dec 2026 02:35:01 GMT",
       "description": "Delhi AQI jumps to 367 on Christmas Eve, 10 areas in ‘severe’ zone as dense fog triggers airport advisory Open Magazine"
-    },
-    {
-      "title": "The air in our city is now so toxic, we limit our three-year-old's time outside - BBC",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NSzVDV3Jabnd2QkM0RjNwRzk5ZkJrTEZidXVTLTBLZE1relFKWktjSGViSnh0bG9sZUJEM2swdHVNekhjZ19wY3F6VWhBS1FILWF3ZEFxSXN3bkU?oc=5",
-      "pubDate": "Sat, 05 Dec 2026 08:00:00 GMT",
-      "description": "The air in our city is now so toxic, we limit our three-year-old's time outside BBC"
-    },
-    {
-      "title": "Delhi wakes up to foggy Christmas morning, air quality 'very poor' - The Hindu",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQenhHZHhURmxWS0ZrWV8yYjFtNW52UWYtaUphVkR0MzItcE1KSUc2LUFjUzdYWXJVcG94WUNXNkMtdmpBZTlmV2ppV1IxbGJQWG53VktOd0JxdHpYUUpHM2FYUlN2OXpINEc3NGZUdmpwZ19oU3pFUU5oZFQyNzA0SHhycExLNVVQZVk5ekZBbE45WXltMmt3YUd6bEhaNnRBLUZrcHNpUXU2Ynh4aE1uZXhING83SXgteXdtQVk5dTE0NnBx0gHLAUFVX3lxTFB0aHhqSzZfRDhock5DUkd3eUtjdnMwNlN4N3drR2hNUGtfLWNpdkJfdzY5cGlKb3U0RmhpXzZ1Y0ZjRmFPUTFnOHU3eWpueDRZWlh0TWo2UGxua3luODR0OFRzb0JnYmVoUWZlNFFXTFFZR2pOY0RqaTJEWjhfWkRxbXAyb1VNZFhERXRRaThOV09Ubmp1NjZtWDhIM0w4cHJvMHdBUl9NNmVpQ3BuSl9QSlYteUVUYXlqMFZsbjRGVHprZHpoUFM1enAw?oc=5",
-      "pubDate": "Fri, 25 Dec 2026 06:31:44 GMT",
-      "description": "Delhi wakes up to foggy Christmas morning, air quality 'very poor' The Hindu"
-    },
-    {
-      "title": "Rain likely over weekend, Delhi to get brief relief from ‘Very Poor’ air - The Indian Express",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOOTExV2dhUU52X2dqeVRIV1VEQmV4UjRYbWVjNEFuQnVsal9sTlZoS0puTGlOMHFQNXhqTzA4aW4wajFTSDhiQTFqSlhIUkVkX1BXTjc1bW5ZRkdRTlprR1J3UmFCU1BXSkJUYWdwTVFXdFZobWVHTE0xdWVMMVA0QmZJRzZiZFh6SEFvaG9pdzNXTllQWmxQR3Y3aDlyTGg0b1RxdlhjM09JMnNCbnZYVFdJdUdNNktZVkZ1RDhXaW9HaE5n0gHLAUFVX3lxTE1qOURZcXBkcFF0NDY5R0JxWEg4WGdIVVpaTW8wUUppc3ZDNTNCYUhoc0hia1BTTGdQeEMzbTBfTDFSR0p0eUtNTXltUU5sb0VIXzRqdUtKMWRIdUUwZTc3VE4ydURoY2l6bUhES2o1M1FPWGRmb1NyNjdnaVh6V1RKc0ZkTGFxVjJRVjd3Y2F2MDNkM0J5NkxLTDdndjNaVDhoV2NReng4M1lycFF0MmFYV01Ybi1Qc1AwaFhSVDN6Z0xSQmZpRXB1Nm5n?oc=5",
-      "pubDate": "Fri, 25 Dec 2026 16:02:06 GMT",
-      "description": "Rain likely over weekend, Delhi to get brief relief from ‘Very Poor’ air The Indian Express"
     }
   ]
 }
