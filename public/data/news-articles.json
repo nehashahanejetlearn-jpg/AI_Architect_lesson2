@@ -2,10 +2,16 @@
   "feedUrl": "https://news.google.com/rss/search?q=(Delhi+OR+Mumbai+OR+Chennai+OR+Kerala)+air+pollution+OR+AQI&hl=en-IN&gl=IN&ceid=IN:en",
   "feedName": "\"(Delhi OR Mumbai OR Chennai OR Kerala) air pollution OR AQI\" - Google News",
   "feedWebsiteUrl": "https://news.google.com/search?q=(Delhi+OR+Mumbai+OR+Chennai+OR+Kerala)+air+pollution+OR+AQI&hl=en-IN&gl=IN&ceid=IN:en",
-  "fetchedAtIso": "2026-12-27T04:31:51.367Z",
+  "fetchedAtIso": "2026-12-27T12:43:51.695Z",
   "articleCount": 10,
   "sourceMode": "static-json",
   "articles": [
+    {
+      "title": "The Illusion of Pollution Control: Why Delhi’s Clean Air Strategy Needs A Reset - orfonline.org",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNHZGWXdFTmN2NHdCNW9kVGNKTGhsVy12Uy1wVGt2UV9GYThwRVJBNENBRFBuZThfMEY1b0NxT2ViRkExSS0xNVFZeWtxTDBmTVdDQm96MjBHSEJwVlRyNHJFbTFmWWNDLWdUdUJaeERFYmhPUHpPTGdjNHRPaENadE1TZ2RjS191cGhfNXctQV9yajBndWc4V2NESVpiZ1BmS1BfdGsxRjBQcTV0T0tkQTRiUQ?oc=5",
+      "pubDate": "Sun, 27 Dec 2026 05:33:05 GMT",
+      "description": "The Illusion of Pollution Control: Why Delhi’s Clean Air Strategy Needs A Reset orfonline.org"
+    },
     {
       "title": "Environment Minister reviews measures to mitigate air pollution in Delhi-NCR - News On AIR",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZ1IyY0FqQWdmYkZyNlMxTTdQNVhfa1NuMGdpenc5QV9OazgwMk9NYnZyRUwtdGlRT0tZQ1gtSktXN1I0RUkxNGtPdndMeFNiUnd2WGhzR0F5WXZsVFlXMEFiYlp3aHdQZnJKVjlsdHRGZFd2T0R0RC03aTZUa09oMDByUUdQMWNLbzJDZlBBY19nR3BPeVpTNE9WbTA5TXp6TUJtSTd3?oc=5",
@@ -15,14 +21,14 @@
     {
       "title": "Delhi wakes up to thick smog as AQI stands at 312 in 'very poor' category - Business Standard",
       "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVGp4MjZuTXRVWk5vQjNwWllmeEhNbjZlUWYyV0xPYTZHbm9uOE1wRHN2a3BoTWV2eVdqb0xic2luWGlkZDVtY3RBdlRoaVVHRUUyOHBkcUxTMHdDWFpJbmRZQlFkVUJXS05IVHppb3NDZGVlR0NZWFUzbUVUanAxdjVnemI4M0xFZE1rWmFCZkVlUTJuMmE2WGtSSGxRUUxlcWQ5cXlwUFQxSlM3V2tjZE1vdHpsdnlOMmtvT3VhdnQ5Mlcwbm90TXZfbV9LR21KS0HSAdcBQVVfeXFMTmJXc0lJbnJxeGk4b294ZlI3WENIcDV3LV9PVWNlVWhWZzAwREVUSHRUeE9scGhJLXEyMWxVMjVvNjM1LXRva1hvTkRNcXNhMm9FVzZYTXZWVlJfVGJZMHRLWHBrUlhrOV85NnZsenNBVENzVm5vYVp3NFFvX3VtdXpnSGJhczhRdy05NUpKOFlXVlMydmRYeWhkaEwzTFJOZ2g0Xzc1NzFuTU1CdmFBV2s0N3lhR0NfYWF6ZUxkY1RubEJwV2c4dThCZExZRnR3Tmt1UTNMdFU?oc=5",
-      "pubDate": "Sun, 27 Dec 2026 02:44:46 GMT",
+      "pubDate": "Sun, 27 Dec 2026 02:44:43 GMT",
       "description": "Delhi wakes up to thick smog as AQI stands at 312 in 'very poor' category Business Standard"
     },
     {
-      "title": "Not enough BMC hands to monitor AQI - Mumbai Mirror",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNelZlb0llYjg5TDJBSmFmZU1WYmFxSzBobDlJejk1NXNJWjM1QXJDaXhwUkpHOU8yRGV1aWhzVzEtdFVsZjhTRlFMdW1lZ1NfOHNybm5EVVJUZG84cFNXQTBadFZPd1lQbWdwU1RWU2VaOEFybTRkUVY1SXE4b3R0c2FSdU8?oc=5",
-      "pubDate": "Fri, 25 Dec 2026 12:52:47 GMT",
-      "description": "Not enough BMC hands to monitor AQI Mumbai Mirror"
+      "title": "Environment Minister Bhupender Yadav reviews Delhi’s air pollution mitigation plan with CM Rekha Gupta - DD News",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRldSYzNpX0VXcUtscS1DR19IZnFIRmZ1Y2NnZWpVU0JZTXFaaDROWGQ1UFl1Rm1BZW90aFpDTUhwNklDTk5rNi1Db29ocWVnUl9EY2hlSk52bnJwZUlJOHdxS3hBSFVVZGJ0SVBMUzl2QmNhM1RGRzZiVl9wRzlrTEE2TEhZeVN0VGR4dVRGWXVGaTVjZGE4TzdORWRWTlVTdk5xd2t0WEdvN2tpRWhpZFg4VHNxUVRyQ04tUVNtWVQ0d240RlE?oc=5",
+      "pubDate": "Sat, 26 Dec 2026 18:49:06 GMT",
+      "description": "Environment Minister Bhupender Yadav reviews Delhi’s air pollution mitigation plan with CM Rekha Gupta DD News"
     },
     {
       "title": "Static For Days, Near-Zero, Logically Impossible: Researcher Flags Anomalies in Delhi Air Pollution Data - TheWire.in",
@@ -31,40 +37,34 @@
       "description": "Static For Days, Near-Zero, Logically Impossible: Researcher Flags Anomalies in Delhi Air Pollution Data TheWire.in"
     },
     {
+      "title": "Delhi records ‘very poor’ quality with 312 AQI - The Hindu",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMkpzOGlZc0E3b01oNGxvUmVHQWFOeUQ2dV9nb1NBdkx5YndHWU8zSC05QmtPeE5TakVaa1FxZWZKWHc5TnBtZERlLUF0emhaOU5HUE1CR19wZWJONjM4YnVqckFtTlp0UnZSZDgwT2VwaTNXOURqSHg5NC1TbzJvbGI4SjFqNi03bWN2QmRPU0xYSlpZeWphTVFUd19XRl9TUW44MEZEcVFwWjTSAbIBQVVfeXFMTjhuN0VsdGRVVF9zME9FcTBUQnV1aHI4UzBmVGNCbmFCbVZIbkxqOFZHUzBSWGxLYXR0TmFJNFpyMVBDSFkyaDkyUzNCakRVWHFqNXhOSmlmZGZxSnFrODRBZTlIWWpzbGR3elNNZy1pZ2ZXRVBUeF9OMnJiSXZRaHlLeHJwQVpSUjVrUDlhdGpsckNqRU9OeW5sQ2xsRHNPYmZrTXN5Y0x4QUg1VzllUGJFUQ?oc=5",
+      "pubDate": "Sun, 27 Dec 2026 05:51:17 GMT",
+      "description": "Delhi records ‘very poor’ quality with 312 AQI The Hindu"
+    },
+    {
+      "title": "Delhi Wakes Up To Dense Fog As AQI Remains ‘Very Poor’; Rail, Air Traffic Affected - ETV Bharat",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOXBxZ2U2YzF3SkxKLXAxc0FGNmRMNnU2TTVMZlBjVkQxQzVuWVZScjlnYldIR0piYy1nNUVaVnNHR01xY0dHNVJhVi05VzVRSnNEWnBVb2pJLUdtMTJ4Y3RvOEpRWHlGLWw3QlZKYUNRTFlDM180TWttbkMydnlVbXc4bG8tUGJOZ1hCOXlsLTJSQTR3OUh1MlR6U0RzcE5wTWZ2RXhzRzNIMmdsLVAyN1E5NWg4YlhwSzJGd29YTDNNNXJFSVYzStIBzgFBVV95cUxOaFFndjcwRXI0aEpobkNHRTZHUTJiYjdqWWFoNTU2eS1ZVW5HZ0piVmFMelY1MjAyUkV0eHJsbE9mSS1WTlpKamk0b0hkVzhQcTd1ZEZ0bG0zeHhzN0J4a1VUUnBfdkRuLS1mNWxpVF81aldTZWRfTkxYTzJFWVRDSmdSNkNqQzYtUWR0TEZ3OFJYazBndDluQUVLOFlaYjlzUDBINUxkREM4VlRpQ2dzeXQtYmxyOENlRVAyUGd4UmpxNTlEUV91aERsa0lQUQ?oc=5",
+      "pubDate": "Sun, 27 Dec 2026 06:50:24 GMT",
+      "description": "Delhi Wakes Up To Dense Fog As AQI Remains ‘Very Poor’; Rail, Air Traffic Affected ETV Bharat"
+    },
+    {
       "title": "City air quality continues to be ‘very poor’ - The New Indian Express",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTXUwV0VDVnA0LWpVVk5yd0lpbFZJVnhxSDdXbWloVnZZSFMwMXFEbFRJcmNxanR4aE1HcUlYdXpIYnhLMy1HZjZZTkp2ZDQzSkw1NDQ5Szl6a0o5ZEJfYVFjX25IVktOXzB1bzVXYVZpZ0diZ2VBcjV0MDB6ek8xVEY1QWNfRU45ZzJJbjZqaXg3WmR3cHJPdnVMMnZzdHFKUmVvUkp4UnbSAbYBQVVfeXFMUG9qamx0c0JvbzNzRFIxMmZuZDljb0xrRU5fZE5BUkdZdm1mWnVXVkkzbkZjTkliMEVpZVcwNXBKY2EwV0hEVURqOE5lMmtaQmRJYVJNeGxCWUozZFVoSnVydW53MW1KN2l0S2hXQzlYWGNjc0wwdWF2VTR4ZTNLeU90UXRVem9LdldKU1BQbjhqQ0NKMk90Vm9KOHJzUjgxYk9QME5XcDRBS1pBRGd6djZBNUhSbXc?oc=5",
       "pubDate": "Sun, 27 Dec 2026 02:06:08 GMT",
       "description": "City air quality continues to be ‘very poor’ The New Indian Express"
     },
     {
+      "title": "Delhi’s air quality worsens marginally, remains in ‘very poor’ category - ThePrint",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYUZpSVJuNHJNOUFvYjBnMzJzM3kzcFNUMnNILVJCVVlEd0RFS2FjVTdUYnlIUTMybHpmUTJaWUdDMjJPYlRKcUpoelNMbVZiaDU3eEd0bnpLQ3Y1NXlmaTRNNkpZZVdrdlBOckhRLW45Sno0M2hoRWV1cVpmY3RrQ05KV0FhN2trWW9RZWZVeDh0c21IY09IYXFlTWJhZ0l5cHlYbNIBqgFBVV95cUxOcUU2cGFVNDU3QU16WEVLaVNXSVdRUWxHZlEzWWxRYUdOYWs4Mk9XTWYwbVRiaVhqejdFSy1DUk1vVFl3NG9MOUtwX0ZWbURSVnhLd1RoTnd1UVFBRF9LVXozaHB6UFYwWUJqcDAyLTFveHJ5cWJtSXZiZ1UxeTYwSjQ5b1p4MjQ5ZnFlSkVNOVFnamtFOGNUSmd4aGdqelpkM0ZjYXJSSW9fdw?oc=5",
+      "pubDate": "Sun, 27 Dec 2026 11:49:11 GMT",
+      "description": "Delhi’s air quality worsens marginally, remains in ‘very poor’ category ThePrint"
+    },
+    {
       "title": "Delhi AQI at 312 as Dense Fog Disrupts Flights and Rain Looms - Sarkaritel.com",
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Pa3Z3U29mLVlXTHFvamhWczVtX2N1YXhDSjZoZmtQeUFsNE8tNGlPTXpiNHREX0F1NVV5ZkJ5VDY2TU5RWU1obHh3dVExV3I2R2IwR1N1QkllUUxKZjNJbw?oc=5",
       "pubDate": "Sun, 27 Dec 2026 04:03:27 GMT",
       "description": "Delhi AQI at 312 as Dense Fog Disrupts Flights and Rain Looms Sarkaritel.com"
-    },
-    {
-      "title": "Delhi wakes up to fog, ‘very poor’ air; IMD issues red alert for 6 UP districts, including Noida and Ghaziabad - The Statesman",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPc1ctUjdtY2pWcVdTQjFOTThfVS1YTTVtSkJzb1pVbC1KOXNqTzFiY3Q4NHlSZkxkMHNQaWNEOVlSNTNDZy1pWEpGcGtfd0VremliQW5ZcjRlOVhobTRxSW15WmhMQXBPTG9xbjgwZkItVHQ3aHJBWXJIaVRwLTltVlF0REFKNjJ3WUtDQzBMZkJrcm1hWTdncFF5cGt2Z2gyeUR1cXFHV2E2R2Z6UmhvdlZ1WFNudHcwYW9qRUNzLXA5QV9l0gHKAUFVX3lxTFBfQ3pNUWRkQS1lWkFqLTNiNWxkLXhsMnB2d1JFY2lLYXhpQUZ6YmtTSXZ3VW5fVlVCVFhzbjBmQzRjT3RiMmxUQkF4NXRxamJwdTZNSHRNOU9SWTBUV3VjNXJsd1JEVmpfczJJUDFKZ29haXM5X0M4NE1mdklOaWxiN2FZUjBiMnNpVG5tejBqMWVESWt2Q0JSQzdxblIwZWsyb2w2Tjl5RDY3S3ZhVENfTVF5TU9NS0ptbmgwOV9HNF9BMDhDaS13ZlE?oc=5",
-      "pubDate": "Sun, 27 Dec 2026 03:16:00 GMT",
-      "description": "Delhi wakes up to fog, ‘very poor’ air; IMD issues red alert for 6 UP districts, including Noida and Ghaziabad The Statesman"
-    },
-    {
-      "title": "Delhi recorded 2.43 lakh cases of acute respiratory illness in last three years: J P Nadda - Deccan Herald",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQRzdRN0w5U1c0MURTU2wzMXhBZXhpZ2I4N1FkOG9IelhXbzBlaXktSmYzZFFoTFBDY0xrcUNmcFk0NnVpaG4wdTR6YTgxc3Z2YUxKX0UzZ0htTjBNOGpjSzgydElnUklWclRRaE1NNDJMaTc0T2pVQm1DbllhVGh0Zk1RWmFlUFR0NVk0NzBqRzM0M1JFYzFETnJwUWJuSkRaS3VJajNRQTk2Vlk4ck9CQkV3dENZSHk5R01STEtZbm90SUlEbkpfWUZmcTdSU2ZPdU1FNnRKLTBFN1E?oc=5",
-      "pubDate": "Sat, 26 Dec 2026 06:19:37 GMT",
-      "description": "Delhi recorded 2.43 lakh cases of acute respiratory illness in last three years: J P Nadda Deccan Herald"
-    },
-    {
-      "title": "Delhi wakes up to shallow fog; IMD issues red warning for dense fog in UP, rain alert for J-K, Punjab - ANI News",
-      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNdkhtaW8zY1ZzOGZuTXlFZ1p0UFRidGE4MFVMSEhSdnlaYVlSV0hxS3VNMndtcFlJQXB5TjhrX2xJOGxpQ1Rkdm94VnNFUjZrY01ZbEw3UU5Jb3E1dkcyMjlCSnBxOEl4UmswbkU1Z3VPTFQ5NWVkV3Q0WjN4aEtQWXRPeGt1bjJzdk9id0pLVkRNQ0lCR2JHOGxxclY1V2VmQnVocUZIbVAyWVdya09uakhHQ0dpTGZPdEFRem81N2VvbTNVV3duYkltNVRDUTFhUGZPSjRjd1JvYXZFOG15VUJJeTZvbC1vVTVJSXhnVDdTX0lBTUE?oc=5",
-      "pubDate": "Sun, 27 Dec 2026 02:38:00 GMT",
-      "description": "Delhi wakes up to shallow fog; IMD issues red warning for dense fog in UP, rain alert for J-K, Punjab ANI News"
-    },
-    {
-      "title": "Mumbai air pollution: BMC issues 800 notices, but AQI remains above 100 - Mid-Day",
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOLTBDeHpHNDI3R3NhTmxvVnZUQjlhLUZnV1lIS1RrVWg0TFFuV29DQVRiVnc4eV9FaTRqSGlJcHJhdDhlRU1VX2MzTU0wbTRZREZvQTBuSEFMaUZCa1hwSmdfR3lwTUtjMzhrd0J0NFd6LUg5YXFCX0prYkNRblMyTHU1ZHNkejhvcm0tTlZTeDZldnY0U2hKMHBDX2p6eG9maDJscUc2TEFtdDRqSnp1Q2hOWDZYZ2plMWlHbG4xWEd0SnVEbG5fSnViS3hUalhQc3hRWUpoYVNOYzdBRG45Qm5tZUhNeEQ2R21nV24wenI?oc=5",
-      "pubDate": "Sat, 26 Dec 2026 01:51:00 GMT",
-      "description": "Mumbai air pollution: BMC issues 800 notices, but AQI remains above 100 Mid-Day"
     }
   ]
 }
