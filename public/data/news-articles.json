@@ -2,15 +2,27 @@
   "feedUrl": "https://news.google.com/rss/search?q=(Delhi+OR+Mumbai+OR+Chennai+OR+Kerala)+air+pollution+OR+AQI&hl=en-IN&gl=IN&ceid=IN:en",
   "feedName": "\"(Delhi OR Mumbai OR Chennai OR Kerala) air pollution OR AQI\" - Google News",
   "feedWebsiteUrl": "https://news.google.com/search?q=(Delhi+OR+Mumbai+OR+Chennai+OR+Kerala)+air+pollution+OR+AQI&hl=en-IN&gl=IN&ceid=IN:en",
-  "fetchedAtIso": "2026-12-28T04:56:24.813Z",
+  "fetchedAtIso": "2026-12-28T15:40:36.665Z",
   "articleCount": 10,
   "sourceMode": "static-json",
   "articles": [
     {
-      "title": "Parts of Delhi receive rain, air quality remains very poor at AQI 333 - Business Standard",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOOHVQNTl3RVdEaS1TSkYwOTFQRTdocld4aEtqTllvNFRkNFllaHdPY3BZTzVrZjJUckpGdVNzbllPNWNaR1BXejM1V2QzV1ZSS1o1enllM3VmZ2JGbGt6R0RmcE1oUnN5Yzk4M0NHdGw1ck9ORm9mNGEwOWg4dVNTTTB4SzNOZVR4bmpTZEEzYk5vT09nbENUTWt3bnhWTkxwaklvX3RqOUFfQ1RJTE9JWFFuaDRFN2xVZkVvSF9pMzloMWRFek12SmQ0YTHSAdIBQVVfeXFMTU80X3BOS0ZXOW9TVWo0Rjc5YWdxemZOVkNFZE9iVG5aWHB5VENjY2F3QTduUmZhcnNCOElKT1RVRUd1UTNEWXhyT2wzZ292bFJMMXBoQk9EaVZnNTBaM2tKaGhkbENXRVJqdmVhUGdKdTBPWmNyem1qRm5XVExobkZUeU9aT3pSMDBGUGwta1JPVWFyYVNLTm41Z2Z4TVdyd1c3V0E0dzFtdGJCbjRoNENLQVluczRuR1VQX2JIZ0Y2d0gwUEFuakpSdUZ6OWpPaVpR?oc=5",
-      "pubDate": "Mon, 28 Dec 2026 02:28:23 GMT",
-      "description": "Parts of Delhi receive rain, air quality remains very poor at AQI 333 Business Standard"
+      "title": "Environment Minister reviews measures to mitigate air pollution in Delhi-NCR - News On AIR",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZ1IyY0FqQWdmYkZyNlMxTTdQNVhfa1NuMGdpenc5QV9OazgwMk9NYnZyRUwtdGlRT0tZQ1gtSktXN1I0RUkxNGtPdndMeFNiUnd2WGhzR0F5WXZsVFlXMEFiYlp3aHdQZnJKVjlsdHRGZFd2T0R0RC03aTZUa09oMDByUUdQMWNLbzJDZlBBY19nR3BPeVpTNE9WbTA5TXp6TUJtSTd3?oc=5",
+      "pubDate": "Mon, 28 Dec 2026 08:07:22 GMT",
+      "description": "Environment Minister reviews measures to mitigate air pollution in Delhi-NCR News On AIR"
+    },
+    {
+      "title": "Not enough BMC hands to monitor AQI - Mumbai Mirror",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNelZlb0llYjg5TDJBSmFmZU1WYmFxSzBobDlJejk1NXNJWjM1QXJDaXhwUkpHOU8yRGV1aWhzVzEtdFVsZjhTRlFMdW1lZ1NfOHNybm5EVVJUZG84cFNXQTBadFZPd1lQbWdwU1RWU2VaOEFybTRkUVY1SXE4b3R0c2FSdU8?oc=5",
+      "pubDate": "Sun, 27 Dec 2026 22:20:51 GMT",
+      "description": "Not enough BMC hands to monitor AQI Mumbai Mirror"
+    },
+    {
+      "title": "New Proposal Puts Health At The Heart Of India’s National Clean Air Programme - Health Policy Watch",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNU3BsbS1ncXdGQTBiQ3p6WFpBS0Z5WUFfa1ZfZ2ZnaVRQUTN4Y1RCbGdjeDRHMnIzSjJIV0d5dEVYU3JqWnRvQzFnMWRiVG84R0FEZUNndlBBQkxjUi0yZ1dJZi1mVWxKUjZETE5lQ2VxR0ZDN0stY2V4S2FpTE9JTDhqS1BZVkNJRFpvUU1NUEdXWG9IdU04MHRJSjQtcnFZeUtSZ0NsQ2RaT0YzX1E?oc=5",
+      "pubDate": "Mon, 28 Dec 2026 14:33:49 GMT",
+      "description": "New Proposal Puts Health At The Heart Of India’s National Clean Air Programme Health Policy Watch"
     },
     {
       "title": "EXPLAINED | Delhi Weather Today: AQI Above 300 Despite Rain. Why Is the Capital Still Choking? - Open Magazine",
@@ -19,16 +31,10 @@
       "description": "EXPLAINED | Delhi Weather Today: AQI Above 300 Despite Rain. Why Is the Capital Still Choking? Open Magazine"
     },
     {
-      "title": "Environment Minister reviews measures to mitigate air pollution in Delhi-NCR - News On AIR",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZ1IyY0FqQWdmYkZyNlMxTTdQNVhfa1NuMGdpenc5QV9OazgwMk9NYnZyRUwtdGlRT0tZQ1gtSktXN1I0RUkxNGtPdndMeFNiUnd2WGhzR0F5WXZsVFlXMEFiYlp3aHdQZnJKVjlsdHRGZFd2T0R0RC03aTZUa09oMDByUUdQMWNLbzJDZlBBY19nR3BPeVpTNE9WbTA5TXp6TUJtSTd3?oc=5",
-      "pubDate": "Sat, 26 Dec 2026 10:38:42 GMT",
-      "description": "Environment Minister reviews measures to mitigate air pollution in Delhi-NCR News On AIR"
-    },
-    {
-      "title": "Delhi's air quality stays in ‘very poor’ category as AQI touches 334 | Latest News Delhi - Hindustan Times",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOUnZpaWdiRXQ0TnItVUw1cGs4eDB3aEtxN0hTLVNScXhkaHc4QklBZnpONGdBcHlxbWUzZkZsazR6NDl2c25neVdOOWVTM0FkTEFMOFFnRl9XZzJLeWdkaVFBcjVNT3c5UEJLRUVXUWhLd2ZaOE1nRVI4OUptMUFlTmFwWmVsa3lIV2J6N0ZGM1EzMlpybjFyYmQzNTZSc2FsbTRvWjRSdEpUd2xYbEFrcklHWDZUTlowemdYZm5GMUM5MXhaZzNma3JtbnFuLXRQ0gHWAUFVX3lxTE82OFRiZXp2RUpDY2Z6QlpJZHAxYUs5bndKNUplZnVHVTJDaW9TUnFNbDZhZi1meDdVZC1fWHF4aFFESk1DLVVtS1FCSWZvUjJHbXB5UGVjWEV0VlFKQ1lacGNsMnI1Y21VTDNNVm54YUdkVll1THY0SDZwV3RqMkU0RC00b1RkSVVTbXBGaGFKTUFzUzlxbXQ1S1NfenViMUlJWHIybjdEbFFVbmZjMHpuNVc2NmNfSDVGYlJwQkxuY25aUEJpQ3lwbXd3eGxWR1AzTl9taXc?oc=5",
-      "pubDate": "Mon, 28 Dec 2026 02:47:14 GMT",
-      "description": "Delhi's air quality stays in ‘very poor’ category as AQI touches 334 | Latest News Delhi Hindustan Times"
+      "title": "Parts of Delhi receive rain, air quality remains very poor at AQI 333 - Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOOHVQNTl3RVdEaS1TSkYwOTFQRTdocld4aEtqTllvNFRkNFllaHdPY3BZTzVrZjJUckpGdVNzbllPNWNaR1BXejM1V2QzV1ZSS1o1enllM3VmZ2JGbGt6R0RmcE1oUnN5Yzk4M0NHdGw1ck9ORm9mNGEwOWg4dVNTTTB4SzNOZVR4bmpTZEEzYk5vT09nbENUTWt3bnhWTkxwaklvX3RqOUFfQ1RJTE9JWFFuaDRFN2xVZkVvSF9pMzloMWRFek12SmQ0YTHSAdIBQVVfeXFMTU80X3BOS0ZXOW9TVWo0Rjc5YWdxemZOVkNFZE9iVG5aWHB5VENjY2F3QTduUmZhcnNCOElKT1RVRUd1UTNEWXhyT2wzZ292bFJMMXBoQk9EaVZnNTBaM2tKaGhkbENXRVJqdmVhUGdKdTBPWmNyem1qRm5XVExobkZUeU9aT3pSMDBGUGwta1JPVWFyYVNLTm41Z2Z4TVdyd1c3V0E0dzFtdGJCbjRoNENLQVluczRuR1VQX2JIZ0Y2d0gwUEFuakpSdUZ6OWpPaVpR?oc=5",
+      "pubDate": "Mon, 28 Dec 2026 02:28:23 GMT",
+      "description": "Parts of Delhi receive rain, air quality remains very poor at AQI 333 Business Standard"
     },
     {
       "title": "The Illusion of Pollution Control: Why Delhi’s Clean Air Strategy Needs A Reset - orfonline.org",
@@ -37,16 +43,10 @@
       "description": "The Illusion of Pollution Control: Why Delhi’s Clean Air Strategy Needs A Reset orfonline.org"
     },
     {
-      "title": "Another Troubling Morning in Delhi! AQI Crosses 400 in Several Areas, Check Your Locality - Dynamite News",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1PUmVmakczckc0MWV0bGpNVjZnSXZnYS1LN1lIOEZJb09jYzVab29qcVZSQ0RmMWlIekxXT3ZuaGhzc3k3X09OaU5WeVVpMmp6djduWVdkQm5EclNHNGVKOGRIOXZ4RERRWFc0Y2ln0gFzQVVfeXFMT1BBTFNpWFZGWkx0bDJ3dGprWU92Wm43UnhuU3BLWWpFOF9EdWxZcDlnYnJZWGhabzJOWXVtQnNfTEYzS0NDWEFsSWl3aWJJMTVZb05PODJxMmxqYmpxVnhsajRxOUZyRmxLR0dEZi0zWVV4RQ?oc=5",
-      "pubDate": "Mon, 28 Dec 2026 02:32:37 GMT",
-      "description": "Another Troubling Morning in Delhi! AQI Crosses 400 in Several Areas, Check Your Locality Dynamite News"
-    },
-    {
-      "title": "Delhi is at last getting serious about cleaning up its air - The Economist",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYjJvTjJMd2RXSVU0bFpjbDlVV1QzYkM1YnRGRDFrelc1cUtlX1NpTkJXcEVldWlKVTVsWWc4ZTVEU1JZX3lvVVZuME53dTZyWXRJSHZoYUQ4NGJYVE90Z0QtWGF2Nno3Y0lyR1ZpdWlUOG96LU1pTDJ1cmpJZlRhRjdOTVVHbUVNTURfU3NRSkFVb21wSF9vX3BwMklMMGpNNnc?oc=5",
-      "pubDate": "Sun, 27 Dec 2026 14:34:01 GMT",
-      "description": "Delhi is at last getting serious about cleaning up its air The Economist"
+      "title": "Static For Days, Near-Zero, Logically Impossible: Researcher Flags Anomalies in Delhi Air Pollution Data - TheWire.in",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNHFMdVFUME03dHRxZnFPNW9yblBpUnZFVEc2a25rZkZLSGJZRHllR3FrbDRqcEVVZlkySVN4WGY1b09JM1BFQUxaSW5pZ25KTVdoblhqZHh6VXEtb0NKUzU4V0M4bXppMDVnY09FYjNqWk1hbUFWTmtrTnZ4eVhpRnF4R1otMkJva0xZeW1tWU5xMV9XcHgzbWxTd0PSAaIBQVVfeXFMT194SHFsY2JsSlBfUlhCUkJHQWZsMHZlaDhPRmlpZnFMbGI4T1pwWHFDbjZyeWY3WUQ2blB2MjVUcmtIXzV1YkJDWnd2a0stVW9wUF8zOXJjMFlaRDh3X2NoQTNvLXlfZnB6OUN4dlZ4cHcyX0lZRlVyV1JUTDV2VndJWG5Ha0ZGSnl4dEJXWUlLWl92ZGx4c2ZqM1dDVEg1U1N3?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 16:36:36 GMT",
+      "description": "Static For Days, Near-Zero, Logically Impossible: Researcher Flags Anomalies in Delhi Air Pollution Data TheWire.in"
     },
     {
       "title": "Delhi-NCR weather: Rain, dense fog and toxic air mark morning; winter chill set to intensify - The Statesman",
@@ -55,16 +55,16 @@
       "description": "Delhi-NCR weather: Rain, dense fog and toxic air mark morning; winter chill set to intensify The Statesman"
     },
     {
-      "title": "Delhi's air quality worsens to 326, transport emerges as biggest identified local source of PM2.5 pollution - The New Indian Express",
-      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQV2JpUDA0TDRFYmFCb3AtSnZnMGczTVM3aUYteDdqTTRiZWRwcmQwTXVOdEhWRmZxWlZIS25yR0dfX01XMGNhNnFhTGwxd2d1VGJuQS1KTXNDR1p6T3hzVUZDVk5kVjJLdExDU0RRN29MZjlDTXloYnlHMnQ0SkNNRDEzT1ZhTm5mM2c3b2M3ZVVzNUIwX2RmTWxfQ0JkNUR6UDQ0bXllUmwxeGVNYVhtWEZJTHgyV2dDb01SS0ZRSW1zb3BEZGNTdGt5SC1nSzhaRkxGc25haEVWLXAzeFNKMTdseW9Ia01KT0E2OGh4ZlR6TUo00gGCAkFVX3lxTE1EOUItd2Nmc3o2a0s5SFlXRHRCYW5zek4xSmxLVFJVV1dPRWhzS2QtTDFEMmNLOGZ0VktzMlg2amxKaGdWYWVZTmZiVDcwbTcxemFPVUJEa0VoS2pfY2Y3NXE0aWVRYzM4X2VqWFlqbUh0YUpvWXFON0gzdHhXOG1KUmxZTVdRSDhtbUhOeHEzcHdhcmJ1SENpaUZoYl9raXpLNlEzODBET3Vscm1vOXJRdDRTU0JCZXJpS25HX3Y3OE9aaG54a1dZWW5ld0dzbG9CLWd1RWctRnZBMDBocHlCRW1NT3FzOGdENG4yVEpVSVhtVE5CWjVSX1B1ZEhmSkdnUQ?oc=5",
-      "pubDate": "Sun, 27 Dec 2026 14:56:22 GMT",
-      "description": "Delhi's air quality worsens to 326, transport emerges as biggest identified local source of PM2.5 pollution The New Indian Express"
+      "title": "Delhi is at last getting serious about cleaning up its air - The Economist",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYjJvTjJMd2RXSVU0bFpjbDlVV1QzYkM1YnRGRDFrelc1cUtlX1NpTkJXcEVldWlKVTVsWWc4ZTVEU1JZX3lvVVZuME53dTZyWXRJSHZoYUQ4NGJYVE90Z0QtWGF2Nno3Y0lyR1ZpdWlUOG96LU1pTDJ1cmpJZlRhRjdOTVVHbUVNTURfU3NRSkFVb21wSF9vX3BwMklMMGpNNnc?oc=5",
+      "pubDate": "Sun, 27 Dec 2026 14:34:01 GMT",
+      "description": "Delhi is at last getting serious about cleaning up its air The Economist"
     },
     {
-      "title": "Static For Days, Near-Zero, Logically Impossible: Researcher Flags Anomalies in Delhi Air Pollution Data - TheWire.in",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNHFMdVFUME03dHRxZnFPNW9yblBpUnZFVEc2a25rZkZLSGJZRHllR3FrbDRqcEVVZlkySVN4WGY1b09JM1BFQUxaSW5pZ25KTVdoblhqZHh6VXEtb0NKUzU4V0M4bXppMDVnY09FYjNqWk1hbUFWTmtrTnZ4eVhpRnF4R1otMkJva0xZeW1tWU5xMV9XcHgzbWxTd0PSAaIBQVVfeXFMT194SHFsY2JsSlBfUlhCUkJHQWZsMHZlaDhPRmlpZnFMbGI4T1pwWHFDbjZyeWY3WUQ2blB2MjVUcmtIXzV1YkJDWnd2a0stVW9wUF8zOXJjMFlaRDh3X2NoQTNvLXlfZnB6OUN4dlZ4cHcyX0lZRlVyV1JUTDV2VndJWG5Ha0ZGSnl4dEJXWUlLWl92ZGx4c2ZqM1dDVEg1U1N3?oc=5",
-      "pubDate": "Fri, 25 Dec 2026 16:36:36 GMT",
-      "description": "Static For Days, Near-Zero, Logically Impossible: Researcher Flags Anomalies in Delhi Air Pollution Data TheWire.in"
+      "title": "Another Troubling Morning in Delhi! AQI Crosses 400 in Several Areas, Check Your Locality - Dynamite News",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1PUmVmakczckc0MWV0bGpNVjZnSXZnYS1LN1lIOEZJb09jYzVab29qcVZSQ0RmMWlIekxXT3ZuaGhzc3k3X09OaU5WeVVpMmp6djduWVdkQm5EclNHNGVKOGRIOXZ4RERRWFc0Y2ln0gFzQVVfeXFMT1BBTFNpWFZGWkx0bDJ3dGprWU92Wm43UnhuU3BLWWpFOF9EdWxZcDlnYnJZWGhabzJOWXVtQnNfTEYzS0NDWEFsSWl3aWJJMTVZb05PODJxMmxqYmpxVnhsajRxOUZyRmxLR0dEZi0zWVV4RQ?oc=5",
+      "pubDate": "Mon, 28 Dec 2026 02:32:37 GMT",
+      "description": "Another Troubling Morning in Delhi! AQI Crosses 400 in Several Areas, Check Your Locality Dynamite News"
     }
   ]
 }
