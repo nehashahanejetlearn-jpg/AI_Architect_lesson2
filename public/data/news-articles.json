@@ -2,7 +2,7 @@
   "feedUrl": "https://news.google.com/rss/search?q=(Delhi+OR+Mumbai+OR+Chennai+OR+Kerala)+air+pollution+OR+AQI&hl=en-IN&gl=IN&ceid=IN:en",
   "feedName": "\"(Delhi OR Mumbai OR Chennai OR Kerala) air pollution OR AQI\" - Google News",
   "feedWebsiteUrl": "https://news.google.com/search?q=(Delhi+OR+Mumbai+OR+Chennai+OR+Kerala)+air+pollution+OR+AQI&hl=en-IN&gl=IN&ceid=IN:en",
-  "fetchedAtIso": "2026-12-28T15:40:36.665Z",
+  "fetchedAtIso": "2026-12-29T01:30:53.527Z",
   "articleCount": 10,
   "sourceMode": "static-json",
   "articles": [
@@ -25,6 +25,18 @@
       "description": "New Proposal Puts Health At The Heart Of India’s National Clean Air Programme Health Policy Watch"
     },
     {
+      "title": "The Illusion of Pollution Control: Why Delhi’s Clean Air Strategy Needs A Reset - orfonline.org",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNHZGWXdFTmN2NHdCNW9kVGNKTGhsVy12Uy1wVGt2UV9GYThwRVJBNENBRFBuZThfMEY1b0NxT2ViRkExSS0xNVFZeWtxTDBmTVdDQm96MjBHSEJwVlRyNHJFbTFmWWNDLWdUdUJaeERFYmhPUHpPTGdjNHRPaENadE1TZ2RjS191cGhfNXctQV9yajBndWc4V2NESVpiZ1BmS1BfdGsxRjBQcTV0T0tkQTRiUQ?oc=5",
+      "pubDate": "Sun, 27 Dec 2026 05:33:05 GMT",
+      "description": "The Illusion of Pollution Control: Why Delhi’s Clean Air Strategy Needs A Reset orfonline.org"
+    },
+    {
+      "title": "Overnight Rain After Cloud-Seeding Improves Delhi's AQI: Officials - NDTV",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcGNnTEg0cjdaMEJpaktSanBFTHdMZ1BsZDNRM0VGYmVWajN6Q09nc0tmU2g2SnBQcVdyV0lUbS14X0NobGR6NzRBUnNtaFZadkd6ejFIdWxhM09GSVpJOTdzRzF0X3MyM2trdXgyWFpfM1FSa1Fab0h2TENoS1dsLTM3VjNPMTkwQlhMWTFQQmZiRWlDV28wUWZaWVB1NkJ2aUczY0RVNmzSAbABQVVfeXFMTjYxeU5HQm8tQ3lvdlR4a2NyTGdCNTZxekQ5Q2tWOVJENV91cUJCVEdJMkNSWkRkNVY2R1NMQ1J3Q0VEZlpJWUh5U0lEYWJDbW5QbGRHREhGMHdzeFp6c1l6QmpYeEtIV3hvdE9zeVVPMXpaQnpzbHZ4UjZDN2ZQbDc0OEVPUTlHdlBIb2VBNGN3VUFMc1FxUWpCS2ZNVTFsTmJwOThJMkZxV295TTN6cUw?oc=5",
+      "pubDate": "Mon, 28 Dec 2026 22:05:35 GMT",
+      "description": "Overnight Rain After Cloud-Seeding Improves Delhi's AQI: Officials NDTV"
+    },
+    {
       "title": "EXPLAINED | Delhi Weather Today: AQI Above 300 Despite Rain. Why Is the Capital Still Choking? - Open Magazine",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOd1pURWoxUVA2WkpFYlBndUVtLUxNYUs4T1RIU2xOOFhIU25SZENrMklRY095M3NsYmNtRndXUEZzUkdRNlRNbnpWQnlMVEktYmdiM2hVWVpkdFJVVzM5ZkgtVHNHUnFHTmNkMW9iTl85SkdWWE42aklJeTRSZGJXbzhOWE9rNlN1UDBHeV91NjZ4OGJQdkVJd0pCNzJfNWxzZE9oQmJQN3JfUGV5WlBIUTJ0RFMwS2cxMU80YnJ0Yms?oc=5",
       "pubDate": "Mon, 28 Dec 2026 03:34:02 GMT",
@@ -37,34 +49,22 @@
       "description": "Parts of Delhi receive rain, air quality remains very poor at AQI 333 Business Standard"
     },
     {
-      "title": "The Illusion of Pollution Control: Why Delhi’s Clean Air Strategy Needs A Reset - orfonline.org",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNHZGWXdFTmN2NHdCNW9kVGNKTGhsVy12Uy1wVGt2UV9GYThwRVJBNENBRFBuZThfMEY1b0NxT2ViRkExSS0xNVFZeWtxTDBmTVdDQm96MjBHSEJwVlRyNHJFbTFmWWNDLWdUdUJaeERFYmhPUHpPTGdjNHRPaENadE1TZ2RjS191cGhfNXctQV9yajBndWc4V2NESVpiZ1BmS1BfdGsxRjBQcTV0T0tkQTRiUQ?oc=5",
-      "pubDate": "Sun, 27 Dec 2026 05:33:05 GMT",
-      "description": "The Illusion of Pollution Control: Why Delhi’s Clean Air Strategy Needs A Reset orfonline.org"
-    },
-    {
-      "title": "Static For Days, Near-Zero, Logically Impossible: Researcher Flags Anomalies in Delhi Air Pollution Data - TheWire.in",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNHFMdVFUME03dHRxZnFPNW9yblBpUnZFVEc2a25rZkZLSGJZRHllR3FrbDRqcEVVZlkySVN4WGY1b09JM1BFQUxaSW5pZ25KTVdoblhqZHh6VXEtb0NKUzU4V0M4bXppMDVnY09FYjNqWk1hbUFWTmtrTnZ4eVhpRnF4R1otMkJva0xZeW1tWU5xMV9XcHgzbWxTd0PSAaIBQVVfeXFMT194SHFsY2JsSlBfUlhCUkJHQWZsMHZlaDhPRmlpZnFMbGI4T1pwWHFDbjZyeWY3WUQ2blB2MjVUcmtIXzV1YkJDWnd2a0stVW9wUF8zOXJjMFlaRDh3X2NoQTNvLXlfZnB6OUN4dlZ4cHcyX0lZRlVyV1JUTDV2VndJWG5Ha0ZGSnl4dEJXWUlLWl92ZGx4c2ZqM1dDVEg1U1N3?oc=5",
-      "pubDate": "Fri, 25 Dec 2026 16:36:36 GMT",
-      "description": "Static For Days, Near-Zero, Logically Impossible: Researcher Flags Anomalies in Delhi Air Pollution Data TheWire.in"
-    },
-    {
-      "title": "Delhi-NCR weather: Rain, dense fog and toxic air mark morning; winter chill set to intensify - The Statesman",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPYTd0c3owbzJGSHpRNlN1ZHRCZUpqY3ZsS2o0UnMtZk9KeVZnaFBiTVRSa1V2VzVXdG5IRVFWMTZEOHgwRkU0Wks5M0dkQ0duNTE1SDJOeEJhYzRnaEZJaGt4eG56anFVOHd0QV9HVmtNYU45RWpHYXM2RVduMWw1U1JYdEdxVjE4UTJZdlFHUHg0aEdMVklJTi04NFl3OURWdjdXcElhaklaaUFZT3ZCLXBDdTVJT1hzMUlWTkRKYmRFcFhs0gHKAUFVX3lxTE5uUl9SQ1ZxczlQaGFudjh3R3EyVUdDQXhRelpsWFcyZ3VSTE93Ujd5cDlWQ0FtbU04VnctSjJ2a3R4QTJ2WTBDb1k1MDlEczYwZFpYTjJfX21tTTlPaUhsRFZwVXNOeDQzdVhwWjhhV2dYbHlUZk40S3B2LWxGUmJJRmphWEhCb244TVlacFlKeWVtVnBaQkpUcWlfQVBDQWRYbTNXQnZyRjJ0UU9CNERPWll2UHY0RnVEZHozNHhuZV8tYWhCUEVxY2c?oc=5",
-      "pubDate": "Mon, 28 Dec 2026 03:26:00 GMT",
-      "description": "Delhi-NCR weather: Rain, dense fog and toxic air mark morning; winter chill set to intensify The Statesman"
-    },
-    {
       "title": "Delhi is at last getting serious about cleaning up its air - The Economist",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYjJvTjJMd2RXSVU0bFpjbDlVV1QzYkM1YnRGRDFrelc1cUtlX1NpTkJXcEVldWlKVTVsWWc4ZTVEU1JZX3lvVVZuME53dTZyWXRJSHZoYUQ4NGJYVE90Z0QtWGF2Nno3Y0lyR1ZpdWlUOG96LU1pTDJ1cmpJZlRhRjdOTVVHbUVNTURfU3NRSkFVb21wSF9vX3BwMklMMGpNNnc?oc=5",
       "pubDate": "Sun, 27 Dec 2026 14:34:01 GMT",
       "description": "Delhi is at last getting serious about cleaning up its air The Economist"
     },
     {
-      "title": "Another Troubling Morning in Delhi! AQI Crosses 400 in Several Areas, Check Your Locality - Dynamite News",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1PUmVmakczckc0MWV0bGpNVjZnSXZnYS1LN1lIOEZJb09jYzVab29qcVZSQ0RmMWlIekxXT3ZuaGhzc3k3X09OaU5WeVVpMmp6djduWVdkQm5EclNHNGVKOGRIOXZ4RERRWFc0Y2ln0gFzQVVfeXFMT1BBTFNpWFZGWkx0bDJ3dGprWU92Wm43UnhuU3BLWWpFOF9EdWxZcDlnYnJZWGhabzJOWXVtQnNfTEYzS0NDWEFsSWl3aWJJMTVZb05PODJxMmxqYmpxVnhsajRxOUZyRmxLR0dEZi0zWVV4RQ?oc=5",
-      "pubDate": "Mon, 28 Dec 2026 02:32:37 GMT",
-      "description": "Another Troubling Morning in Delhi! AQI Crosses 400 in Several Areas, Check Your Locality Dynamite News"
+      "title": "Wettest Oct in 4 yrs helped Delhi record cleanest air since 2018 - The Tribune",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbmRJQTRyM3ZockY0VlNwaWI3WGw5Tk1sTUozZ3hSRzJ1VGZaMmpMY1BuamR0S3dpQVhlWkJPSDVVR21wMEVoVzAzdFdxdW1pbjk1SUZHRG82QV84d2ZrZlRiUWRrRjNNR2ZkdUF4S00wLWNrSEFyM1FSblZuTy0wNHFvWDR1TkRzMm9xWllNSHlob0czQjY3aXV2YmNzcnB1NnVNR3BVU27SAawBQVVfeXFMTW44a1p5dXBXMmZlZXJFWWdfLWxHWGNDLTA1SGNuNHBvVS1obUhMYUpvb2RnaVdOYUdVMzdJRkgyZkhYOWZMbXY0U0VLNFFsNm05cTFuX081Y25NWDVVMHZvYzdLRnZkbVRSRERjV1RteXdFMW5EZHRUUzRsODBucVpvY25UU3pwTnluUlU3cUpRc2E0LXdyRDBsZmlYNVduZl9kbVhOOHdpeFNmTQ?oc=5",
+      "pubDate": "Mon, 28 Dec 2026 23:43:28 GMT",
+      "description": "Wettest Oct in 4 yrs helped Delhi record cleanest air since 2018 The Tribune"
+    },
+    {
+      "title": "Delhi's air quality worsens to 326, transport emerges as biggest identified local source of PM2.5 pollution - The New Indian Express",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQV2JpUDA0TDRFYmFCb3AtSnZnMGczTVM3aUYteDdqTTRiZWRwcmQwTXVOdEhWRmZxWlZIS25yR0dfX01XMGNhNnFhTGwxd2d1VGJuQS1KTXNDR1p6T3hzVUZDVk5kVjJLdExDU0RRN29MZjlDTXloYnlHMnQ0SkNNRDEzT1ZhTm5mM2c3b2M3ZVVzNUIwX2RmTWxfQ0JkNUR6UDQ0bXllUmwxeGVNYVhtWEZJTHgyV2dDb01SS0ZRSW1zb3BEZGNTdGt5SC1nSzhaRkxGc25haEVWLXAzeFNKMTdseW9Ia01KT0E2OGh4ZlR6TUo00gGCAkFVX3lxTE1EOUItd2Nmc3o2a0s5SFlXRHRCYW5zek4xSmxLVFJVV1dPRWhzS2QtTDFEMmNLOGZ0VktzMlg2amxKaGdWYWVZTmZiVDcwbTcxemFPVUJEa0VoS2pfY2Y3NXE0aWVRYzM4X2VqWFlqbUh0YUpvWXFON0gzdHhXOG1KUmxZTVdRSDhtbUhOeHEzcHdhcmJ1SENpaUZoYl9raXpLNlEzODBET3Vscm1vOXJRdDRTU0JCZXJpS25HX3Y3OE9aaG54a1dZWW5ld0dzbG9CLWd1RWctRnZBMDBocHlCRW1NT3FzOGdENG4yVEpVSVhtVE5CWjVSX1B1ZEhmSkdnUQ?oc=5",
+      "pubDate": "Sun, 27 Dec 2026 14:56:22 GMT",
+      "description": "Delhi's air quality worsens to 326, transport emerges as biggest identified local source of PM2.5 pollution The New Indian Express"
     }
   ]
 }
