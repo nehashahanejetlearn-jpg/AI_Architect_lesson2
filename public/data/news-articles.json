@@ -2,21 +2,21 @@
   "feedUrl": "https://news.google.com/rss/search?q=(Delhi+OR+Mumbai+OR+Chennai+OR+Kerala)+air+pollution+OR+AQI&hl=en-IN&gl=IN&ceid=IN:en",
   "feedName": "\"(Delhi OR Mumbai OR Chennai OR Kerala) air pollution OR AQI\" - Google News",
   "feedWebsiteUrl": "https://news.google.com/search?q=(Delhi+OR+Mumbai+OR+Chennai+OR+Kerala)+air+pollution+OR+AQI&hl=en-IN&gl=IN&ceid=IN:en",
-  "fetchedAtIso": "2026-12-29T14:37:38.771Z",
+  "fetchedAtIso": "2026-12-29T23:09:00.096Z",
   "articleCount": 10,
   "sourceMode": "static-json",
   "articles": [
-    {
-      "title": "How the wind and weather cleared Delhi’s air, not cloud seeding - ThePrint",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQM1g1blZpaWtzUGM3RXRvcGtfU3ZzX25WZVRzRkJoU09Td1V0cm8wbnRudzdSTS1ac1lSOU9TeWJrN01CMlFkd1pQWWpyMjRabXY5Y240Z1A0N1JXZ3N3ajA0R3ZDd0EzVGlSbjRkMnhrdzF4cmdiYU1vUHRVemh5MFh6RdIBiAFBVV95cUxNY0FsSW5sY0hFTFRFYTJlQUFwNUxacU1lRnpPZlVYRWR1VWhweUlkSHkxODdUVzBkSEVBWmkzZ3Z3dnI3Z3A4cGZyLU93TXFUd1RIUlpxNFhSYjJPQVdyczZyVzZNRnNBNTd3RjE4VU1hcHJuazB0enhRazIyWXFZX2hzbzdvM2RP?oc=5",
-      "pubDate": "Tue, 29 Dec 2026 10:26:50 GMT",
-      "description": "How the wind and weather cleared Delhi’s air, not cloud seeding ThePrint"
-    },
     {
       "title": "Environment Minister reviews measures to mitigate air pollution in Delhi-NCR - News On AIR",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZ1IyY0FqQWdmYkZyNlMxTTdQNVhfa1NuMGdpenc5QV9OazgwMk9NYnZyRUwtdGlRT0tZQ1gtSktXN1I0RUkxNGtPdndMeFNiUnd2WGhzR0F5WXZsVFlXMEFiYlp3aHdQZnJKVjlsdHRGZFd2T0R0RC03aTZUa09oMDByUUdQMWNLbzJDZlBBY19nR3BPeVpTNE9WbTA5TXp6TUJtSTd3?oc=5",
       "pubDate": "Mon, 28 Dec 2026 08:07:22 GMT",
       "description": "Environment Minister reviews measures to mitigate air pollution in Delhi-NCR News On AIR"
+    },
+    {
+      "title": "How the wind and weather cleared Delhi’s air, not cloud seeding - ThePrint",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQM1g1blZpaWtzUGM3RXRvcGtfU3ZzX25WZVRzRkJoU09Td1V0cm8wbnRudzdSTS1ac1lSOU9TeWJrN01CMlFkd1pQWWpyMjRabXY5Y240Z1A0N1JXZ3N3ajA0R3ZDd0EzVGlSbjRkMnhrdzF4cmdiYU1vUHRVemh5MFh6RdIBiAFBVV95cUxNY0FsSW5sY0hFTFRFYTJlQUFwNUxacU1lRnpPZlVYRWR1VWhweUlkSHkxODdUVzBkSEVBWmkzZ3Z3dnI3Z3A4cGZyLU93TXFUd1RIUlpxNFhSYjJPQVdyczZyVzZNRnNBNTd3RjE4VU1hcHJuazB0enhRazIyWXFZX2hzbzdvM2RP?oc=5",
+      "pubDate": "Tue, 29 Dec 2026 10:26:50 GMT",
+      "description": "How the wind and weather cleared Delhi’s air, not cloud seeding ThePrint"
     },
     {
       "title": "Delhi is at last getting serious about cleaning up its air - The Economist",
@@ -25,10 +25,16 @@
       "description": "Delhi is at last getting serious about cleaning up its air The Economist"
     },
     {
-      "title": "Delhi’s Air Quality Improves After Artificial Rain, AQI Drops to 165 Following Cloud-Seeding Operation - Gujarat Samachar",
-      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPel9VMDA1Z0pRc1lseHluWFZEalRkYUVuc1RKS2lXZE8ycEFwcmMzd01rNFpIcUVZQmV5ZkVJeERJc3dmeGplVjUyLVEtd2dkRE9SbnZaN3JwOEt5ajE1Y2ZOcjdpOEdUVmJGeWVuWms5cXB1c2dmRE9GMzVzM0hGdHplMHlwZkhlZHhHS2otNGFaV01YcTg5Q2tRbElzWjZLdy15WkZ1WTZXcVc3dzFmdF9sOVViWXYzeFdENzVVajg0N0RvYnlOSDUzcUw0RWVLWTBYOHhjMmhqM1E1Xy1jTVBrSzRPalAxYmhsTk1iRzViakQ2?oc=5",
-      "pubDate": "Tue, 29 Dec 2026 09:53:47 GMT",
-      "description": "Delhi’s Air Quality Improves After Artificial Rain, AQI Drops to 165 Following Cloud-Seeding Operation Gujarat Samachar"
+      "title": "Delhi failed WHO air quality norms on nearly 99% of days over 11 years, CREA analysis finds - Telegraph India",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOcFVJRm9uUFA3ZmQxVXl5Q3hSME4yV0lBZGlLTlJnSXM2N25HbDVfY29JWkJIUGJTcjYzNVVIZXo2UTlXNExIVU1JLWg5M3k5ZUE0cHppejQ2dzloOEpsb2JhTy1qaEdkd1lZODZzazdCMzA3T09OeWJVZ255aVRjdV9Oa29BTGN3eHdnUENYQ0Q1bVdndFV0TldiT2tsSzdqZHllWVZPZ3dSSXNmQW9GelJ6R1FyWmVhNW0xSXFtNHgwYUdVMFJKdEJ1VFlVRlJhZ0RhM1BHcTJ6a0F2UW1xRtIB5gFBVV95cUxQTFVLTlRNbDdNWFEzQ0toRDdMVzZpVUl3aU5IemVZdnRISkpIamRaaWk4ZWVuQ21MS0E2bllXbVZKc2ZxaldqOHh6dV9GNVJuYTlaYzRvQmFTbFg5SGdSbC0wWmFOcFdxa0RHaHlGbkJ2QWJhRktaSlpBV013NndDbndYNDcteWN6VVpWTTBQdkdVeXEzQkpVUlNEb2FJUXRRMTVmNWFYRkFwbGFFRzR4N2hhT3JZSEVPNkVZX0MtZU5JajZVRnJrZXQ3bWtKZ1NLcFZNTEhuR2ZPcTlycDR2V2NJV0xOdw?oc=5",
+      "pubDate": "Tue, 29 Dec 2026 11:18:02 GMT",
+      "description": "Delhi failed WHO air quality norms on nearly 99% of days over 11 years, CREA analysis finds Telegraph India"
+    },
+    {
+      "title": "With AQI of 150, Mumbai's Air Quality Deteriorates To 'Moderate' - ETV Bharat",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUFZ0am5JeXJOeEVlNXhZMU1qVWpxeG53MTBoTVhXRURxNF9ZdHhWb0lGeFR3bHlQdGZfYU1OUGN2SUV1YnNrMmplUndONk12azhOSHFkbnFnWmZUZmlwR2NnM0tSTzR5TEtpZWtnelhtMnUwekJ2eTJQZGJGaWVKZWtJdDJLTG12ZmVvdXJxV0hJampHemIyZnhGN1diY0RsdU9IZWtWVllfSXVRQ3BV0gG0AUFVX3lxTE1qN0ZlaUUyalMxS2sxQ3Rlam43OVFzaGZkZlpQVmZieGhxdVJNLTFHaVVGQUVYYkdublpRMU9YTXcxNUNCZHRYOGhUeHY5bUMtMkdLV2I2S2xEa2lIbC1JVXI5RGh5VGRfR0dtTWtva3hkR2VPLWgwelB3M2E4aHBLTUJpTWMwZWYtUEw1dXNMU09yVDk0Y2Fmbmp4QUsyN2poQXBBS1E5RlJZeVcwYk9wN1M4cg?oc=5",
+      "pubDate": "Tue, 29 Dec 2026 18:35:42 GMT",
+      "description": "With AQI of 150, Mumbai's Air Quality Deteriorates To 'Moderate' ETV Bharat"
     },
     {
       "title": "The Illusion of Pollution Control: Why Delhi’s Clean Air Strategy Needs A Reset - orfonline.org",
@@ -37,34 +43,28 @@
       "description": "The Illusion of Pollution Control: Why Delhi’s Clean Air Strategy Needs A Reset orfonline.org"
     },
     {
-      "title": "Delhi failed to meet national pollution limits on 64% of days in last 11 years - India Today",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNb0dXT2ZxbGV6clczRjFHdXZoTHNUNHpFUXRvajZ0ZENCUGwzejN2WVc5cmhxVFI5anNaSTJxR28xazYyS1BFT1d2SDZRdkdJTGl2YUctc1ZYb3pSVC1vTVJhcHR1WlhYQVJybEVuczkxblp4TWdPTHBsUE5fSFhfWmd2SmM5RUxTQVdXZ1FqT29IYTc0S3pyZFFjc0oySXFSakpFSXRfODRyMk1RVE9fWUxZcXBfMFI1M3JZNGdYVlJ2QmN0Zi1uRGxSLWpjUUl0aUhBRmNn0gHbAUFVX3lxTFBTTHBrWnlESEpsSVRueXJIQUJYZDRHY29mMnRkWnRMR25aNzNQZy1CcVZhUVJiUHF4S1dpaVdvRFVBWGREQlNBdS1iUTlVU3pYeXJWWjFwOV8tNnRCdkFMdjlreFVyNWhkRGp0MHNxTjlmV2U1YXZwYXh5bzRqMi1HUnI3aEdhb3lweW5oTV9BSjQyWUM4QXQwaVlUTHk2WkxWSm5lLWJ3Q1c2WFVDTVkwVkRCYnlHeUNvaU5aY3dQWE9kVHQ3dFl2RkVnUkdmS2pIeG8yYXdjZFBDWQ?oc=5",
-      "pubDate": "Tue, 29 Dec 2026 11:39:56 GMT",
-      "description": "Delhi failed to meet national pollution limits on 64% of days in last 11 years India Today"
+      "title": "Delhi officials credit cloud seeding for rain, experts question claim - Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQbDl5d3JSdEYyQ3FIWXJqN01Gb2NqUXJMXzlDb1FDUHl4NzB5eGZTMW9CMTNmVFpvbHVQellUOGFqTWtOdU5DMFJZdWYyNnkwLTcyTzlqdVFuWHVQUFYxWjNKeVN2LWlFRTFUOFMwZElMb0dsbmRSWFh6c1JPZW9RaTNKRm9QSVpRWXdHbl92V19jdzh5OGJkc0YwZ2lrV0hOdkNMMW84Zk5LVUR3bFpqM1VrbkdSMXJjNThoWGJBelFYZ2xpM3lJeUZubExBQdIB0wFBVV95cUxOdng0dHgwUlRWSlNWdllFOExDYUM3aE9zNE9tbTd6b3MzcGJXYk52R05xM0V0MUFEOEQ2bFVIdnJUSTV1XzdNcTRRTGdWUmdNek8zeHY3Wl9xendoZ09EdFJPRDJuZW1CTXl6cjR6cFhNZnBHWU80WndVOU5HN1ozUUFKQW1WMmlRSEVwSDdtX0loRjRtcU9hMW5PNDhSYW1MNUJ2c2xsaU1GQUlhUHVSdUp5R0N5UURkQUZzSHFGYlVzS1l1UTlxeHdBRVZzQnFlZ1lZ?oc=5",
+      "pubDate": "Tue, 29 Dec 2026 18:25:01 GMT",
+      "description": "Delhi officials credit cloud seeding for rain, experts question claim Business Standard"
     },
     {
-      "title": "Delhi's AQI drops to 165 after artificial rain experiment; how does cloud seeding work and can it... - Moneycontrol.com",
-      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNQ2NrUmZqNzB5RXZSU0Y1NExNLWdSUDUtWjAwUFhaWlA5V0RyTVVldmNWbHF2ZU1kY0hDTEdRWVozQ2p4MEJNR2l4eEF6ZFA3al85ZEphNjIwR0Nad1kyRm9pbnBTaUItY053RGdBb0s4M2Q5TU44anZsS2ZPeHFBV3VDaVdTMEtFUENXZTdFaVNyZ1R1b0VWYW1nSGxzQU9XTmJ1d0ZpZXlCSXFQbzdlN3l6V2tKZWV1MGR6V3owRnR4RmEzekhzRldlcFg5ZVNKQzJDTHBpbjNDS1Q1OFoya1ZpRUU5VDl0ajN4dVp4RkVsWHIxTl9KQVgwYjVLcEtI0gGGAkFVX3lxTE1BTW80Vy1BYkdfR0RuTENKdXNfNE1xajd0X3c1THcyMHo4eXpJVFNIY2VwRUpfWWFMQzBRdWdsZEVTQl8zUklQak1RdUtUc2huWVlKeUd6U2hIdjN4R0ZYR085M2hxYkRVSER3VnZiNGxhVmROUk41R1JOYlM3Q1VPcFBYVExmYWJNdVg3SG9ZVk5iZDFLUUZrYm54MmNMN1lDSVdwYXJNaUJNTkR6eXl3UjNQbGRxSFdaVHc4aGtzRU5oTXdPcXRFNVUydnRwUXp5V2h1RlI2WmgxVzJIX2R1eGx5QVlpRGR0ZzZobGVXSEg5M3BLRmhybExhRFQyUmhfR0NWalE?oc=5",
+      "title": "Delhi’s Air Quality Improves After Artificial Rain, AQI Drops to 165 Following Cloud-Seeding Operation - Gujarat Samachar",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPel9VMDA1Z0pRc1lseHluWFZEalRkYUVuc1RKS2lXZE8ycEFwcmMzd01rNFpIcUVZQmV5ZkVJeERJc3dmeGplVjUyLVEtd2dkRE9SbnZaN3JwOEt5ajE1Y2ZOcjdpOEdUVmJGeWVuWms5cXB1c2dmRE9GMzVzM0hGdHplMHlwZkhlZHhHS2otNGFaV01YcTg5Q2tRbElzWjZLdy15WkZ1WTZXcVc3dzFmdF9sOVViWXYzeFdENzVVajg0N0RvYnlOSDUzcUw0RWVLWTBYOHhjMmhqM1E1Xy1jTVBrSzRPalAxYmhsTk1iRzViakQ2?oc=5",
+      "pubDate": "Tue, 29 Dec 2026 09:53:47 GMT",
+      "description": "Delhi’s Air Quality Improves After Artificial Rain, AQI Drops to 165 Following Cloud-Seeding Operation Gujarat Samachar"
+    },
+    {
+      "title": "Delhi's AQI drops to 165 after artificial rain experiment; how does cloud seeding work and can it clear toxic air? - Moneycontrol.com",
+      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNQ2NrUmZqNzB5RXZSU0Y1NExNLWdSUDUtWjAwUFhaWlA5V0RyTVVldmNWbHF2ZU1kY0hDTEdRWVozQ2p4MEJNR2l4eEF6ZFA3al85ZEphNjIwR0Nad1kyRm9pbnBTaUItY053RGdBb0s4M2Q5TU44anZsS2ZPeHFBV3VDaVdTMEtFUENXZTdFaVNyZ1R1b0VWYW1nSGxzQU9XTmJ1d0ZpZXlCSXFQbzdlN3l6V2tKZWV1MGR6V3owRnR4RmEzekhzRldlcFg5ZVNKQzJDTHBpbjNDS1Q1OFoya1ZpRUU5VDl0ajN4dVp4RkVsWHIxTl9KQVgwYjVLcEtI?oc=5",
       "pubDate": "Tue, 29 Dec 2026 07:53:59 GMT",
-      "description": "Delhi's AQI drops to 165 after artificial rain experiment; how does cloud seeding work and can it... Moneycontrol.com"
+      "description": "Delhi's AQI drops to 165 after artificial rain experiment; how does cloud seeding work and can it clear toxic air? Moneycontrol.com"
     },
     {
-      "title": "Delhi breached WHO air quality guidelines on 99% of days - Mathrubhumi English",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTlJxMUk5Qm1IaEdnVUp4M0M5dzJyTVhYRWdLVjVRaW1uNGxDaHpaaTg5aDM0LXJsd3M0WkFydUZKdW9xNU9teFg2QjVDazVCWXg1ZTdKN0ItejFqRC14ZDJtbFN3dnVxUnVkc2MtNDlWRkZuazY5dHFhMVo2bk1UNGM5VTdPODY1WkVDQ3hqWDNRWllENXAyR1V6VTV6NlY5dlZtMTVvR2lHUHPSAbABQVVfeXFMTlpFaUxrcmhoZTZnLXFMSmdYRERkeWw1SGNqNFk2TWF3VHJiQ1AzbUpBQjZIQjR2dHdoOW1GTWFuaTRRamd3eUFaT01VZXIxU1RmRFV0Y2VlTHQ3SVp5SWZidU1oSEthV3VRSmRPTWxFbG95cXBzSFBZZTAxdmF2bDduY0ZYQ2lqTU1jcTdVWkNmXzRFZGwzUzgwNFVjRkM5aFl6QVFwaXBPX1QxdExOLUo?oc=5",
-      "pubDate": "Tue, 29 Dec 2026 11:36:53 GMT",
-      "description": "Delhi breached WHO air quality guidelines on 99% of days Mathrubhumi English"
-    },
-    {
-      "title": "EXPLAINED | Delhi Tried Cloud Seeding, Then It Rained: Was It the Exercise or a Western Disturbance? - Open Magazine",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQU5wUWNrdVBrSUVCaW5fdUdrc01tQUlEZEx4dUF2STB5MjB4Y0hsQ3BNS0FnRTJCYmVSLWEwa1ptbG1seXFqdmN0aGNzcHhBamQ3V0hVU0lBZkMxWDYxNnBxNG5VM1NuSkstVlNJX0hXcGJ6WmFoYlprZS1LdFdrRUNoODBzdUlkQjJ3Sm91QmhBd1Qzc2tnTkFiMXF2NkJucjlpeUp4WnFwbkR1WVdWTlhpRmJxdXF2RTliTVJYT1JWSGo1X2NoXw?oc=5",
-      "pubDate": "Tue, 29 Dec 2026 06:27:58 GMT",
-      "description": "EXPLAINED | Delhi Tried Cloud Seeding, Then It Rained: Was It the Exercise or a Western Disturbance? Open Magazine"
-    },
-    {
-      "title": "Delhi pollution takes breather: AQI drops to 169, transport leads emissions - Business Standard",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdnlJOVBJcGxwbGIyMGktZm9XMEwxWnFwTnBHMzFFX2hGdHlMaXJhLWlmMkpHMHpmTlhOMlIzRWVHRTFlZGZhQzMtNnljTUI1eUltUnN4RmpEWEF3WXVDcVktVTNtRDRHcWV0OVFRZjBlYXVxeWRXZkdnQmI2THcwUDFQQTdtTm1DVzlYS21fQVNSbDRsR3loT29PaGRVOXZQZUYyVTVFamw4VEhhWXZ4XzNLRnZsV2U5TjhhSnNOMm96bzh1MjNDRjlyUVJxcGNFR2ItVtIB2gFBVV95cUxOT1dEMUhjWi1NQWdZV25OS2FMNEtZMFY1OWdDSFJyNDFVVlUtVWxxM1NCc001S2tQcWpGWnE3ZEJHdTRNNG4tQjBQZnMtdlRvOWxWdFhldHhoTEwxd2R3NHQxdTJ0UTh4MVdsQk9tUF9fQ2lZc25zLWR3UnNZSEI4YmZtU0FZMVgxWlhCd1BESngtajMyUmgwN2xsTTJjTDNhYU1TRVVGd0Q1WEN1MHRGaXpHVTFwamxUYWtZOExTd0NXUjRmLXoxWEZDelFGSXdmNl9mbWtuUEtyUQ?oc=5",
-      "pubDate": "Tue, 29 Dec 2026 02:18:30 GMT",
-      "description": "Delhi pollution takes breather: AQI drops to 169, transport leads emissions Business Standard"
+      "title": "Video | Delhi AQI Drops To 165: Cloud Seeding Worked Or Western Disturbance - NDTV",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQkVkOVJQczNYZGNHQ1Z4UGJ1T0t5TDlHa2p0UE5sRWlxcVhRQWVVeEdYcUREa3R0WGMwWUppcVJxbUxVZEpJbUdtRXBORjMzMTFPX2NUclBqXzRGblZZbmF4V1lxaUFjbkROQmd5ZGtCRGRlS3Fmd3Q5bU84dzUwSzhlV0g0WkZBWlZSTnFnaTRFc0NVeWNpT2lYX0V6Z1V4ZFUw?oc=5",
+      "pubDate": "Tue, 29 Dec 2026 15:31:06 GMT",
+      "description": "Video | Delhi AQI Drops To 165: Cloud Seeding Worked Or Western Disturbance NDTV"
     }
   ]
 }
