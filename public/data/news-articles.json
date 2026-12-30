@@ -2,7 +2,7 @@
   "feedUrl": "https://news.google.com/rss/search?q=(Delhi+OR+Mumbai+OR+Chennai+OR+Kerala)+air+pollution+OR+AQI&hl=en-IN&gl=IN&ceid=IN:en",
   "feedName": "\"(Delhi OR Mumbai OR Chennai OR Kerala) air pollution OR AQI\" - Google News",
   "feedWebsiteUrl": "https://news.google.com/search?q=(Delhi+OR+Mumbai+OR+Chennai+OR+Kerala)+air+pollution+OR+AQI&hl=en-IN&gl=IN&ceid=IN:en",
-  "fetchedAtIso": "2026-12-30T13:43:30.300Z",
+  "fetchedAtIso": "2026-12-30T23:17:59.991Z",
   "articleCount": 10,
   "sourceMode": "static-json",
   "articles": [
@@ -19,22 +19,34 @@
       "description": "Delhi is at last getting serious about cleaning up its air The Economist"
     },
     {
-      "title": "Rekha Gupta names waste, air pollution and youth as Delhi priorities for 2027 - NYOOOZ",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPREppcC1hd2p2UHljYkdxYTVUeFZ6aHpsWWFSTk9IRjRuaFVQYUR6QThaNDI3TVlOWjllRGxoX2ZmODVic3h0SUpYT2Z5bmtvbzgtcGtfZlFaVm1QNWJ6ZGJaSldJUUNtWHhrQXJRYlBFUTFESVgydWpybFNIZmoxWExPQ3NmMEVaSjluLS1HRFEyUkRCTk5DaGNPN1M?oc=5",
-      "pubDate": "Wed, 30 Dec 2026 10:40:43 GMT",
-      "description": "Rekha Gupta names waste, air pollution and youth as Delhi priorities for 2027 NYOOOZ"
-    },
-    {
       "title": "The Illusion of Pollution Control: Why Delhi’s Clean Air Strategy Needs A Reset - orfonline.org",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNHZGWXdFTmN2NHdCNW9kVGNKTGhsVy12Uy1wVGt2UV9GYThwRVJBNENBRFBuZThfMEY1b0NxT2ViRkExSS0xNVFZeWtxTDBmTVdDQm96MjBHSEJwVlRyNHJFbTFmWWNDLWdUdUJaeERFYmhPUHpPTGdjNHRPaENadE1TZ2RjS191cGhfNXctQV9yajBndWc4V2NESVpiZ1BmS1BfdGsxRjBQcTV0T0tkQTRiUQ?oc=5",
       "pubDate": "Sun, 27 Dec 2026 05:33:05 GMT",
       "description": "The Illusion of Pollution Control: Why Delhi’s Clean Air Strategy Needs A Reset orfonline.org"
     },
     {
-      "title": "EXPLAINED | Delhi AQI: Why the Capital Is Set for Its Cleanest December in 11 Years - Open Magazine",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNR2FkQVBkc1YtLXBaWUZqQVVXMFVTX00ySlgtZTNnekh0TXJ6WjZsdUs3blpvc21QUEJiY0RXOUQzS2VwNW0ycUpYLXRGMkpqdnZ1NVEtQ1J1YXYxdjNFZnJaTG5XSU9jMWJndjNMQjAxMDA3TjR3SEE5dldMa25oaVpGQTBJam0yZHVBZDh1NXN5QmZyeF95Z3B3N1JHeXZhemYybklrMHp3b3oxVzZpb3NSVm0?oc=5",
-      "pubDate": "Wed, 30 Dec 2026 02:07:08 GMT",
-      "description": "EXPLAINED | Delhi AQI: Why the Capital Is Set for Its Cleanest December in 11 Years Open Magazine"
+      "title": "Rekha Gupta names waste, air pollution and youth as Delhi priorities for 2027 - NYOOOZ",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPREppcC1hd2p2UHljYkdxYTVUeFZ6aHpsWWFSTk9IRjRuaFVQYUR6QThaNDI3TVlOWjllRGxoX2ZmODVic3h0SUpYT2Z5bmtvbzgtcGtfZlFaVm1QNWJ6ZGJaSldJUUNtWHhrQXJRYlBFUTFESVgydWpybFNIZmoxWExPQ3NmMEVaSjluLS1HRFEyUkRCTk5DaGNPN1M?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 10:40:43 GMT",
+      "description": "Rekha Gupta names waste, air pollution and youth as Delhi priorities for 2027 NYOOOZ"
+    },
+    {
+      "title": "Delhi weather today: Temperature drops to 7°C, AQI improves to 203. How cold will New Year’s Eve be? - Open Magazine",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRDFBZHNPTzhfekxlTTR2anByczAtM1BHQUpoN3lKTW1BbUliRFJCa2o2V2daYTlLSmViUjJoSUhEQTZUSGZlZFk3dmhiTUFQaE1NR2JKcXVEbVpENndneEItRjFrV21neTRhRlowLWVJd3lucDVuM0EwM0syWjlacUdhNDVYUEZEQUs1Vzg2dzFCRnJzd3R3TVFqTE9hSkhrb3hFNjRNZ01DS05LWWNIQVgwTE82b0lTWl9EeGJoLXI0bEtLYzlv?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 03:27:38 GMT",
+      "description": "Delhi weather today: Temperature drops to 7°C, AQI improves to 203. How cold will New Year’s Eve be? Open Magazine"
+    },
+    {
+      "title": "New Proposal Puts Health At The Heart Of India’s National Clean Air Programme - Health Policy Watch",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNU3BsbS1ncXdGQTBiQ3p6WFpBS0Z5WUFfa1ZfZ2ZnaVRQUTN4Y1RCbGdjeDRHMnIzSjJIV0d5dEVYU3JqWnRvQzFnMWRiVG84R0FEZUNndlBBQkxjUi0yZ1dJZi1mVWxKUjZETE5lQ2VxR0ZDN0stY2V4S2FpTE9JTDhqS1BZVkNJRFpvUU1NUEdXWG9IdU04MHRJSjQtcnFZeUtSZ0NsQ2RaT0YzX1E?oc=5",
+      "pubDate": "Mon, 28 Dec 2026 14:33:49 GMT",
+      "description": "New Proposal Puts Health At The Heart Of India’s National Clean Air Programme Health Policy Watch"
+    },
+    {
+      "title": "How the wind and weather cleared Delhi’s air, not cloud seeding - ThePrint",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQM1g1blZpaWtzUGM3RXRvcGtfU3ZzX25WZVRzRkJoU09Td1V0cm8wbnRudzdSTS1ac1lSOU9TeWJrN01CMlFkd1pQWWpyMjRabXY5Y240Z1A0N1JXZ3N3ajA0R3ZDd0EzVGlSbjRkMnhrdzF4cmdiYU1vUHRVemh5MFh6RdIBiAFBVV95cUxNY0FsSW5sY0hFTFRFYTJlQUFwNUxacU1lRnpPZlVYRWR1VWhweUlkSHkxODdUVzBkSEVBWmkzZ3Z3dnI3Z3A4cGZyLU93TXFUd1RIUlpxNFhSYjJPQVdyczZyVzZNRnNBNTd3RjE4VU1hcHJuazB0enhRazIyWXFZX2hzbzdvM2RP?oc=5",
+      "pubDate": "Tue, 29 Dec 2026 10:26:50 GMT",
+      "description": "How the wind and weather cleared Delhi’s air, not cloud seeding ThePrint"
     },
     {
       "title": "Delhi govt to focus on waste management, air pollution and youth in 2027: Rekha Gupta | Latest News Delhi - Hindustan Times",
@@ -43,28 +55,16 @@
       "description": "Delhi govt to focus on waste management, air pollution and youth in 2027: Rekha Gupta | Latest News Delhi Hindustan Times"
     },
     {
-      "title": "With AQI of 150, Mumbai air quality deteriorates to moderate - Rediff.com",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQeUh0TEd1WlFROWpzTm9LcWlFaE5PUklzek53RDg4MGdPU0Q5TmdzNk8tSGVsemhWSnp1R2haRnJTZEJuVDFFbGhnV25raWllWWlhcFNXUGtuZ1hMS2M3UXVxUFRsNUMycjR5TU9Xc3NhaGRNalY5QmhqdG9UN0pRczgxZ2s2SFVrdFdBRVAtd3hmODJWWmdENFRzTHc1RnNnbUZ1MHdxM0lrU1hWdnRsNDV2dFFzVVB4YTdleHlPTUVETkpwOHF4cTBZdFVmbW85Mm56Q0tzaXR1RFE?oc=5",
-      "pubDate": "Wed, 30 Dec 2026 03:01:59 GMT",
-      "description": "With AQI of 150, Mumbai air quality deteriorates to moderate Rediff.com"
+      "title": "Delhi failed WHO air quality norms on nearly 99% of days over 11 years, CREA analysis finds - Telegraph India",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOcFVJRm9uUFA3ZmQxVXl5Q3hSME4yV0lBZGlLTlJnSXM2N25HbDVfY29JWkJIUGJTcjYzNVVIZXo2UTlXNExIVU1JLWg5M3k5ZUE0cHppejQ2dzloOEpsb2JhTy1qaEdkd1lZODZzazdCMzA3T09OeWJVZ255aVRjdV9Oa29BTGN3eHdnUENYQ0Q1bVdndFV0TldiT2tsSzdqZHllWVZPZ3dSSXNmQW9GelJ6R1FyWmVhNW0xSXFtNHgwYUdVMFJKdEJ1VFlVRlJhZ0RhM1BHcTJ6a0F2UW1xRtIB5gFBVV95cUxQTFVLTlRNbDdNWFEzQ0toRDdMVzZpVUl3aU5IemVZdnRISkpIamRaaWk4ZWVuQ21MS0E2bllXbVZKc2ZxaldqOHh6dV9GNVJuYTlaYzRvQmFTbFg5SGdSbC0wWmFOcFdxa0RHaHlGbkJ2QWJhRktaSlpBV013NndDbndYNDcteWN6VVpWTTBQdkdVeXEzQkpVUlNEb2FJUXRRMTVmNWFYRkFwbGFFRzR4N2hhT3JZSEVPNkVZX0MtZU5JajZVRnJrZXQ3bWtKZ1NLcFZNTEhuR2ZPcTlycDR2V2NJV0xOdw?oc=5",
+      "pubDate": "Tue, 29 Dec 2026 11:18:02 GMT",
+      "description": "Delhi failed WHO air quality norms on nearly 99% of days over 11 years, CREA analysis finds Telegraph India"
     },
     {
-      "title": "Delhi’s air quality met WHO standards on only 3 days in 2026: CREA - The Hindu",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQ0drVVE1U0QwcnN0S2NvVUZQMmxqSERva0JGOEJYZEE4dExDcTVMQnVNVjhlY0NXME1Tcm5teV9mRDlzVlRHSk9ocjB0a2VNYksySDNWaFhod01CRS03NVVITVFaQVV1LXQxTnZNeUo1VDhiUFllbjlnc3FPRExHRlN4UEpXa0o3N3d0N3NmQms0UnVNbDV0cDBWMjhaNVpZdXdqR1IyT1hIZTNwNENFZkNUR3V6R2xmZXB0bk9FR2NzSlNDR0HSAcwBQVVfeXFMUG9VN3RwSFE1ODNwOGRneVAyZUVsVkJ3YkE1YWNfUHFCS3RGdG96TjlXMzdLODFiWmFNNnYtaUpwaW1ERzBvd1lNTDdtQzItTlo2SWd1SXRNSEk4cU1ibmk1bGdMQl9LM3lhRHZiYlBpX3JYRF9pYVBfekNiM2lzRnBDOXY4d2EtRFFkN3lNVXp0VzFsNEw3eVlZNU1EdnNsbnMyYW5zODdlTDZzRzlfNlhKN2xSUlFod0xzaFBtQ054TW1ONEZKNzBHckY4?oc=5",
-      "pubDate": "Tue, 29 Dec 2026 23:30:00 GMT",
-      "description": "Delhi’s air quality met WHO standards on only 3 days in 2026: CREA The Hindu"
-    },
-    {
-      "title": "Delhi Records 226 Clean Air Days, AQI Improves To 187 This Year: Government - NDTV",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNU0ZTNVpHREtiTXlGQmM3OGRTR19raWZwa29LbF9odE1lUFNMaFRzWDVsVVdmZlRFalB5Nzh2VEFmeFdkMGdnWUxtQXZxOHdSdWl0dmpXbjFQUDJ4eEREb0lTR0w2bGNqWXNiTk5tRGtoWGRad1c2SzY3c3pJSXBsSXZKTVowRWVmdWdqbmJtWkdNQU51dFBheGEwUnlZMUVZOHk2WXpZeGV5MVk2dUdGNDFSS2bSAbwBQVVfeXFMUC1WMUI0M3FhN3pmQU1KNnNLVVdxX3FISmR2bHU3REZlSXZSdXFKMXhCOEYzdFpuZW9XMzV3UUdtcjIwOGdNcTJKVWpRRkpyV2l5ZXQ0ZjRkM2hBSVB2UEpFOFh0d1lhMWVnbUh5VWFUcDRUQU5QRVBwMlhDc0xFaVJVb18zVllmaTEyWTVnUkdkWi02WENzTTd1eUxPOTZFSXRrU0tvS2FHcEVwSkZNdlE2YmhGRThFeVZYU2U?oc=5",
-      "pubDate": "Wed, 30 Dec 2026 01:42:01 GMT",
-      "description": "Delhi Records 226 Clean Air Days, AQI Improves To 187 This Year: Government NDTV"
-    },
-    {
-      "title": "Air purifiers seek a life beyond Delhi-NCR's winter pollution cycle - afaqs!",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZndHbkY4WDZIY0xKNjBWMUM5N2t3QmZrTVN5SERoU3J4OXlRSDk5bnR2dUx1eEtlWnVBekRjNEMxN2hxU29WT29xOGFJa2c4dW96dHRrTmZUb082a1E3eHJTTzJZM3ltdFZFOFEyOFdMMGRVcjJqOHlZVVlBeTI5SDhwU3U4WlBQTDI1NE1IMFNreTJ3R0JxWkp2TF96SHgyR3hPT0RDbldSQWM?oc=5",
-      "pubDate": "Wed, 30 Dec 2026 00:00:37 GMT",
-      "description": "Air purifiers seek a life beyond Delhi-NCR's winter pollution cycle afaqs!"
+      "title": "Parts of Delhi receive rain, air quality remains very poor at AQI 333 - Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOOHVQNTl3RVdEaS1TSkYwOTFQRTdocld4aEtqTllvNFRkNFllaHdPY3BZTzVrZjJUckpGdVNzbllPNWNaR1BXejM1V2QzV1ZSS1o1enllM3VmZ2JGbGt6R0RmcE1oUnN5Yzk4M0NHdGw1ck9ORm9mNGEwOWg4dVNTTTB4SzNOZVR4bmpTZEEzYk5vT09nbENUTWt3bnhWTkxwaklvX3RqOUFfQ1RJTE9JWFFuaDRFN2xVZkVvSF9pMzloMWRFek12SmQ0YTHSAdIBQVVfeXFMTU80X3BOS0ZXOW9TVWo0Rjc5YWdxemZOVkNFZE9iVG5aWHB5VENjY2F3QTduUmZhcnNCOElKT1RVRUd1UTNEWXhyT2wzZ292bFJMMXBoQk9EaVZnNTBaM2tKaGhkbENXRVJqdmVhUGdKdTBPWmNyem1qRm5XVExobkZUeU9aT3pSMDBGUGwta1JPVWFyYVNLTm41Z2Z4TVdyd1c3V0E0dzFtdGJCbjRoNENLQVluczRuR1VQX2JIZ0Y2d0gwUEFuakpSdUZ6OWpPaVpR?oc=5",
+      "pubDate": "Mon, 28 Dec 2026 02:28:23 GMT",
+      "description": "Parts of Delhi receive rain, air quality remains very poor at AQI 333 Business Standard"
     }
   ]
 }
