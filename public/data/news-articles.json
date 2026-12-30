@@ -2,7 +2,7 @@
   "feedUrl": "https://news.google.com/rss/search?q=(Delhi+OR+Mumbai+OR+Chennai+OR+Kerala)+air+pollution+OR+AQI&hl=en-IN&gl=IN&ceid=IN:en",
   "feedName": "\"(Delhi OR Mumbai OR Chennai OR Kerala) air pollution OR AQI\" - Google News",
   "feedWebsiteUrl": "https://news.google.com/search?q=(Delhi+OR+Mumbai+OR+Chennai+OR+Kerala)+air+pollution+OR+AQI&hl=en-IN&gl=IN&ceid=IN:en",
-  "fetchedAtIso": "2026-12-30T05:06:39.288Z",
+  "fetchedAtIso": "2026-12-30T13:43:30.300Z",
   "articleCount": 10,
   "sourceMode": "static-json",
   "articles": [
@@ -13,16 +13,34 @@
       "description": "Environment Minister reviews measures to mitigate air pollution in Delhi-NCR News On AIR"
     },
     {
+      "title": "Delhi is at last getting serious about cleaning up its air - The Economist",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYjJvTjJMd2RXSVU0bFpjbDlVV1QzYkM1YnRGRDFrelc1cUtlX1NpTkJXcEVldWlKVTVsWWc4ZTVEU1JZX3lvVVZuME53dTZyWXRJSHZoYUQ4NGJYVE90Z0QtWGF2Nno3Y0lyR1ZpdWlUOG96LU1pTDJ1cmpJZlRhRjdOTVVHbUVNTURfU3NRSkFVb21wSF9vX3BwMklMMGpNNnc?oc=5",
+      "pubDate": "Sun, 27 Dec 2026 14:34:01 GMT",
+      "description": "Delhi is at last getting serious about cleaning up its air The Economist"
+    },
+    {
+      "title": "Rekha Gupta names waste, air pollution and youth as Delhi priorities for 2027 - NYOOOZ",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPREppcC1hd2p2UHljYkdxYTVUeFZ6aHpsWWFSTk9IRjRuaFVQYUR6QThaNDI3TVlOWjllRGxoX2ZmODVic3h0SUpYT2Z5bmtvbzgtcGtfZlFaVm1QNWJ6ZGJaSldJUUNtWHhrQXJRYlBFUTFESVgydWpybFNIZmoxWExPQ3NmMEVaSjluLS1HRFEyUkRCTk5DaGNPN1M?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 10:40:43 GMT",
+      "description": "Rekha Gupta names waste, air pollution and youth as Delhi priorities for 2027 NYOOOZ"
+    },
+    {
+      "title": "The Illusion of Pollution Control: Why Delhi’s Clean Air Strategy Needs A Reset - orfonline.org",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNHZGWXdFTmN2NHdCNW9kVGNKTGhsVy12Uy1wVGt2UV9GYThwRVJBNENBRFBuZThfMEY1b0NxT2ViRkExSS0xNVFZeWtxTDBmTVdDQm96MjBHSEJwVlRyNHJFbTFmWWNDLWdUdUJaeERFYmhPUHpPTGdjNHRPaENadE1TZ2RjS191cGhfNXctQV9yajBndWc4V2NESVpiZ1BmS1BfdGsxRjBQcTV0T0tkQTRiUQ?oc=5",
+      "pubDate": "Sun, 27 Dec 2026 05:33:05 GMT",
+      "description": "The Illusion of Pollution Control: Why Delhi’s Clean Air Strategy Needs A Reset orfonline.org"
+    },
+    {
       "title": "EXPLAINED | Delhi AQI: Why the Capital Is Set for Its Cleanest December in 11 Years - Open Magazine",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNR2FkQVBkc1YtLXBaWUZqQVVXMFVTX00ySlgtZTNnekh0TXJ6WjZsdUs3blpvc21QUEJiY0RXOUQzS2VwNW0ycUpYLXRGMkpqdnZ1NVEtQ1J1YXYxdjNFZnJaTG5XSU9jMWJndjNMQjAxMDA3TjR3SEE5dldMa25oaVpGQTBJam0yZHVBZDh1NXN5QmZyeF95Z3B3N1JHeXZhemYybklrMHp3b3oxVzZpb3NSVm0?oc=5",
       "pubDate": "Wed, 30 Dec 2026 02:07:08 GMT",
       "description": "EXPLAINED | Delhi AQI: Why the Capital Is Set for Its Cleanest December in 11 Years Open Magazine"
     },
     {
-      "title": "Delhi is at last getting serious about cleaning up its air - The Economist",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYjJvTjJMd2RXSVU0bFpjbDlVV1QzYkM1YnRGRDFrelc1cUtlX1NpTkJXcEVldWlKVTVsWWc4ZTVEU1JZX3lvVVZuME53dTZyWXRJSHZoYUQ4NGJYVE90Z0QtWGF2Nno3Y0lyR1ZpdWlUOG96LU1pTDJ1cmpJZlRhRjdOTVVHbUVNTURfU3NRSkFVb21wSF9vX3BwMklMMGpNNnc?oc=5",
-      "pubDate": "Sun, 27 Dec 2026 14:34:01 GMT",
-      "description": "Delhi is at last getting serious about cleaning up its air The Economist"
+      "title": "Delhi govt to focus on waste management, air pollution and youth in 2027: Rekha Gupta | Latest News Delhi - Hindustan Times",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQa1BtcFd5NUU0RHRKUl9OY3RiakRNX0lTQzNFa2c1WmluYk9nTUtZcUNwa0R1dWRYSHpNd2MzMllWYXF4Z2F4WnIzY2RIVUI3Zi1JV1lkeXhpWDRMUTNpN3VoTTE3WkMxdElmeDNEMkZpbHdFX0lHQjBuWDBQODI2MlFZYTAyYWJla1hjbHdxWUZneU1GbFd1TmJKUnRyQncweTlNT0JyMnJ4QXlDa2xNMEZBTm1KZlMyRGRjTlJsUmlzMGFqNF80NFZPQ2xrbWh6Y2loem51RHl0cFItTVNfVHBmWDVkM2Mx0gHuAUFVX3lxTE5DQXpxcUdlUGdpcllqTkhKVm1rU1Yyb0NQVy1JZF96LVJSLWpHRzlwZEd4UkxhZ2JaekhtY1FDUzJqWm9jVnVjc2ZXb01temdQTHVRa2poSzdQY1VwYjNYbmlleVhfa0oxXy16S1NPTXNaXzJJQzVCellVYVMyZnZZUVpFOXE3ZnBTM0R0NHJMVVRDTmhTb2ZmdVQ0a0hIY1hEejZDQmw4TGp4cndjVGR6YjNKalFNdWtxaUJ5Q3BIaVB3NnJvMnVGel9TR2hqSVVxMFNmdTJROHl1UUUxYTEwUW5RQzdmSHNIb3lGNVE?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 07:42:56 GMT",
+      "description": "Delhi govt to focus on waste management, air pollution and youth in 2027: Rekha Gupta | Latest News Delhi Hindustan Times"
     },
     {
       "title": "With AQI of 150, Mumbai air quality deteriorates to moderate - Rediff.com",
@@ -43,28 +61,10 @@
       "description": "Delhi Records 226 Clean Air Days, AQI Improves To 187 This Year: Government NDTV"
     },
     {
-      "title": "The Illusion of Pollution Control: Why Delhi’s Clean Air Strategy Needs A Reset - orfonline.org",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNHZGWXdFTmN2NHdCNW9kVGNKTGhsVy12Uy1wVGt2UV9GYThwRVJBNENBRFBuZThfMEY1b0NxT2ViRkExSS0xNVFZeWtxTDBmTVdDQm96MjBHSEJwVlRyNHJFbTFmWWNDLWdUdUJaeERFYmhPUHpPTGdjNHRPaENadE1TZ2RjS191cGhfNXctQV9yajBndWc4V2NESVpiZ1BmS1BfdGsxRjBQcTV0T0tkQTRiUQ?oc=5",
-      "pubDate": "Sun, 27 Dec 2026 05:33:05 GMT",
-      "description": "The Illusion of Pollution Control: Why Delhi’s Clean Air Strategy Needs A Reset orfonline.org"
-    },
-    {
-      "title": "How the wind and weather cleared Delhi’s air, not cloud seeding - ThePrint",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQM1g1blZpaWtzUGM3RXRvcGtfU3ZzX25WZVRzRkJoU09Td1V0cm8wbnRudzdSTS1ac1lSOU9TeWJrN01CMlFkd1pQWWpyMjRabXY5Y240Z1A0N1JXZ3N3ajA0R3ZDd0EzVGlSbjRkMnhrdzF4cmdiYU1vUHRVemh5MFh6RdIBiAFBVV95cUxNY0FsSW5sY0hFTFRFYTJlQUFwNUxacU1lRnpPZlVYRWR1VWhweUlkSHkxODdUVzBkSEVBWmkzZ3Z3dnI3Z3A4cGZyLU93TXFUd1RIUlpxNFhSYjJPQVdyczZyVzZNRnNBNTd3RjE4VU1hcHJuazB0enhRazIyWXFZX2hzbzdvM2RP?oc=5",
-      "pubDate": "Tue, 29 Dec 2026 10:26:50 GMT",
-      "description": "How the wind and weather cleared Delhi’s air, not cloud seeding ThePrint"
-    },
-    {
       "title": "Air purifiers seek a life beyond Delhi-NCR's winter pollution cycle - afaqs!",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZndHbkY4WDZIY0xKNjBWMUM5N2t3QmZrTVN5SERoU3J4OXlRSDk5bnR2dUx1eEtlWnVBekRjNEMxN2hxU29WT29xOGFJa2c4dW96dHRrTmZUb082a1E3eHJTTzJZM3ltdFZFOFEyOFdMMGRVcjJqOHlZVVlBeTI5SDhwU3U4WlBQTDI1NE1IMFNreTJ3R0JxWkp2TF96SHgyR3hPT0RDbldSQWM?oc=5",
       "pubDate": "Wed, 30 Dec 2026 00:00:37 GMT",
       "description": "Air purifiers seek a life beyond Delhi-NCR's winter pollution cycle afaqs!"
-    },
-    {
-      "title": "What is cloud seeding? How Delhi is trying to create artificial rain to fight air pollution - Education Times",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQNjZLakJ4UjF0eERGQmRHUlJCVDd4Y0NDVzVFUFpCQi0tQXM3d0xxancyaXZ1QTR6M3k0aWxHczNMbWE0Q0xkR0xINmxUb3kxWnlNejFUazRWSGppbUdTOUhiOENtTllwblFHbW44ak9WWkVBQWluV2JXOFJwUGx0cjlVWUtPNVAyaDBTQ25JWDhIbHFFZGxHTlpGQk9hamE4SnI1Z01BVmdxb2dHejExZlZkZ3A0amZTZWVkeF9tVlF5NFdqVFYxNWJQOElVZWxLSzI0cHdLX1ZRZE8yUkltbVVrRnFXRUw0X1k5X9IB8gFBVV95cUxOVmRQT1R3ZkphUExqSTZaZEtpNVB4VE9JNjFvd2VLVlVtSXl4eDFfZjdhUnk4OFFRWmp4Zko0Z2Y1dXN0djRfVzFQWEVVekdzaDRwUHZFOWZTZm9KUDEwbHlPbTVMOUN0VE5tUjhnYzJxT0JRMC01YWJDc29tbm9yTXhjVmxrNUZRRWRrR0o4WUxBN2N4RXQxU1RIR3U4ODVPZlZlTDlLWVAxVjdGLW03enl6RTlsZDBWZUlWUjVjUXJvY3J0QWYtaVNFRUYzeENFbjJvTU1OOTVEVFd0V0JiWW5Pb2ZYN0cxdkRhbkpsQW5Zdw?oc=5",
-      "pubDate": "Wed, 30 Dec 2026 04:02:00 GMT",
-      "description": "What is cloud seeding? How Delhi is trying to create artificial rain to fight air pollution Education Times"
     }
   ]
 }
