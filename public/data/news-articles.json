@@ -2,7 +2,7 @@
   "feedUrl": "https://news.google.com/rss/search?q=(Delhi+OR+Mumbai+OR+Chennai+OR+Kerala)+air+pollution+OR+AQI&hl=en-IN&gl=IN&ceid=IN:en",
   "feedName": "\"(Delhi OR Mumbai OR Chennai OR Kerala) air pollution OR AQI\" - Google News",
   "feedWebsiteUrl": "https://news.google.com/search?q=(Delhi+OR+Mumbai+OR+Chennai+OR+Kerala)+air+pollution+OR+AQI&hl=en-IN&gl=IN&ceid=IN:en",
-  "fetchedAtIso": "2027-01-01T23:16:56.075Z",
+  "fetchedAtIso": "2027-01-02T04:58:44.404Z",
   "articleCount": 10,
   "sourceMode": "static-json",
   "articles": [
@@ -13,22 +13,40 @@
       "description": "Environment Minister reviews measures to mitigate air pollution in Delhi-NCR News On AIR"
     },
     {
+      "title": "Delhi’s air quality deteriorates further; forecast says pollution levels could worsen - The Hindu",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOOFdMWmJ3bWQ3WlR1NFRYQU5KZVEyejRjY2Q4OUJQcEl4V0h2WnA2V2ZtLWtRVGdLN1RkS214UXVuZWloQkkxV0RvbzlUakJaREptNC1vcGNsblNjZjBXVzNhMmM3elYzYlh2Wkh0MTdsZXJFMEJnYV81S3d0cE1rNzBqS3FONXlJdmVkU3JlWkx2enJqZGdlNUg5cEsxUGVMdkVKSkNnd3JScU5xa2dJX2huNkt5d1EwZzRnYmtKWGY0ZkVCaFI0cGJ2T3FOdmE3cVo1bHVQT0ZMYjQ1R2RB0gHmAUFVX3lxTE8yM004ZUs3R3RKc2ZmYWxYcFl0dkplRUphZFh0TEpfazNYNVZ1cWxRMDZ0SF95QUt3RGNGUjl1cnNmWHNVQ0pkcnRXVm9UbFR1alFGWHRuY25Rc2VNc3pNejV2VDRLRHJDZ1BOR3k5ZnRKVF9wVFVPZkN5OWpJS19pTmt5eExkSzlqVmtyOVZVVlJjMzd4a2tsY0trTTZrTll4amxtQWdXYXV5Uk5VNUo5cmNpRFdraVNhQm9ZejJPUFc2TU9OQkNRQ1NRSllYRjVMSUg4MHBITXV1THpKQ01LRG8zY0Zn?oc=5",
+      "pubDate": "Fri, 01 Jan 2027 23:37:00 GMT",
+      "description": "Delhi’s air quality deteriorates further; forecast says pollution levels could worsen The Hindu"
+    },
+    {
       "title": "Not enough BMC hands to monitor AQI - Mumbai Mirror",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNelZlb0llYjg5TDJBSmFmZU1WYmFxSzBobDlJejk1NXNJWjM1QXJDaXhwUkpHOU8yRGV1aWhzVzEtdFVsZjhTRlFMdW1lZ1NfOHNybm5EVVJUZG84cFNXQTBadFZPd1lQbWdwU1RWU2VaOEFybTRkUVY1SXE4b3R0c2FSdU8?oc=5",
-      "pubDate": "Thu, 31 Dec 2026 22:50:11 GMT",
+      "pubDate": "Thu, 31 Dec 2026 22:29:49 GMT",
       "description": "Not enough BMC hands to monitor AQI Mumbai Mirror"
+    },
+    {
+      "title": "Delhi AQI Shock: Pollution Worsens, GRAP Restrictions Remain in Focus - Dynamite News",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQW00TEFnd2xDdUxxUjNrU3RZaGdGLUVQWkJVUUxINnZDZjM4VE1RNGVPNHRILVBoczEwTWczaHRxX01JRGhnU3NlNkM5QWI4dUs1QTA1Z2RqbmJIanRndjBYcFFsX2IwNUVnNUhRdzI1Y2NwNWpxRW9nR21HOVNQWXk4VnRlN20ySU9aSDJuMNIBlAFBVV95cUxPd3ZYZjdQTHU4THZWRE5FVExEOU5LekdrU0tiUDhUTUFyM0dleUx3Q29Sd1M0MmtwVTNkdXlLWkpJUGdYZjdRNVhzMG9CT0p5LW1iMG5iZUFYeUZzNUF3clgzUDNSWW10cl81ZmI2Q0MyWUt3djlLZkp1cDRfUXJocjRjUmtvSzRIM0VrMjF1RmdwemVl?oc=5",
+      "pubDate": "Sat, 02 Jan 2027 02:57:59 GMT",
+      "description": "Delhi AQI Shock: Pollution Worsens, GRAP Restrictions Remain in Focus Dynamite News"
+    },
+    {
+      "title": "Delhi air pollution: Poor air persists as capital records an AQI of 235 - Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPN3ZXUkdlYk1TRklOQ01vUmpxa3FOX042S2hTYVlwN01fa1VJOTBaNDJoR2I2aGcxNUhkRlNLQ2ZKWVVkbUl0dTViY2xrUnZLbFdMUERoTkQzRHd4dWRqLXQzc1h6M2U4RWp0WXNTQUliVk1pVUlPMzBhSklwNkJZcmlQeXZwMVppUlBBOUpaell0UTlyUTNzRjZPaWt0OHIya3ZCTmQ2VXdJQXlVMVRWWktwY3czc1dBamZTbjJlbmdBOEJmVTNOYjRKNUtlS3V00gHWAUFVX3lxTFBxc3NBcTgyR3k3TzI2NlZROFdiZVJENW5yWUlmdnlwLTdsMU1WUngwSFZidVM2QWtkcjZBakpGWTc3aWo4WVA1dXVha3BNX3VfdEtkYkxXVS1oTVJSMzd1b2hrLVdtU1hrZzNVeDktVkJDSXh5YXV1NEg4ZTZMTmxaRElLOGFFSGRpTHl3dE5NTFJGbElEbjJjcE10a3dzQVNfTWxJRElWM0hnWXJpb3VYVS1YY0hWeUpnU1FXQlUzVlhWdGU1SDZLR1BQN2NndFczSjg0Y2c?oc=5",
+      "pubDate": "Thu, 31 Dec 2026 02:27:04 GMT",
+      "description": "Delhi air pollution: Poor air persists as capital records an AQI of 235 Business Standard"
+    },
+    {
+      "title": "Delhi AQI rises to 246 on New Year's Eve, air quality remains poor - The Federal",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdG1nYmcwaG1ySVlUQnlyRFlScFFHNjRpWEVCRGt0VXZvX040b3R6T1cyX2c3eFVMVUFfZFZuR05yYjVIdzd6cVlrOHVhSjNoaGNzVFVsNHhCbFJyRnk4ZTN6c19iMDVJN3g0djF6UElBcDJ0aFVpT0pjRmdvUHo2QTB4LW9Da2JXZVR5VjhoMWtVZW9rb2FvbnRIWUZzOTVON1lvY005NVUtaUpXUEVuNW5vS1IwaWlQVDI5WlBXQQ?oc=5",
+      "pubDate": "Thu, 31 Dec 2026 13:26:31 GMT",
+      "description": "Delhi AQI rises to 246 on New Year's Eve, air quality remains poor The Federal"
     },
     {
       "title": "Cleaner Air in 2026, Delhi to Intensify Pollution Fight - The Pioneer",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPU1FNNkFQelBjUHFYXzRuOFE5Y2VOWW9zN2dQOEhDOTFacGdLODdXZEFkVi1KbHJRZzJfWFhBN0NfbS1ZbE9HMmxhdURzM19QWE81c0lYaVQ5MFZqNVYwb3FaaUVZQk1uSEg1RDVHWlgyUkFuNE00M05QSzdUV19kUFg2SExyZ3ItSWM3M0Vn0gGbAUFVX3lxTE81VE8wOXRBWWRZUGtjU1hmMUdnZWZjX3djS19jMUFfVFNKelFLb1MxOS1wN3UtU0RXVDlUTlJmNFN5V3JVNGZ0QTdlcEdycGt1VTVKcUg3OURDVmtndm5JQjJCeVlYTkdlM2RtWFNuTTN0TDUydDVJXzFSWHF4eHlYNjhOWVNzb0ZnMDItcDFGc3BCYklHUFMtcEN3?oc=5",
       "pubDate": "Fri, 01 Jan 2027 20:46:01 GMT",
       "description": "Cleaner Air in 2026, Delhi to Intensify Pollution Fight The Pioneer"
-    },
-    {
-      "title": "Delhi's air quality deteriorates further; forecast says pollution levels could worsen | Latest News Delhi - Hindustan Times",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOUllTTEM5T3o4c1JqTmNwMGt2Z0lSeFFpSHNIc0RBbGh3akFFZzRzclVLVjVFQWxEdVIxVTBFZmlfNGxObTNCdi0wMmVkeG5iNWZGWm5FU0dBU05qdnZQNXZmUmhJdl9WUmlpSTByRUJQUUJrTVE3Y3RCdVFvZFdMcVZwUm5raUlkWHNpd0JXbHVMMmlsSkxvSXBGNHhrblRJUkVtSERITFllOEZScG16cTVHMlpadmp4QzlPX2lDeGJaenE0NzBoSVlnUGEyc2xORllFbFNQdU1xVFhBTi0zRkExYy02NlRt0gHuAUFVX3lxTFB3UWZJZTJHalhrNElaY0FOdnpuOEIzeThJNzZ3YVptYlRva0Rwd2w4ZFpwYnF5RkNwZ2dTNFM1VUlQTmJldHplNF9FdXRQRHpqQmR5Nkt6RVVTZzQ2eUJCMmtQSzREbTBZMHNlQXhMLXNUZ3pyQktiSmFZb0c4NmIzeXo0eDhrRW1iNHAtRzFjMHlualYydng3SXVGTHV1MDVveTNqNXBHQnZiejluRjdqMW15UjRNTDIzTTlmOWhDWXJhQ0hFRmpCUnRmaWROQ3k3dEVoM3hsMFRTZFZxX0tfanZhYmtyV1BsVEVKY1E?oc=5",
-      "pubDate": "Fri, 01 Jan 2027 12:43:40 GMT",
-      "description": "Delhi's air quality deteriorates further; forecast says pollution levels could worsen | Latest News Delhi Hindustan Times"
     },
     {
       "title": "Delhi govt to intensify efforts to combat air pollution: CM Gupta - ThePrint",
@@ -43,28 +61,10 @@
       "description": "Delhi Air Pollution 2026: Delhi breathes easier on paper, but numbers still tell a troubling story | Delhi News The Times of India"
     },
     {
-      "title": "Delhi AQI rises to 246 on New Year's Eve, air quality remains poor - The Federal",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdG1nYmcwaG1ySVlUQnlyRFlScFFHNjRpWEVCRGt0VXZvX040b3R6T1cyX2c3eFVMVUFfZFZuR05yYjVIdzd6cVlrOHVhSjNoaGNzVFVsNHhCbFJyRnk4ZTN6c19iMDVJN3g0djF6UElBcDJ0aFVpT0pjRmdvUHo2QTB4LW9Da2JXZVR5VjhoMWtVZW9rb2FvbnRIWUZzOTVON1lvY005NVUtaUpXUEVuNW5vS1IwaWlQVDI5WlBXQQ?oc=5",
-      "pubDate": "Thu, 31 Dec 2026 13:26:31 GMT",
-      "description": "Delhi AQI rises to 246 on New Year's Eve, air quality remains poor The Federal"
-    },
-    {
-      "title": "Delhi air pollution: Poor air persists as capital records an AQI of 235 - Business Standard",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPN3ZXUkdlYk1TRklOQ01vUmpxa3FOX042S2hTYVlwN01fa1VJOTBaNDJoR2I2aGcxNUhkRlNLQ2ZKWVVkbUl0dTViY2xrUnZLbFdMUERoTkQzRHd4dWRqLXQzc1h6M2U4RWp0WXNTQUliVk1pVUlPMzBhSklwNkJZcmlQeXZwMVppUlBBOUpaell0UTlyUTNzRjZPaWt0OHIya3ZCTmQ2VXdJQXlVMVRWWktwY3czc1dBamZTbjJlbmdBOEJmVTNOYjRKNUtlS3V00gHWAUFVX3lxTFBxc3NBcTgyR3k3TzI2NlZROFdiZVJENW5yWUlmdnlwLTdsMU1WUngwSFZidVM2QWtkcjZBakpGWTc3aWo4WVA1dXVha3BNX3VfdEtkYkxXVS1oTVJSMzd1b2hrLVdtU1hrZzNVeDktVkJDSXh5YXV1NEg4ZTZMTmxaRElLOGFFSGRpTHl3dE5NTFJGbElEbjJjcE10a3dzQVNfTWxJRElWM0hnWXJpb3VYVS1YY0hWeUpnU1FXQlUzVlhWdGU1SDZLR1BQN2NndFczSjg0Y2c?oc=5",
-      "pubDate": "Thu, 31 Dec 2026 02:27:04 GMT",
-      "description": "Delhi air pollution: Poor air persists as capital records an AQI of 235 Business Standard"
-    },
-    {
       "title": "Delhi govt plans Rs 8,300 crore clean-air push after AQI improves - India Today",
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMlpCRURBcHBLajcyUXk0YnBOTzM2WHVqVWdmREpCWG5JVVM3TjNYV2Q4d2tNWWhYQ0VKbnhaNXB3TzBBOUlUVHlTSHRtU0UzcjhTdjcyTGtJajhmYXpQM2d1MWlBUW9vMnJCZVJ3S2RBSV9zcVFJajB0NEdWa1oxbWVtMFNQNHBlSVUtNUI1ZFh5MGU1RVppVFpBQkwwb1JqQktqOUQ3b3Y5NjUyMXNTSnI5RHpxX1lNRmpHNG1fbkRaVVBPY2l0b21VZF_SAdIBQVVfeXFMUGROSGxyb1E4RDJZeE1odm9JVVBiS3dtVEZKV3N5SVI1TzI5ZlRieTd4WUtJcTVnc2NrcndLS0ZpclBzRlJldFpTN3Q2SHg5LWhhS3lsT0NReVlzLV9nT1pfT0hDS20xd2Z5QWVIUmRJODRHWXVMaFRvT18xbXdqOFpTT0VVdHhEdGJoa0RqNTNuVjQwNEdlc0tkLW9BMElHTEhWMnhBZ1hKaThETUJoX2VKUjZxdXYwRjV0U0l6TnA2RnlRMkhsZ1FzbXRCSXBsX3B3?oc=5",
       "pubDate": "Fri, 01 Jan 2027 17:25:33 GMT",
       "description": "Delhi govt plans Rs 8,300 crore clean-air push after AQI improves India Today"
-    },
-    {
-      "title": "Delhi greets New Year with 6.4 degrees chill, 'poor' air at AQI 283 - The New Indian Express",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZy1WU2tONlloazBMZDZ5YWdRSm1yaHJwaFREbksxLUdIb25TRkx5MVRfeVVScm9uWTdUdFhfRVB5Qzg2b2R3TnUwWUlMcHVONElTczdvYmdEa0NTRi1DZmdaMnFDQ2pxM0l4blVRV0Y3ZWpnVE9Nc2E1dlZ4TzVqb2IxWTlsLWhtX0xYMC1vVVdTeUxzZ2xPMk1jWHQ4bVBnNGpvUlRxYlZJMkpSdC1IeU9OSzluUmNtcU9CR09n0gHLAUFVX3lxTFBsVy1NOVpHUUp5a0dJUGdJcFdQd2RvS2VZdk1IRmpqeC1maS1mUnZFaW04UGN6YmZ4NDZDMFgxNU15bS1jVlJpVm1QdmFwLXliVGw4OWFCN3Jqbko1cEhqaWhHalp0SEpzV2RMaEtMWHM4Zk54Q3BnaGplVUpjUXBmY1E2SUhlWFJYWk5OOXhKZTd6c2x6aXVrenZScVBKNkVOY2tTbGhvdEstMHRCMVYwbU1wUTc1M0R6bjd6bFhzbmlXQmxNZlZHYTVB?oc=5",
-      "pubDate": "Fri, 01 Jan 2027 05:40:09 GMT",
-      "description": "Delhi greets New Year with 6.4 degrees chill, 'poor' air at AQI 283 The New Indian Express"
     }
   ]
 }
